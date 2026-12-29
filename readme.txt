@@ -4,7 +4,7 @@ Tags: domain, marketplace, domain name, domain mapping, wordpress domain names
 Requires at least: 5.9
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 3.11.2
+Stable tag: 3.11.3
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -98,7 +98,7 @@ Turn your unused domains into opportunities with **Domain For Sale** — a flexi
 
 * **Multisite Compatible** – Fully functional in WordPress Multisite environments.
 
-* **AI & MCP** – Let an AI app (Claude, ChatGPT, Cursor and others that support MCP) work with your domains: list and audit them, add domains from a pasted list, change prices and sale status, read your offers and stats. Off until you switch it on under Settings → AI & MCP. Needs WordPress 6.9 or later and the free MCP Adapter plugin; the AI app signs in with an Application Password and can do only what that user may do. New domains are drafts, nothing is deleted for good, and buyers' contact details stay masked unless you share them.
+* **AI & MCP** – Let an AI app (Claude, Cursor and others that support MCP) work with your domains: list and audit them, add domains from a pasted list, change prices and sale status, read your offers and stats. Off until you switch it on under Settings → AI & MCP. Needs WordPress 6.9 or later and the free MCP Adapter plugin; the AI app signs in with an Application Password and can do only what that user may do. New domains are drafts, nothing is deleted for good, and buyers' contact details stay masked unless you share them.
 
 * **Import & Export Domains (CSV, XML, JSON)** – Easily upload and download domain data in bulk.
 
@@ -280,7 +280,7 @@ We welcome feedback and suggestions. You can share ideas or report bugs through 
 = Can each domain use a different landing page design? =
 Yes. Every domain has a Landing page control under its name: Standard page renders the shared single page, Template design renders the template built for that domain. In the free plugin, Settings → Assign Template applies one template to all of your domains. Assigning different templates by category or to specific domains, and choosing between several templates on one domain, are Pro features.
 
-= Can I manage my domains from an AI app such as Claude or ChatGPT? =
+= Can I manage my domains from an AI app such as Claude or Cursor? =
 Yes, through MCP (Model Context Protocol). Install and activate the free MCP Adapter plugin (WordPress 6.9 or later), then turn on Settings → AI & MCP: that screen gives the server address and ready-to-copy settings for Claude Code, Claude Desktop, Cursor and other apps. The AI app signs in with an Application Password and has the permissions of that WordPress user. It can read your domains, categories, listings, offers, stats and settings (keys and passwords are hidden), and create or change domains, categories and listings. New domains are drafts unless you ask to publish; imports, trashing and bulk changes show what would change and wait for your yes; nothing is deleted for good. It cannot change settings, send emails to buyers or reach Escrow.com. Buyers' names and emails are masked unless you switch on "Share buyer contact details with AI apps"; IP addresses are never shared.
 
 = I want more features. Is there a Pro version available? =
@@ -288,11 +288,16 @@ Yes. A Pro version is available and includes additional features and enhancement
 https://wpdomainforsale.com/pricing/
 
 == Changelog ==
+= 3.11.3 - 29 December 2026 =
+* Fixed: On a new site, no email about new offers was sent until Settings had been saved once, although Get Email Notification showed as Enabled. The offers themselves were always saved. Emails now follow the switch from the start; if you switched them off, they stay off.
+* Fixed: AI & MCP: on sites with the WordPress trash switched off (EMPTY_TRASH_DAYS set to 0), the trash tool deleted domains and listings for good. It now refuses and changes nothing.
+* Fixed: The AI & MCP screen named ChatGPT as an app you can connect. ChatGPT cannot sign in with an Application Password, so it is no longer mentioned.
+
 = 3.11.2 - 28 December 2026 =
 * Fixed: When the email telling you about a new offer could not be sent, the buyer was shown an error ("Email not submitted") even though their offer had been saved, so buyers sent it again or gave up. Buyers now see the error only when the offer could be neither saved nor emailed to you.
 * New: If an offer email to you cannot be sent, or an offer cannot be saved to the database, a notice on the plugin's screens and the WordPress Dashboard says how many and when, until you dismiss it.
 * Improved: The buyer's confirmation email is sent only for an offer that reached you, so it never contradicts an error on the page.
-* New: AI & MCP. Under Settings → AI & MCP (off by default) you can let an AI app such as Claude, ChatGPT or Cursor work with Domain For Sale through MCP, using WordPress's Abilities API (WordPress 6.9+) and the MCP Adapter plugin. The screen checks what is needed, activates an installed MCP Adapter, and gives ready-to-copy settings for Claude Code, Claude Desktop, Cursor and other apps.
+* New: AI & MCP. Under Settings → AI & MCP (off by default) you can let an AI app such as Claude or Cursor work with Domain For Sale through MCP, using WordPress's Abilities API (WordPress 6.9+) and the MCP Adapter plugin. The screen checks what is needed, activates an installed MCP Adapter, and gives ready-to-copy settings for Claude Code, Claude Desktop, Cursor and other apps.
 * New: 21 MCP tools. Read: site context, domains (list, one in full, the editor's fields, an audit of what to fix), categories, listings, offers, stats, domain mappings, settings (keys and passwords hidden) and diagnostics. Write: create or change a domain, set its sale status, import a pasted list, create or change categories and listings, move domains and listings to the trash and restore them. New domains are drafts; imports and trashing run as a dry run first; nothing is deleted for good; settings, emails to buyers and Escrow.com cannot be changed through MCP.
 * New: 4 MCP prompts: add domains from a list, portfolio health check, offer summary and price review.
 * Privacy: AI apps see buyers' initials and masked emails unless you switch on "Share buyer contact details with AI apps" (administrators only). IP addresses and locations are never shared, and buyers' messages are marked as untrusted text for the AI app.

@@ -1218,6 +1218,26 @@ class Helpers
 	}
 
 	/**
+	 * Whether the seller gets an email about a new offer or bid (Settings →
+	 * Sales Forms → Notifications → Get Email Notification).
+	 *
+	 * On until the seller switches it off, as the screen shows it: a site that
+	 * has never saved its settings has no `email_notification` key at all, and
+	 * reading that as "off" left new sites without a single offer email.
+	 *
+	 * @param mixed $options The `dfs-opt` blob.
+	 * @return bool
+	 */
+	public static function seller_email_enabled($options): bool
+	{
+		if (! is_array($options) || ! array_key_exists('email_notification', $options)) {
+			return true;
+		}
+
+		return ! empty($options['email_notification']);
+	}
+
+	/**
 	 * The seller notification body to send: the saved template, or the default
 	 * when none is saved or the saved one is blank.
 	 *

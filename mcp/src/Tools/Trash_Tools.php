@@ -64,6 +64,15 @@ final class Trash_Tools {
 		if ( count( $items ) > Writer::BULK_MAX ) {
 			return Helper::error( 'too_many', sprintf( 'At most %d items per call.', Writer::BULK_MAX ), array(), array( 'items' ) );
 		}
+		// WordPress deletes for good instead of trashing when the trash is
+		// switched off (EMPTY_TRASH_DAYS 0), and these tools never do that.
+		if ( $trash && defined( 'EMPTY_TRASH_DAYS' ) && ! EMPTY_TRASH_DAYS ) {
+			return Helper::error(
+				'trash_disabled',
+				'The trash is switched off on this site (EMPTY_TRASH_DAYS is 0), so WordPress would delete these items for good. Nothing was changed.',
+				array( 'next' => 'To hide a domain or listing, set its status to draft instead. Deleting for good is only possible in the WordPress admin.' )
+			);
+		}
 		// Trash: dry run unless dry_run is false. Restore undoes nothing
 		// harmful, so it runs unless dry_run is true.
 		$dry   = $trash ? ( ! array_key_exists( 'dry_run', $in ) || ! empty( $in['dry_run'] ) ) : ! empty( $in['dry_run'] );

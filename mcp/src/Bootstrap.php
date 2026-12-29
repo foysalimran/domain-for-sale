@@ -25,7 +25,7 @@ final class Bootstrap {
 	/**
 	 * Module version; matches the registrar in register.php.
 	 */
-	const VERSION = '0.1.0';
+	const VERSION = '0.1.1';
 
 	/**
 	 * Option that switches the MCP module on. Off by default.

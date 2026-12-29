@@ -21,19 +21,19 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-if ( ! function_exists( 'domain_for_sale_mcp_register_0_1_0' ) ) {
+if ( ! function_exists( 'domain_for_sale_mcp_register_0_1_1' ) ) {
 	if ( ! class_exists( 'DomainForSaleMcp_Versions', false ) ) {
 		require_once __DIR__ . '/versions.php';
 	}
 
 	/**
-	 * Register this copy (0.1.0) with the shared version registry.
+	 * Register this copy (0.1.1) with the shared version registry.
 	 *
 	 * @return void
 	 */
-	function domain_for_sale_mcp_register_0_1_0() {
-		DomainForSaleMcp_Versions::register( '0.1.0', __DIR__ . '/load.php' );
+	function domain_for_sale_mcp_register_0_1_1() {
+		DomainForSaleMcp_Versions::register( '0.1.1', __DIR__ . '/load.php' );
 	}
 
-	domain_for_sale_mcp_register_0_1_0();
+	domain_for_sale_mcp_register_0_1_1();
 }

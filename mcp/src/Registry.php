@@ -377,7 +377,7 @@ final class Registry {
 			),
 			self::PREFIX . 'trash-items'       => array(
 				'label'       => 'Move domains or listings to the trash',
-				'description' => 'Moves up to 100 domains or listings to the trash. Nothing is deleted permanently; restore-items or the trash in the admin brings them back. A trashed domain stops showing on the site; its offers are kept (offers_kept). dry_run is ON by default: the first call lists what would go and moves nothing. Show the list to the user, get a yes, then call again with dry_run false. Items already in the trash are skipped.',
+				'description' => 'Moves up to 100 domains or listings to the trash. Nothing is deleted permanently; restore-items or the trash in the admin brings them back. A trashed domain stops showing on the site; its offers are kept (offers_kept). dry_run is ON by default: the first call lists what would go and moves nothing. Show the list to the user, get a yes, then call again with dry_run false. Items already in the trash are skipped. Refused (trash_disabled) when the site has the trash switched off.',
 				'properties'  => array(
 					'items'   => array(
 						'type'     => 'array',
