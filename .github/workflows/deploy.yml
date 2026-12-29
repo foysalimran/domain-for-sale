@@ -6,12 +6,32 @@ on:
       - "*.*.*"
 
 permissions:
-  contents: write
+  contents: read
 
 jobs:
+  # Release gate: the deploy job runs only when php74 passed on the exact
+  # commit being tagged.
+  gate:
+    name: Required checks on the tagged commit
+    runs-on: ubuntu-latest
+    permissions:
+      checks: read
+      contents: read
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v5
+
+      - name: php74 passed on this commit
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash tools/ci/require-checks.sh "$GITHUB_REPOSITORY" "$GITHUB_SHA" php74
+
   deploy:
     name: Deploy
+    needs: gate
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     steps:
       - name: Checkout
         uses: actions/checkout@v5
