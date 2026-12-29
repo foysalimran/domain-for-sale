@@ -920,9 +920,9 @@ CSS;
 
 		$options = get_option('dfs-opt');
 
-		$email_notification = isset($options['email_notification']) ? $options['email_notification'] : '';
+		$email_notification = Helpers::seller_email_enabled($options);
 		$dfs_target_mail    = isset($options['dfs-targetemail']) ? $options['dfs-targetemail'] : get_option('admin_email');
-		$email_subject      = isset($options['email_subject']) ? $options['email_subject'] : 'New Offer For ' . $domain;
+		$email_subject      = isset($options['email_subject']) ? $options['email_subject'] : __('New Domain Offer Received - {domain}', 'domain-for-sale');
 		// The saved template, or the default one when none is saved or it is
 		// blank, so the seller is notified without configuring anything.
 		$dfs_email_template = Helpers::seller_email_template($options['email_template'] ?? '');

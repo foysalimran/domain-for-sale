@@ -16,7 +16,7 @@
  * Plugin Name:       Domain For Sale
  * Plugin URI:        https://wpdomainforsale.com/
  * Description:       List every domain you own, give each its own landing page and real mapped domain, and manage offers from WordPress.
- * Version:           3.11.2
+ * Version:           3.11.3
  * Author:            ThemeAtelier
  * Author URI:        https://themeatelier.net/
  * License:           GPL-2.0+
@@ -41,7 +41,7 @@ use ThemeAtelier\DomainForSale\Includes\DomainForSale;
 use ThemeAtelier\DomainForSale\Includes\Domain_For_Sale_Activator;
 
 if (!defined('DOMAIN_FOR_SALE_VERSION')) {
-    define('DOMAIN_FOR_SALE_VERSION', '3.11.2');
+    define('DOMAIN_FOR_SALE_VERSION', '3.11.3');
 }
 if (!defined('DOMAIN_FOR_SALE_FILE')) {
     define('DOMAIN_FOR_SALE_FILE', __FILE__);
