@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="280" viewBox="0 0 420 280" role="img" aria-labelledby="title desc">
+  <title id="title">Layout 03 preview</title>
+  <desc id="desc">Minimal domain sale layout with hero, statistics, offer form, and portfolio grid.</desc>
+  <rect width="420" height="280" fill="#f8f7f5"/>
+  <rect x="0.5" y="0.5" width="419" height="279" fill="none" stroke="#dedbd5"/>
+  <text x="210" y="45" fill="#777" font-family="Arial, sans-serif" font-size="8" letter-spacing="3" text-anchor="middle">PREMIUM DOMAIN</text>
+  <rect x="84" y="68" width="252" height="22" rx="2" fill="#0d0d0f"/>
+  <rect x="126" y="104" width="168" height="8" rx="4" fill="#b8b5ae"/>
+  <rect x="150" y="120" width="120" height="8" rx="4" fill="#c9c6bf"/>
+  <rect x="140" y="148" width="68" height="22" fill="#0d0d0f"/>
+  <rect x="214" y="148" width="68" height="22" fill="#f8f7f5" stroke="#0d0d0f"/>
+  <line x1="0" y1="198" x2="420" y2="198" stroke="#dedbd5"/>
+  <line x1="105" y1="198" x2="105" y2="248" stroke="#dedbd5"/>
+  <line x1="210" y1="198" x2="210" y2="248" stroke="#dedbd5"/>
+  <line x1="315" y1="198" x2="315" y2="248" stroke="#dedbd5"/>
+  <g fill="#0d0d0f" font-family="Arial, sans-serif">
+    <text x="24" y="222" font-size="15" font-weight="700">11 yrs</text>
+    <text x="129" y="222" font-size="15" font-weight="700">16 chars</text>
+    <text x="234" y="222" font-size="15" font-weight="700">.com</text>
+    <text x="339" y="222" font-size="15" font-weight="700">SEO</text>
+  </g>
+</svg>

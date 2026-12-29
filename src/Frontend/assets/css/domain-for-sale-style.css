@@ -1,0 +1,1993 @@
+@charset "UTF-8";
+.domain-listing-preloader {
+  background-color: #fff;
+  background-image: url(../images/preloader.svg);
+  background-repeat: no-repeat;
+  background-position: center center;
+  position: absolute;
+  z-index: 15;
+  width: 100%;
+  height: 100%;
+  visibility: visible;
+}
+
+.dfs {
+  width: 100%;
+  min-height: calc(100vh - 120px);
+  padding: 60px 0;
+}
+.dfs * {
+  box-sizing: border-box;
+  font-family: var(--body_font_family);
+  font-weight: var(--body_font_weight);
+  font-style: var(--body_font_style);
+  text-transform: var(--body_text_transform);
+  font-size: var(--body_font_size);
+  line-height: var(--body_line_height);
+}
+@media screen and (max-width: 1024px) {
+  .dfs * {
+    font-size: var(--body_tablet_font_size);
+    line-height: var(--body_tablet_line_height);
+  }
+}
+@media screen and (max-width: 767px) {
+  .dfs * {
+    font-size: var(--body_mobile_font_size);
+    line-height: var(--body_mobile_line_height);
+  }
+}
+.dfs.bg_overlay {
+  position: relative;
+  color: #fff;
+  background-image: var(--background_image);
+  background-repeat: var(--background_repeat);
+  background-position: var(--background_position);
+  background-size: var(--background_size);
+}
+.dfs.bg_overlay::before {
+  content: " ";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  background-color: var(--dfs_overlay);
+}
+.dfs__container {
+  width: 100%;
+  height: 100%;
+  max-width: var(--dfs_container_width);
+  flex-grow: 1;
+  margin: 0 auto;
+  display: flex;
+  gap: var(--dfs_gap);
+  min-height: inherit;
+  position: relative;
+  z-index: 1;
+}
+@media screen and (max-width: 1024px) {
+  .dfs__container {
+    flex-wrap: wrap;
+  }
+}
+.dfs__wrapper {
+  padding: 0 15px;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  justify-content: center;
+}
+.dfs__wrapper__form {
+  width: 100%;
+  transition: all 0.3s ease-in-out;
+}
+.dfs__content {
+  text-align: center;
+  color: var(--sale_content_color);
+  max-width: 480px;
+  margin-left: 0;
+}
+.dfs__price {
+  background-color: var(--primary);
+  font-size: 18px;
+  line-height: 18px;
+  position: relative;
+  margin-bottom: 24px;
+}
+.dfs__price p {
+  padding: 10px 15px;
+}
+@media screen and (max-width: 768px) {
+  .dfs__price p {
+    padding: 6px 10px;
+  }
+}
+.dfs__price::before {
+  content: " ";
+  position: absolute;
+  top: -5px;
+  left: -5px;
+  right: -5px;
+  bottom: -5px;
+  background-color: var(--primary);
+  opacity: 0.6;
+  z-index: -1;
+}
+.dfs .dfs__title {
+  margin-bottom: 20px;
+}
+.dfs .dfs__title div {
+  word-break: break-word;
+  margin: 0;
+  color: var(--domain_name_color);
+  font-family: var(--domain_name_font_family);
+  font-weight: var(--domain_name_font_weight);
+  font-style: var(--domain_name_font_style);
+  text-transform: var(--domain_name_text_transform);
+  font-size: var(--domain_name_font_size);
+  line-height: var(--domain_name_line_height);
+}
+@media screen and (max-width: 1024px) {
+  .dfs .dfs__title div {
+    font-size: var(--domain_name_tablet_font_size);
+    line-height: var(--domain_name_tablet_line_height);
+  }
+}
+@media screen and (max-width: 767px) {
+  .dfs .dfs__title div {
+    font-size: var(--domain_name_mobile_font_size);
+    line-height: var(--domain_name_mobile_line_height);
+  }
+}
+.dfs .dfs__subtitle {
+  margin-top: 15px;
+  margin-bottom: 21px;
+  padding-bottom: 21px;
+  position: relative;
+}
+.dfs .dfs__subtitle:before {
+  content: " ";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  width: 100%;
+  max-width: 80px;
+  height: 3px;
+  margin: 0 auto;
+  background-color: var(--primary);
+}
+.dfs .dfs__subtitle div {
+  color: #fff;
+  margin: 0;
+  color: var(--sale_title_color);
+  font-family: var(--sale_title_font_family);
+  font-weight: var(--sale_title_font_weight);
+  font-style: var(--sale_title_font_style);
+  text-transform: var(--sale_title_text_transform);
+  font-size: var(--sale_title_font_size);
+  line-height: var(--sale_title_line_height);
+}
+@media screen and (max-width: 1024px) {
+  .dfs .dfs__subtitle div {
+    font-size: var(--sale_title_tablet_font_size);
+    line-height: var(--sale_title_tablet_line_height);
+  }
+}
+@media screen and (max-width: 767px) {
+  .dfs .dfs__subtitle div {
+    font-size: var(--sale_title_mobile_font_size);
+    line-height: var(--sale_title_mobile_line_height);
+  }
+}
+.dfs__contact_info__title {
+  position: relative;
+  margin-top: 30px;
+  margin-bottom: 19px;
+  padding-bottom: 10px;
+  font-size: 20px;
+  line-height: 30px;
+}
+.dfs__contact_info__title:before {
+  content: " ";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  width: 70px;
+  height: 3px;
+  margin: 0 auto;
+  background-color: var(--primary);
+}
+.dfs__contact_info p {
+  margin-bottom: 16px;
+  margin-top: 0;
+}
+.dfs .dfs__contact {
+  /* The white card is the `:before` on the block below, stretched to all
+     four edges, and the panel carried no padding of its own — so the
+     title, every field and the submit button sat hard against the white.
+     Stacked one field per row that read as a deliberate full-bleed; paired
+     into two columns it reads as the right-hand field being clipped by the
+     card edge. 24px matches the single page's own card.
+
+     Not on `&__faq` beside it: that pads `&__faq__content` instead, and
+     both would double it. Layout 03 sets this back to `unset` — it hides
+     the `:before`, so there is no card there for anything to touch, and
+     the popup variant zeroes it too and pads its scrolling box instead. */
+  padding: 24px;
+}
+.dfs .dfs__contact .dfs-card {
+  border-radius: 0;
+}
+.dfs .dfs__contact {
+  /* An auction replaces the form with a card that brings its own padding
+     and squares off its corners to sit flush in this panel. Padding here
+     would inset it, leaving square corners floating in a white margin. */
+}
+.dfs .dfs__contact:has(.dfs-card) {
+  padding: 0;
+}
+.dfs .dfs__contact, .dfs .dfs__faq {
+  max-width: 480px;
+  width: 100%;
+  position: relative;
+  border-top: 5px solid var(--primary);
+}
+.dfs .dfs__contact:before, .dfs .dfs__faq:before {
+  position: absolute;
+  content: "";
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: #fff;
+  opacity: 0.9;
+  z-index: -1;
+}
+.dfs .dfs__contact__title div, .dfs .dfs__faq__title div {
+  margin-bottom: 8px;
+  font-size: 32px;
+  text-align: start;
+  margin-top: 0;
+}
+.dfs .dfs__contact__title div, .dfs .dfs__faq__title div {
+  margin-bottom: 15px;
+  text-align: start;
+  margin-top: 0;
+  color: var(--form_title_color);
+  font-family: var(--form_title_font_family);
+  font-weight: var(--form_title_font_weight);
+  font-style: var(--form_title_font_style);
+  text-transform: var(--form_title_text_transform);
+  font-size: var(--form_title_font_size);
+  line-height: var(--form_title_line_height);
+}
+@media screen and (max-width: 1024px) {
+  .dfs .dfs__contact__title div, .dfs .dfs__faq__title div {
+    font-size: var(--form_title_tablet_font_size);
+    line-height: var(--form_title_tablet_line_height);
+  }
+}
+@media screen and (max-width: 767px) {
+  .dfs .dfs__contact__title div, .dfs .dfs__faq__title div {
+    font-size: var(--form_title_mobile_font_size);
+    line-height: var(--form_title_mobile_line_height);
+  }
+}
+.dfs .dfs__contact form label {
+  display: block;
+  margin-bottom: 1px;
+  font-size: 14px;
+  line-height: 24px;
+  font-weight: 400;
+  color: #000;
+  text-align: start;
+}
+.dfs .dfs__contact form label span span, .dfs .dfs__contact form label.error {
+  color: #ff0000;
+  font-size: 14px;
+}
+.dfs .dfs__contact form form input:focus:invalid,
+.dfs .dfs__contact form form textarea:focus:invalid,
+.dfs .dfs__contact form form select:focus:invalid {
+  border: 1px solid #ccc;
+  color: #000;
+}
+.dfs .dfs__contact form input,
+.dfs .dfs__contact form textarea {
+  padding: 10px 12px;
+  border-radius: 8px;
+  box-shadow: none;
+  font-weight: 400;
+  text-overflow: ellipsis;
+  width: 100%;
+  max-width: 100%;
+  border: 1px solid #e2e8f0;
+  color: #0f172a;
+  font-size: 15px;
+  line-height: 1.5;
+  text-align: left;
+  background-color: #fff;
+}
+/* Text/number/email fields only — not the submit button or the checkbox/radio
+   rules below, which already set their own background and border and must
+   keep doing so. !important guards against a theme's own global form reset
+   winning the cascade; scoped narrowly so it can't also beat this form's own
+   more specific submit-button styling the way an unscoped `input` rule did. */
+.dfs .dfs__contact form input:not([type=submit]):not([type=checkbox]):not([type=radio]),
+.dfs .dfs__contact form textarea {
+  border: 1px solid #e2e8f0 !important;
+  background: #ffffff !important;
+}
+.dfs .dfs__contact form input:focus,
+.dfs .dfs__contact form textarea:focus {
+  outline: none;
+  border: 1px solid var(--primary, #1abc9c) !important;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+.dfs .dfs__contact form input[type=submit],
+.dfs .dfs__contact form textarea[type=submit] {
+  cursor: pointer;
+  font-weight: 600;
+  background-color: var(--primary);
+  padding: 12px 18px;
+  border-radius: 8px;
+  margin-top: 5px;
+  transition: color 0.25s, background-color 0.25s ease-in-out;
+  -webkit-transition: color 0.25s, background-color 0.25s ease-in-out;
+  border-width: 0;
+  font-size: 16px;
+  line-height: 26px;
+  color: #fff;
+  text-align: center;
+}
+.dfs .dfs__contact form input[type=submit]:hover,
+.dfs .dfs__contact form textarea[type=submit]:hover {
+  background-color: var(--secondary);
+}
+.dfs .dfs__contact form input[type=checkbox], .dfs .dfs__contact form input[type=radio],
+.dfs .dfs__contact form textarea[type=checkbox],
+.dfs .dfs__contact form textarea[type=radio] {
+  width: auto;
+  padding: 0;
+  border-radius: 0;
+}
+.dfs .dfs__contact form ul {
+  margin: 0;
+  padding: 0;
+  margin-top: 20px;
+}
+.dfs .dfs__contact form ul li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 15px;
+}
+.dfs .dfs__contact form ul li span.title {
+  font-weight: 600;
+}
+.dfs .dfs__contact form .input_checkbox {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin-bottom: 10px;
+}
+.dfs .dfs__contact form .input_checkbox input {
+  margin-bottom: 2px;
+}
+.dfs .dfs__contact form .form_field:not(:last-child) {
+  margin-bottom: 10px;
+}
+.dfs .dfs__contact.dfs__form_popup {
+  position: absolute;
+  left: 50%;
+  bottom: 100px;
+  overflow: hidden;
+  transition: all 0.3s;
+  opacity: 0;
+  visibility: hidden;
+  transform: translate(-50%, 100px);
+  padding: 0;
+  /* The padding belongs to the scrolling box rather than the panel around
+     it: put on the panel, the top and bottom insets scroll away with the
+     content and the last field ends up flush against the bottom edge.
+     Without it at all — which is what `padding: 0` above used to mean,
+     since .dfs__contact carries none of its own — the heading and every
+     field sat hard against the white. */
+}
+.dfs .dfs__contact.dfs__form_popup .dfs__form_popup__wrapper {
+  max-height: 600px;
+  padding: 24px;
+  /* `scroll` shows the track on forms short enough not to need it, and
+     the gutter it reserves eats into the right-hand padding. */
+  overflow-y: auto;
+  scrollbar-width: thin;
+}
+@media screen and (max-height: 850px) {
+  .dfs .dfs__contact.dfs__form_popup .dfs__form_popup__wrapper {
+    max-height: 400px;
+  }
+}
+@media screen and (max-width: 767px) {
+  .dfs .dfs__contact.dfs__form_popup .dfs__form_popup__wrapper {
+    padding: 20px;
+  }
+}
+.dfs .dfs__contact.dfs__form_popup .dfs__form_popup__wrapper::-webkit-scrollbar {
+  width: 0.5em;
+  height: 0.5em;
+}
+.dfs .dfs__contact.dfs__form_popup .dfs__form_popup__wrapper::-webkit-scrollbar-track {
+  background-color: #dddddd;
+  margin-block: 0.5em;
+}
+.dfs .dfs__contact.dfs__form_popup .dfs__form_popup__wrapper::-webkit-scrollbar-thumb {
+  background: var(--primary);
+}
+.dfs .dfs__contact.dfs__form_popup .dfs__form_popup__wrapper::-webkit-scrollbar-thumb:hover {
+  opacity: 0.2;
+}
+.dfs .dfs__contact.dfs__form_popup {
+  /* One panel is shown at a time: the page's own form, or the form for
+     whichever recommendation was clicked. `display: none` is spelled out
+     because the panel is a flex/grid context in some layouts, which beats
+     the browser's default styling of the hidden attribute. */
+}
+.dfs .dfs__contact.dfs__form_popup .dfs__form_popup__panel[hidden] {
+  display: none;
+}
+.dfs .dfs__contact.dfs__form_popup {
+  /* Which domain this form is for. The heading above it is the seller's
+     configured "Make an Offer" wording and says nothing about which name
+     is being offered on, which only matters once the popup can show more
+     than one. */
+}
+.dfs .dfs__contact.dfs__form_popup .dfs__form_popup__for {
+  margin: -10px 0 18px;
+  font-weight: 600;
+  color: var(--primary);
+  word-break: break-word;
+}
+.dfs .dfs__contact.dfs__form_popup.form_active {
+  opacity: 1;
+  visibility: visible;
+  transform: translate(-50%, 0);
+}
+.dfs .dfs__faq {
+  margin: 0 auto;
+}
+.dfs .dfs__faq__content {
+  max-height: 450px;
+  /* Same reasoning as the form popup: .dfs__faq carries no padding of its
+     own, so without this the heading and every row sit hard against the
+     panel. It goes on the scrolling box rather than the panel around it
+     so the top and bottom insets do not scroll away with the list. */
+  padding: 24px;
+  overflow-y: auto;
+  scrollbar-width: thin;
+}
+@media screen and (max-width: 767px) {
+  .dfs .dfs__faq__content {
+    padding: 20px;
+  }
+}
+.dfs .dfs__faq__content::-webkit-scrollbar {
+  width: 0.4em;
+  height: 0.5em;
+}
+.dfs .dfs__faq__content::-webkit-scrollbar-track {
+  background-color: #f1f0f0;
+  margin-block: 0.5em;
+}
+.dfs .dfs__faq__content::-webkit-scrollbar-thumb {
+  background-color: var(--primary);
+}
+.dfs .dfs__faq__content::-webkit-scrollbar-thumb:hover {
+  opacity: 0.2;
+}
+.dfs .dfs__faq__title div {
+  position: relative;
+  margin: 0 0 35px;
+  padding-bottom: 10px;
+  text-align: start;
+  color: var(--faq_title_color);
+  font-family: var(--faq_title_font_family);
+  font-weight: var(--faq_title_font_weight);
+  font-style: var(--faq_title_font_style);
+  text-transform: var(--faq_title_text_transform);
+  font-size: var(--faq_title_font_size);
+  line-height: var(--faq_title_line_height);
+}
+@media screen and (max-width: 1024px) {
+  .dfs .dfs__faq__title div {
+    font-size: var(--faq_title_tablet_font_size);
+    line-height: var(--faq_title_tablet_line_height);
+  }
+}
+@media screen and (max-width: 767px) {
+  .dfs .dfs__faq__title div {
+    font-size: var(--faq_title_mobile_font_size);
+    line-height: var(--faq_title_mobile_line_height);
+  }
+}
+.dfs .dfs__faq__title div::before {
+  content: " ";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  max-width: 50px;
+  border-bottom: 2px solid var(--primary);
+}
+.dfs .dfs__faq__answer {
+  overflow: hidden;
+  max-height: 0;
+  opacity: 0;
+  transition: all 0.3s ease;
+  color: #000;
+}
+.dfs .dfs__faq__answer p {
+  margin: 0;
+}
+.dfs .dfs__faq_item:not(:last-child) {
+  margin-bottom: 10px;
+}
+.dfs .dfs__faq_item.faq_active .dfs__faq__question div {
+  color: var(--faq_question_hover_color);
+}
+.dfs .dfs__faq_item.faq_active a i {
+  color: var(--faq_question_hover_color);
+}
+.dfs .dfs__faq_item.faq_active .dfs__faq__answer {
+  max-height: 200px;
+  opacity: 1;
+  transition: all 0.3s ease;
+  margin-top: 10px;
+  padding-bottom: 10px;
+}
+.dfs .dfs__faq__question {
+  display: grid;
+  grid-template-columns: 1fr 30px;
+  align-items: center;
+  gap: 20px;
+  justify-content: space-between;
+}
+.dfs .dfs__faq__question:not(:last-child) {
+  margin-bottom: 8px;
+}
+.dfs .dfs__faq__question div {
+  margin: 0;
+  transition: all 0.3s;
+}
+.dfs .dfs__faq__question div:hover {
+  color: var(--faq_question_hover_color);
+  cursor: pointer;
+}
+.dfs .dfs__faq__question div {
+  color: var(--faq_question_color);
+  font-family: var(--faq_question_font_family);
+  font-weight: var(--faq_question_font_weight);
+  font-style: var(--faq_question_font_style);
+  text-transform: var(--faq_question_text_transform);
+  font-size: var(--faq_question_font_size);
+  line-height: var(--faq_question_line_height);
+}
+@media screen and (max-width: 1024px) {
+  .dfs .dfs__faq__question div {
+    font-size: var(--faq_question_tablet_font_size);
+    line-height: var(--faq_question_tablet_line_height);
+  }
+}
+@media screen and (max-width: 767px) {
+  .dfs .dfs__faq__question div {
+    font-size: var(--faq_question_mobile_font_size);
+    line-height: var(--faq_question_mobile_line_height);
+  }
+}
+.dfs .dfs__faq__question div {
+  /* A row whose icon opens the offer panel puts the way through to the
+     domain's own page on its NAME, so that title is an <a> where every
+     other row's is a bare text node. `.dfs *` sets body typography on
+     each descendant, and a rule on the element beats what it would
+     otherwise inherit from this div — so the linked title came out at
+     body size and weight while its neighbours kept the heading's, and
+     one row in the list looked like a different kind of thing.
+     Typography only — colour and the underline are already handled by
+     the `.dfs__faq__link` rule further down, which also owns the hover
+     colour; repeating them here would outrank that hover and kill it. */
+}
+.dfs .dfs__faq__question div .dfs__faq__link {
+  font-family: inherit;
+  font-weight: inherit;
+  font-style: inherit;
+  text-transform: inherit;
+  font-size: inherit;
+  line-height: inherit;
+  letter-spacing: inherit;
+}
+.dfs .dfs__faq__question a {
+  transition: all 0.3s;
+}
+.dfs .dfs__faq__question a i {
+  color: var(--faq_question_color);
+}
+.dfs .dfs__faq__question a:hover i {
+  color: var(--faq_question_hover_color);
+}
+.dfs .dfs__faq .btn-link {
+  color: #222;
+  font-size: 18px;
+  line-height: 30px;
+  transition: color 0.25s ease-in-out;
+  text-align: end;
+  text-decoration: none;
+}
+.dfs .dfs__faq {
+  /* The offer icon is a button, not a link — it opens the form in place
+     rather than going anywhere — so it is stripped back to the link it
+     sits beside instead of inheriting the browser's button chrome. */
+}
+.dfs .dfs__faq button.btn-link {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: none;
+  font-family: inherit;
+  cursor: pointer;
+}
+.dfs .dfs__faq button.btn-link:hover, .dfs .dfs__faq button.btn-link:focus-visible {
+  color: var(--faq_question_hover_color);
+}
+.dfs .dfs__faq {
+  /* The way through to the domain's own page, now that the icon beside it
+     opens a form. Deliberately invisible as a link: the heading already
+     reads as one, and underlining it would change a design nothing else
+     about this row changed. */
+}
+.dfs .dfs__faq__link {
+  color: inherit;
+  text-decoration: none;
+}
+.dfs .dfs__faq__link:hover, .dfs .dfs__faq__link:focus-visible {
+  color: var(--faq_question_hover_color);
+}
+.dfs .dfs__form {
+  position: absolute;
+  bottom: 0;
+  z-index: 99;
+}
+.dfs .dfs__form__btn {
+  position: absolute;
+  left: 50%;
+  bottom: 30px;
+  transform: translateX(-50%);
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  border: none;
+  background-color: var(--primary);
+  color: #fff;
+  transition: all 0.3s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  padding: 0;
+  z-index: 999;
+}
+.dfs .dfs__form__btn:hover {
+  background-color: var(--secondary);
+}
+.dfs .dfs__form__btn:focus {
+  outline: none;
+  background-color: var(--primary);
+}
+.dfs .dfs__form__btn.btn_active {
+  transform: translateX(-50%) rotate(45deg);
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.25);
+  background-color: var(--secondary);
+}
+.dfs.layout_02 {
+  position: relative;
+}
+.dfs.layout_02 .dfs__contact:before {
+  opacity: 1;
+}
+
+
+.testimonial-required-message {
+  padding: 10px 0;
+  color: #000;
+}
+
+.form_error {
+  margin-top: 10px;
+  color: #000;
+}
+
+/* The footnote a form prints under its submit button — the offer, payment and
+   bid forms each print their own, from their own setting. Declared here as
+   well as in domain-for-sale-page.css so the line is styled in the shortcode
+   layouts too, which do not load that stylesheet. The values match
+   `.dfs-card__fineprint` there, so whichever of the two rules a page ends up
+   applying, the line looks the same. */
+/* The seller's own payment button, standing where the purchase form would
+   have. Deliberately close to unstyled: it arrives with the provider's own
+   styling, and anything opinionated here would fight it. The margin collapse
+   guards are so a provider wrapper carrying its own top margin does not push
+   itself away from the card edge. */
+.dfs-embed-purchase {
+  display: block;
+  width: 100%;
+}
+.dfs-embed-purchase > :first-child {
+  margin-top: 0;
+}
+.dfs-embed-purchase > :last-child {
+  margin-bottom: 0;
+}
+
+.dfs-form__fineprint {
+  margin: 14px 0 0;
+  font-size: 12px;
+  line-height: 1.5;
+  color: #64748b;
+}
+
+.dfs-verify-msg {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  z-index: 9999;
+  padding: 15px;
+  max-width: 260px;
+  border-radius: 2px;
+}
+
+.dfs_toggle_wrapper {
+  display: grid;
+  align-items: center;
+  justify-content: center;
+  grid-template-columns: 1fr 1fr;
+  max-width: 90%;
+  margin: 0 auto;
+  margin-bottom: 10px;
+}
+.dfs_toggle_wrapper .dfs_buttons_wrapper {
+  position: relative;
+}
+.dfs_toggle_wrapper .dfs_button {
+  width: 100%;
+  padding: 1rem 2rem;
+  max-width: 100%;
+  font-size: 14px;
+  text-decoration: none;
+  text-transform: uppercase;
+  background-color: var(--primary);
+  display: block;
+  border: none;
+  color: #fff;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+.dfs_toggle_wrapper .dfs_button:focus {
+  outline: none;
+}
+.dfs_toggle_wrapper .dfs_button:hover, .dfs_toggle_wrapper .dfs_button.active {
+  background-color: var(--secondary);
+}
+.dfs_toggle_wrapper .dfs_button--left {
+  border-radius: 50px 0 0 50px;
+}
+.dfs_toggle_wrapper .dfs_button--right {
+  border-radius: 0 50px 50px 0;
+}
+.dfs_toggle_wrapper .dfs_button-connector {
+  position: absolute !important;
+  z-index: 9;
+  overflow: hidden;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 100%;
+  background-color: #fff;
+  -webkit-box-shadow: 0 0 0 5px rgba(255, 255, 255, 0.3);
+  box-shadow: 0 0 0 5px rgba(255, 255, 255, 0.3);
+  color: #27374c;
+  text-transform: uppercase;
+  font-size: 12px;
+  line-height: 30px;
+  -webkit-transform: translate(50%, -50%);
+  -ms-transform: translate(50%, -50%);
+  transform: translate(50%, -50%);
+  top: 50%;
+  right: 0;
+}
+
+/* ─── Domain listing ──────────────────────────────────────────────────────
+   The [domain_listing] block: intro, buyer filter bar, cards and pager.
+   Card chrome (border, radius, padding, shadow, background) comes from CSS
+   custom properties so a style preset sets the baseline and the listing's
+   Advanced styling can override any single part of it.
+   ------------------------------------------------------------------------ */
+.dfs_listing {
+  /* ── Palette ──────────────────────────────────────────────────────────── */
+  --dfs_ink: #0f172a;
+  --dfs_ink_soft: #64748b;
+  --dfs_ink_faint: #64748b;
+  --dfs_line: #e2e8f0;
+  --dfs_line_strong: #cbd5e1;
+  --dfs_surface: #ffffff;
+  /* The brand colour, injected per listing from Settings → Brand colour. The
+     literals here are only a fallback for theme overrides that render cards
+     without the inline custom properties, so they mirror that setting's own
+     default rather than inventing a second colour. */
+  --dfs_accent: var(--dfs-accent, #1abc9c);
+  --dfs_accent_rgb: 37, 99, 235;
+  /* The Secondary Color, for the hover state of anything filled with the
+     brand. Injected per listing beside --dfs_accent; the literal is only the
+     same kind of fallback as the one above. */
+  --dfs_accent_hover: var(--dfs-accent-hover, #0f172a);
+  /* Brand tints, mixed from the same channels so they track the setting
+     instead of being three hand-picked blues that drift apart. */
+  --dfs_accent_wash: rgba(var(--dfs_accent_rgb), 0.06);
+  --dfs_accent_tint: rgba(var(--dfs_accent_rgb), 0.1);
+  --dfs_accent_line: rgba(var(--dfs_accent_rgb), 0.3);
+  /* The "New" badge is deliberately outside the brand ramp — see the badge
+     rules below. */
+  --dfs_new_bg: #dcfce7d8;
+  --dfs_new_ink: #15803d;
+  /* ── Type scale ───────────────────────────────────────────────────────── */
+  --dfs_text_xs: 11px;
+  --dfs_text_sm: 14px;
+  --dfs_text_md: 16px;
+  /* ── Spacing scale ────────────────────────────────────────────────────── */
+  --dfs_space_xs: 8px;
+  --dfs_space_sm: 12px;
+  --dfs_space_md: 16px;
+  --dfs_space_lg: 24px;
+  --dfs_space_xl: 32px;
+  /* ── Shape and control metrics ────────────────────────────────────────── */
+  --dfs_radius_sm: 8px;
+  --dfs_radius_md: 10px;
+  --dfs_radius_lg: 12px;
+  --dfs_control_h: 40px;
+  --dfs_control_px: 16px;
+  --dfs_chip_h: 32px;
+  /* One template drives the list view's header and every row, so the columns
+     stay aligned without the rows knowing about each other. */
+  --dfs_list_cols: minmax(150px, 1.5fr) minmax(110px, 0.9fr) minmax(0, 2.4fr) 110px 140px;
+  /* Preset baselines; each may be overridden by an inline custom property. */
+  --domain_border: 1px solid transparent;
+  --domain_border_radius: 12px;
+  --domain_inner_padding: 20px;
+  --domain_box_shadow: 0 1px 2px rgba(15, 23, 42, 0.06), 0 8px 24px -12px rgba(15, 23, 42, 0.18);
+  --domain_background_color: var(--dfs_surface);
+  --domain_background_hover_color: var(--dfs_surface);
+  box-sizing: border-box;
+  color: var(--dfs_ink);
+}
+.dfs_listing * {
+  box-sizing: border-box;
+}
+.dfs_listing--bordered {
+  --domain_border: 1px solid var(--dfs_line);
+  --domain_box_shadow: none;
+}
+.dfs_listing--flat {
+  --domain_border: 1px solid transparent;
+  --domain_box_shadow: none;
+  --domain_background_color: #f8fafc;
+  --domain_background_hover_color: #f1f5f9;
+}
+.dfs_listing--minimal {
+  --domain_border: 0;
+  --domain_border_radius: 0;
+  --domain_inner_padding: 0 0 20px;
+  --domain_box_shadow: none;
+  --domain_background_color: transparent;
+  --domain_background_hover_color: transparent;
+}
+.dfs_listing--minimal .dfs_domains--grid .dfs_domain {
+  border-bottom: 1px solid var(--dfs_line);
+}
+
+/* An <h2> and a <p> in post content, so the theme's heading rules have to be
+   beaten on the properties that decide the block's rhythm. */
+.dfs_listing .dfs_listing_intro {
+  margin: 0 0 var(--dfs_space_lg);
+}
+.dfs_listing .dfs_listing_intro .dfs_listing_heading {
+  margin: 0 0 var(--dfs_space_xs) !important;
+  padding: 0 !important;
+  color: var(--dfs_ink);
+  font-size: 32px !important;
+  font-weight: 700 !important;
+  line-height: 1.2 !important;
+  letter-spacing: -0.02em;
+}
+.dfs_listing .dfs_listing_intro .dfs_listing_lede {
+  margin: 0 !important;
+  padding: 0 !important;
+  max-width: 60ch;
+  color: var(--dfs_ink_soft);
+  font-size: 15px !important;
+  font-weight: 400 !important;
+  line-height: 1.6 !important;
+}
+@media screen and (max-width: 600px) {
+  .dfs_listing .dfs_listing_intro .dfs_listing_heading {
+    font-size: 26px !important;
+  }
+}
+
+/* ─── Filter bar ───────────────────────────────────────────────────────────
+   Everything here is nested under .dfs_listing on purpose. The listing block
+   renders outside the plugin's `.dfs` wrapper, so a single-class selector sits
+   at (0,1,0) and loses to the ordinary theme rules that style `input`,
+   `select` and `button` inside post content — which is what stripped the
+   search field's padding and repainted the layout buttons. The extra class
+   buys a level, and the reset below neutralises what themes hand us.
+   ------------------------------------------------------------------------ */
+.dfs_listing select {
+  border: 1px solid var(--dfs_line) !important;
+}
+.dfs_listing input,
+.dfs_listing select,
+.dfs_listing button,
+.dfs_listing textarea {
+  box-sizing: border-box;
+  margin: 0;
+  box-shadow: none;
+  font-family: inherit;
+  font-size: var(--dfs_text_sm);
+  font-weight: 400;
+  line-height: 1.4;
+  letter-spacing: normal;
+  text-transform: none;
+}
+.dfs_listing {
+  /* Native chrome removed so every control shares one border, radius and
+     height instead of three per-platform ones. */
+}
+.dfs_listing input,
+.dfs_listing select,
+.dfs_listing button {
+  -webkit-appearance: none;
+  appearance: none;
+}
+.dfs_listing button {
+  cursor: pointer;
+  text-decoration: none;
+}
+.dfs_listing input:focus-visible,
+.dfs_listing select:focus-visible,
+.dfs_listing button:focus-visible {
+  outline: none !important;
+  outline-offset: 2px;
+}
+.dfs_listing {
+  /* Themes routinely set these on bare elements, and a plugin control has to
+     win to be the size and shape it says it is. */
+}
+.dfs_listing .dfs_control {
+  height: var(--dfs_control_h) !important;
+  padding: 0 var(--dfs_control_px) !important;
+  font-size: var(--dfs_text_sm) !important;
+  font-weight: 400;
+  border: 1px solid var(--dfs_line) !important;
+  border-radius: var(--dfs_radius_md) !important;
+  /* Themes commonly paint buttons with a `background` shorthand, which beats
+     an unflagged longhand here. This is the declaration that had the layout
+     switch rendering in the theme's colour instead of the brand's. */
+  background-color: var(--dfs_surface) !important;
+  color: var(--dfs_ink) !important;
+  transition: border-color 0.15s ease, background-color 0.15s ease, color 0.15s ease;
+}
+.dfs_listing .dfs_control:hover {
+  border-color: var(--dfs_line_strong) !important;
+}
+
+.dfs_listing .dfs_filter_bar {
+  margin-bottom: var(--dfs_space_lg);
+}
+
+.dfs_listing .dfs_filter_row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--dfs_space_sm);
+}
+
+/* ── Search ─────────────────────────────────────────────────────────────── */
+.dfs_listing .dfs_filter_search {
+  position: relative;
+  display: flex;
+  align-items: center;
+  flex: 1 1 320px;
+  min-width: 0;
+}
+.dfs_listing .dfs_filter_search .dfs_search_icon {
+  position: absolute;
+  left: 15px;
+  width: 16px;
+  height: 16px;
+  color: var(--dfs_ink_faint);
+  pointer-events: none;
+}
+.dfs_listing .dfs_filter_search input {
+  width: 100%;
+  /* Left padding clears the icon; without winning the cascade here the glyph
+     lands on top of the placeholder. */
+  padding: 0 16px 0 41px !important;
+}
+.dfs_listing .dfs_filter_search input::placeholder {
+  color: var(--dfs_ink_faint);
+  opacity: 1;
+}
+.dfs_listing .dfs_filter_search input::-webkit-search-cancel-button {
+  -webkit-appearance: none;
+}
+.dfs_listing .dfs_filter_search:focus-within .dfs_search_icon {
+  color: var(--dfs_accent);
+}
+
+/* ── Sort ───────────────────────────────────────────────────────────────── */
+.dfs_listing .dfs_filter_sort {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--dfs_space_xs);
+  margin: 0;
+  font-size: var(--dfs_text_sm);
+  color: var(--dfs_ink_soft);
+}
+.dfs_listing .dfs_filter_sort .dfs_filter_sort_label {
+  flex: 0 0 auto;
+  color: var(--dfs_ink_soft);
+}
+.dfs_listing .dfs_filter_sort select {
+  /* appearance:none took the native arrow with it, so the control draws its
+     own — one chevron on every platform rather than three. */
+  padding-right: 34px !important;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%2364748b' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  background-size: 12px 12px;
+}
+.dfs_listing .dfs_filter_sort select:focus-visible {
+  outline: none;
+}
+
+/* ── Filters toggle ─────────────────────────────────────────────────────── */
+.dfs_listing .dfs_filter_toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--dfs_space_xs);
+  /* Reads as a brand affordance in every state — it is the control that opens
+     the panel, not a neutral secondary button. */
+  border-color: var(--dfs_accent_line) !important;
+  background-color: var(--dfs_accent_wash) !important;
+  color: var(--dfs_accent) !important;
+  font-weight: 500;
+}
+.dfs_listing .dfs_filter_toggle:hover, .dfs_listing .dfs_filter_toggle[aria-expanded=true] {
+  border-color: var(--dfs_accent) !important;
+  background-color: var(--dfs_accent_tint) !important;
+}
+
+.dfs_listing .dfs_filter_count {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 18px;
+  height: 18px;
+  padding: 0 5px;
+  border-radius: 9px;
+  background: var(--dfs_accent);
+  color: #fff;
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1;
+}
+
+/* One segmented control, not two buttons with a gap: grid and list are two
+   states of a single choice, and a shared frame says so. The frame carries the
+   border and radius; the buttons inside carry only the fill. */
+.dfs_listing .dfs_layout_switch {
+  display: inline-flex;
+  height: var(--dfs_control_h);
+  padding: 3px;
+  border: 1px solid var(--dfs_line);
+  border-radius: var(--dfs_radius_md);
+  background-color: var(--dfs_surface);
+}
+.dfs_listing .dfs_layout_switch button {
+  min-width: 66px;
+  height: 100%;
+  padding: 0 16px;
+  justify-content: center;
+  border: 0 !important;
+  /* Inset by the frame's own padding so the active fill sits concentric
+     inside it rather than reading as a slightly-wrong rectangle. */
+  border-radius: calc(var(--dfs_radius_md) - 3px) !important;
+  background-color: transparent !important;
+  color: var(--dfs_ink_soft) !important;
+  font-size: var(--dfs_text_sm) !important;
+  font-weight: 500;
+  text-align: center;
+  white-space: nowrap;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+.dfs_listing .dfs_layout_switch button:hover {
+  color: var(--dfs_ink) !important;
+}
+.dfs_listing .dfs_layout_switch button.is-active {
+  background-color: var(--dfs_accent) !important;
+  color: #fff !important;
+}
+.dfs_listing .dfs_layout_switch {
+  /* Split from the rule above so the one brand-filled control in the listing
+     answers to the Secondary Color like every other brand button. Grouped with
+     it, hovering the active half did nothing at all. */
+}
+.dfs_listing .dfs_layout_switch button.is-active:hover {
+  background-color: var(--dfs_accent_hover) !important;
+  color: #fff !important;
+}
+
+/* ── Panel ──────────────────────────────────────────────────────────────── */
+.dfs_listing .dfs_filter_panel {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  align-items: start;
+  gap: var(--dfs_space_lg) var(--dfs_space_xl);
+  margin-top: var(--dfs_space_sm);
+  padding: var(--dfs_space_lg) var(--dfs_space_lg) var(--dfs_space_md);
+  border: 1px solid var(--dfs_line);
+  border-radius: var(--dfs_radius_lg);
+  background: var(--dfs_surface);
+}
+
+.dfs_listing .dfs_facet {
+  display: flex;
+  flex-direction: column;
+  gap: var(--dfs_space_sm);
+  min-width: 0;
+}
+
+.dfs_listing .dfs_facet_label {
+  font-size: var(--dfs_text_xs);
+  font-weight: 600;
+  line-height: 1.4;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--dfs_ink_faint);
+}
+
+/* Dropdown mode. The panel keeps its auto-fit grid, so a listing with two
+   facets and one with six both stay tidy; only the control inside each group
+   changes. */
+.dfs_listing .dfs_facet_select {
+  width: 100%;
+  height: 40px !important;
+  padding: 0 34px 0 12px !important;
+  border: 1px solid var(--dfs_line) !important;
+  border-radius: var(--dfs_radius_sm) !important;
+  background-color: var(--dfs_surface) !important;
+  color: var(--dfs_ink) !important;
+  font-size: var(--dfs_text_sm) !important;
+  /* appearance:none from the control reset took the native arrow, so the
+     select draws its own — one chevron on every platform. */
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%2364748b' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  background-size: 12px 12px;
+  cursor: pointer;
+  transition: border-color 0.15s ease;
+}
+.dfs_listing .dfs_facet_select:hover {
+  border-color: var(--dfs_line_strong) !important;
+}
+.dfs_listing .dfs_facet_select {
+  /* A chosen value is the dropdown's equivalent of an active chip. */
+}
+.dfs_listing .dfs_facet_select:not([data-dfs-empty="1"]):focus {
+  border-color: var(--dfs_line_strong) !important;
+}
+
+.dfs_listing .dfs_facet_choices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--dfs_space_xs);
+}
+
+.dfs_listing .dfs_facet_chip {
+  display: inline-flex;
+  align-items: center;
+  height: var(--dfs_chip_h) !important;
+  padding: 0 14px !important;
+  border: 1px solid var(--dfs_line) !important;
+  border-radius: 999px !important;
+  background-color: var(--dfs_surface);
+  color: var(--dfs_ink);
+  font-size: var(--dfs_text_sm) !important;
+  font-weight: 400;
+  line-height: 1;
+  white-space: nowrap;
+  transition: border-color 0.15s ease, background-color 0.15s ease, color 0.15s ease;
+}
+.dfs_listing .dfs_facet_chip:hover {
+  border-color: var(--dfs_line_strong) !important;
+}
+.dfs_listing .dfs_facet_chip.is-active {
+  border-color: var(--dfs_accent_line) !important;
+  background-color: var(--dfs_accent_tint) !important;
+  color: var(--dfs_accent) !important;
+  font-weight: 500;
+}
+
+/* ── Result count ───────────────────────────────────────────────────────── */
+.dfs_listing .dfs_result_count {
+  margin: var(--dfs_space_md) 0 0 !important;
+  padding: 0 !important;
+  color: var(--dfs_ink_soft);
+  font-size: var(--dfs_text_sm);
+  line-height: 1.5;
+}
+
+.dfs_listing .dfs_listing_empty {
+  margin: 40px 0 !important;
+  padding: 0 !important;
+  text-align: center;
+  color: var(--dfs_ink_soft);
+  font-size: 15px;
+}
+
+/* Narrow viewports: the row stacks so the search field keeps a usable width
+   and the controls stay reachable rather than shrinking to nothing. */
+@media screen and (max-width: 600px) {
+  .dfs_listing .dfs_filter_search {
+    flex: 1 1 100%;
+  }
+  .dfs_listing .dfs_filter_sort {
+    flex: 1 1 100%;
+  }
+  .dfs_listing .dfs_filter_sort select {
+    flex: 1 1 auto;
+    width: 100%;
+  }
+  .dfs_listing .dfs_filter_toggle {
+    flex: 1 1 auto;
+    justify-content: center;
+  }
+  .dfs_listing .dfs_layout_switch {
+    flex: 1 1 auto;
+  }
+  .dfs_listing .dfs_layout_switch button {
+    flex: 1 1 0;
+  }
+  .dfs_listing .dfs_filter_panel {
+    padding: var(--dfs_space_md);
+    gap: var(--dfs_space_md);
+  }
+}
+/* ─── Cards ──────────────────────────────────────────────────────────────── */
+.dfs_domains {
+  padding: 3px;
+}
+
+.dfs_listing .dfs_domains a {
+  text-decoration: none !important;
+  color: inherit;
+}
+
+/* The layout rules below set display on both the container and the cards, and
+   they outrank the UA's [hidden] { display: none }. Without this the filter
+   script would hide nothing. */
+.dfs_domains[hidden],
+.dfs_domain[hidden],
+.dfs_listing [hidden] {
+  display: none !important;
+}
+
+.dfs_listing .dfs_domains--grid {
+  display: grid;
+  gap: var(--dfs_gap_between, 16px);
+  grid-template-columns: repeat(var(--dfs_cols_xs, 1), minmax(0, 1fr));
+}
+@media screen and (min-width: 576px) {
+  .dfs_listing .dfs_domains--grid {
+    grid-template-columns: repeat(var(--dfs_cols_sm, 2), minmax(0, 1fr));
+  }
+}
+@media screen and (min-width: 768px) {
+  .dfs_listing .dfs_domains--grid {
+    grid-template-columns: repeat(var(--dfs_cols_md, 2), minmax(0, 1fr));
+  }
+}
+@media screen and (min-width: 992px) {
+  .dfs_listing .dfs_domains--grid {
+    grid-template-columns: repeat(var(--dfs_cols_lg, 3), minmax(0, 1fr));
+  }
+}
+@media screen and (min-width: 1200px) {
+  .dfs_listing .dfs_domains--grid {
+    grid-template-columns: repeat(var(--dfs_cols_xl, 3), minmax(0, 1fr));
+  }
+}
+.dfs_listing .dfs_domains--grid {
+  /* The column headings belong to the list view only. */
+}
+.dfs_listing .dfs_domains--grid .dfs_list_head {
+  display: none;
+}
+.dfs_listing .dfs_domains--grid .dfs_domain {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: var(--domain_inner_padding);
+  border: var(--domain_border);
+  border-radius: var(--domain_border_radius);
+  background-color: var(--domain_background_color);
+  box-shadow: var(--domain_box_shadow);
+}
+.dfs_listing .dfs_domains--grid {
+  /* A card with no badges or no description must not reserve the space. */
+}
+.dfs_listing .dfs_domains--grid .dfs_domain_meta:empty,
+.dfs_listing .dfs_domains--grid .dfs_domain_description:empty {
+  display: none;
+}
+.dfs_listing .dfs_domains--grid .dfs_domain_description {
+  margin-bottom: auto !important;
+}
+
+/* ─── List view ──────────────────────────────────────────────────────────── */
+.dfs_listing .dfs_domains--list {
+  display: block;
+  border: 1px solid var(--dfs_line);
+  border-radius: 12px;
+  background: var(--dfs_surface);
+  overflow: hidden;
+}
+.dfs_listing .dfs_domains--list .dfs_list_head,
+.dfs_listing .dfs_domains--list .dfs_domain {
+  display: grid;
+  grid-template-columns: var(--dfs_list_cols);
+  align-items: center;
+  gap: 16px;
+  padding: 14px 20px;
+}
+.dfs_listing .dfs_domains--list .dfs_list_head {
+  padding-top: 12px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--dfs_line);
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #64748b;
+}
+.dfs_listing .dfs_domains--list .dfs_domain {
+  /* Rows are dividers in a table, not free-floating cards — the preset's
+     border, radius and shadow would fight the table frame. */
+  border: 0;
+  border-bottom: 1px solid var(--dfs_line);
+  border-radius: 0;
+  box-shadow: none;
+  background-color: transparent;
+  min-height: 62px;
+}
+.dfs_listing .dfs_domains--list .dfs_domain:last-child {
+  border-bottom: 0;
+}
+.dfs_listing .dfs_domains--list .dfs_domain:hover {
+  background-color: #f8fafc;
+}
+.dfs_listing .dfs_domains--list {
+  /* Lift the price and the action out of their wrapper so they land in the
+     last two columns instead of sharing one cell. */
+}
+.dfs_listing .dfs_domains--list .dfs_content_bottom {
+  display: contents;
+}
+.dfs_listing .dfs_domains--list .dfs_domain_head {
+  gap: 10px;
+}
+.dfs_listing .dfs_domains--list .dfs_domain_name {
+  margin: 0 !important;
+  font-size: 16px !important;
+}
+.dfs_listing .dfs_domains--list .dfs_domain_meta {
+  margin: 0;
+}
+.dfs_listing .dfs_domains--list .dfs_domain_description {
+  margin: 0 !important;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.dfs_listing .dfs_domains--list .dfs_price_block {
+  gap: 0;
+}
+.dfs_listing .dfs_domains--list .dfs_domain_price {
+  flex-direction: row;
+  align-items: baseline;
+  gap: 6px;
+  font-size: 15px;
+}
+.dfs_listing .dfs_domains--list .dfs_price_note {
+  display: none;
+}
+.dfs_listing .dfs_domains--list .dfs_card_cta {
+  justify-self: start;
+}
+.dfs_listing .dfs_domains--list {
+  /* Below the breakpoint the five columns stop fitting, so each row falls back
+     to the stacked card it already knows how to be. */
+}
+@media screen and (max-width: 900px) {
+  .dfs_listing .dfs_domains--list .dfs_list_head {
+    display: none;
+  }
+  .dfs_listing .dfs_domains--list .dfs_domain {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+    padding: 18px 20px;
+  }
+  .dfs_listing .dfs_domains--list .dfs_content_bottom {
+    display: flex;
+  }
+  .dfs_listing .dfs_domains--list .dfs_domain_description {
+    white-space: normal;
+  }
+  .dfs_listing .dfs_domains--list .dfs_price_note {
+    display: block;
+  }
+  .dfs_listing .dfs_domains--list .dfs_domain_meta:empty,
+  .dfs_listing .dfs_domains--list .dfs_domain_description:empty {
+    display: none;
+  }
+}
+
+/* Card internals are scoped the same way the filter bar is: these elements are
+   headings, paragraphs and links inside post content, so an unscoped class
+   loses to the theme's own typography rules. */
+.dfs_listing .dfs_domain {
+  transition: background-color 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+.dfs_listing .dfs_domain:hover {
+  background-color: var(--domain_background_hover_color);
+}
+.dfs_listing .dfs_domain {
+  /* Sold names stay legible while reading as closed — a flat opacity would
+     also fade the badge that explains why. */
+}
+.dfs_listing .dfs_domain--muted .dfs_domain_head,
+.dfs_listing .dfs_domain--muted .dfs_domain_description,
+.dfs_listing .dfs_domain--muted .dfs_price_block {
+  opacity: 0.55;
+}
+.dfs_listing .dfs_domain_head {
+  display: flex;
+  align-items: center;
+  gap: var(--dfs_space_xs);
+  min-width: 0;
+  margin-bottom: var(--dfs_space_xs);
+}
+.dfs_listing .dfs_domain_logo {
+  display: block;
+  flex: 0 0 auto;
+  width: 24px;
+}
+.dfs_listing .dfs_domain_logo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 5px;
+}
+.dfs_listing .dfs_domain_meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+.dfs_listing .dfs_badge {
+  display: inline-flex;
+  align-items: center;
+  height: 22px;
+  padding: 3px 8px;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  background: #f1f5f9;
+  color: #475569;
+  font-size: var(--dfs_text_xs);
+  font-weight: 600;
+  line-height: 10px;
+  white-space: nowrap;
+  /* Mostly one hue, so the cards stay on brand. Two deliberate exceptions:
+     "New" is green because freshness is a universal signal that should not
+     change meaning when a seller picks a new brand colour, and Reserved/Sold
+     drop the brand entirely — a name nobody can buy should not wear it. */
+}
+.dfs_listing .dfs_badge--featured {
+  background: var(--dfs_accent);
+  color: #fff;
+}
+.dfs_listing .dfs_badge--new {
+  background: var(--dfs_new_bg);
+  color: var(--dfs_new_ink);
+}
+.dfs_listing .dfs_badge--reduced {
+  border-color: var(--dfs_accent_line);
+  background: transparent;
+  color: var(--dfs_accent);
+}
+.dfs_listing .dfs_badge--reserved {
+  border-color: var(--dfs_line_strong);
+  background: transparent;
+  color: var(--dfs_ink_soft);
+}
+.dfs_listing .dfs_badge--sold {
+  background: #334155;
+  color: #fff;
+}
+.dfs_listing .dfs_domain_name {
+  margin: 0 !important;
+  padding: 0 !important;
+  min-width: 0;
+  color: var(--dfs_ink);
+  font-size: 20px !important;
+  font-weight: 700 !important;
+  line-height: 1.3 !important;
+  letter-spacing: -0.01em;
+  word-break: break-word;
+}
+.dfs_listing .dfs_domain_name a {
+  color: inherit;
+  transition: color 0.15s ease;
+}
+.dfs_listing .dfs_domain_name a:hover, .dfs_listing .dfs_domain_name a:focus-visible {
+  color: var(--dfs_accent);
+}
+.dfs_listing .dfs_chip {
+  display: inline-flex;
+  align-items: center;
+  height: 22px;
+  padding: 3px 8px;
+  border: 1px solid var(--dfs_line);
+  border-radius: 8px;
+  color: var(--dfs_ink_soft);
+  font-size: var(--dfs_text_xs);
+  line-height: 10px;
+  white-space: nowrap;
+}
+.dfs_listing .dfs_domain_description {
+  margin: 0 !important;
+  padding: 0 !important;
+  min-width: 0;
+  color: var(--dfs_ink_soft);
+  font-size: var(--dfs_text_sm) !important;
+  font-weight: 400 !important;
+  line-height: 1.55 !important;
+}
+.dfs_listing .dfs_content_bottom {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--dfs_space_sm);
+  margin-top: var(--dfs_space_md);
+  padding-top: var(--dfs_space_sm);
+  border-top: 1px solid var(--dfs_line);
+}
+.dfs_listing .dfs_price_block {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+.dfs_listing .dfs_domain_price {
+  display: flex;
+  flex-direction: column;
+  color: var(--dfs_ink);
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.25;
+}
+.dfs_listing .dfs_domain_price del {
+  color: var(--dfs_ink_faint);
+  font-size: 13px;
+  font-weight: 400;
+}
+.dfs_listing .dfs_price_note {
+  color: var(--dfs_ink_soft);
+  font-size: 12px;
+  line-height: 1.5;
+}
+.dfs_listing .dfs_card_cta {
+  white-space: nowrap;
+  color: var(--dfs_accent) !important;
+  font-size: var(--dfs_text_sm);
+  font-weight: 600;
+  transition: opacity 0.15s ease;
+}
+.dfs_listing .dfs_card_cta:hover {
+  opacity: 0.75;
+}
+.dfs_listing .dfs_card_cta {
+  /* Reserved and sold cards render this as a <span>: a statement of fact,
+     not something to click. */
+}
+.dfs_listing .dfs_card_cta--closed {
+  color: var(--dfs_ink_soft) !important;
+  font-weight: 500;
+  cursor: default;
+}
+.dfs_listing .dfs_card_cta--closed:hover {
+  opacity: 1;
+}
+
+/* Legacy button retained for theme templates that still render it. */
+.dfs_primary_button {
+  display: inline-block;
+  padding: 8px 20px;
+  border-radius: 7px;
+  background-color: var(--dfs_accent, #1abc9c);
+  color: #fff !important;
+  text-decoration: none !important;
+  font-size: 14px;
+}
+
+/* ─── Pagination ─────────────────────────────────────────────────────────── */
+.dfs_listing .dfs-pagination {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  margin-top: var(--dfs_space_xl);
+  /* No pager rendered — don't leave its margin behind as a phantom gap. */
+}
+.dfs_listing .dfs-pagination:empty {
+  margin-top: 0;
+}
+.dfs_listing .dfs-pagination a,
+.dfs_listing .dfs-pagination span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 36px;
+  height: 36px;
+  padding: 0 10px;
+  border: 1px solid var(--dfs_line);
+  border-radius: var(--dfs_radius_sm);
+  color: var(--dfs_ink);
+  font-size: var(--dfs_text_sm);
+  line-height: 1;
+  text-decoration: none !important;
+  transition: border-color 0.15s ease, background-color 0.15s ease, color 0.15s ease;
+}
+.dfs_listing .dfs-pagination a:hover {
+  border-color: var(--dfs_accent_line);
+  background-color: var(--dfs_accent_wash);
+  color: var(--dfs_accent);
+}
+.dfs_listing .dfs-pagination .page-numbers.current {
+  border-color: var(--dfs_accent);
+  background-color: var(--dfs_accent);
+  color: #fff;
+}
+.dfs_listing .dfs-pagination {
+  /* Neither the "…" gap nor a dead-end prev/next arrow is actionable, so
+     neither should look like the current page or a link. */
+}
+.dfs_listing .dfs-pagination .page-numbers.dots {
+  border-color: transparent;
+  background: transparent;
+  color: var(--dfs_ink_faint);
+}
+.dfs_listing .dfs-pagination .page-numbers.is-disabled {
+  border-color: var(--dfs_line);
+  background: transparent;
+  color: var(--dfs_ink_faint);
+  cursor: not-allowed;
+}
+
+.layout_03 {
+  background-color: var(--layout_background);
+}
+.layout_03 .dfs__top_title {
+  margin-bottom: 15px;
+  padding-bottom: 0;
+  text-transform: uppercase;
+}
+.layout_03 .dfs__content {
+  width: 100%;
+  max-width: 80%;
+}
+.layout_03 .dfs__content .dfs__content {
+  max-width: 100%;
+  margin-bottom: 30px;
+}
+.layout_03.dfs {
+  padding: 40px 0;
+}
+.layout_03.dfs .dfs__section {
+  padding: 40px 0;
+}
+.layout_03.dfs .dfs__section.pt-10 {
+  padding-top: 40px;
+}
+.layout_03.dfs .dfs__section.pb-10 {
+  padding-bottom: 40px;
+}
+.layout_03.dfs .dfs__buttons {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+@media screen and (max-width: 767px) {
+  .layout_03.dfs .dfs__buttons {
+    flex-wrap: wrap;
+  }
+}
+.layout_03.dfs .dfs__buttons a {
+  background-color: var(--primary);
+  font-size: 16px;
+  color: #fff;
+  cursor: pointer;
+  padding: 1rem 2rem;
+  text-decoration: none;
+  border: 2px solid;
+  border-color: transparent;
+  transition: 0.3s;
+}
+.layout_03.dfs .dfs__buttons a:hover {
+  background-color: var(--secondary);
+}
+.layout_03.dfs .dfs__buttons a.make_an_offer {
+  background-color: #fff;
+  color: var(--primary);
+  border-color: var(--primary);
+}
+.layout_03.dfs .dfs__buttons a.make_an_offer:hover {
+  background-color: var(--secondary);
+  color: #fff;
+  border-color: var(--secondary);
+}
+.layout_03.dfs .dfs__contact {
+  border-top: unset;
+  max-width: 100%;
+  padding: unset;
+}
+.layout_03.dfs .dfs__contact::before {
+  display: none;
+}
+.layout_03.dfs .dfs__contact__wrapper h2 {
+  font-size: 32px;
+  font-weight: bold;
+  line-height: 34px;
+}
+.layout_03.dfs .dfs_forms_wrapper {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+}
+@media screen and (max-width: 1024px) {
+  .layout_03.dfs .dfs_forms_wrapper {
+    flex-wrap: wrap;
+  }
+}
+.layout_03.dfs .dfs_forms_wrapper .dfs_make_an_offer,
+.layout_03.dfs .dfs_forms_wrapper .dfs_buy_now {
+  width: 50%;
+}
+@media screen and (max-width: 1024px) {
+  .layout_03.dfs .dfs_forms_wrapper .dfs_make_an_offer,
+  .layout_03.dfs .dfs_forms_wrapper .dfs_buy_now {
+    width: 100%;
+  }
+}
+.layout_03.dfs .dfs_buy_now,
+.layout_03.dfs .dfs_make_an_offer {
+  width: 100%;
+  border-radius: 15px;
+  padding: 30px;
+  box-shadow: 0 5px 20px 0 rgba(0, 0, 0, 0.03);
+  border: 1px solid transparent;
+  background-color: #fff;
+}
+.layout_03.dfs .dfs_cta {
+  border-top: 1px solid #e2e2e2;
+  display: flex;
+  width: 100%;
+}
+@media screen and (max-width: 1024px) {
+  .layout_03.dfs .dfs_cta {
+    flex-wrap: wrap;
+  }
+}
+.layout_03.dfs .dfs_cta_item {
+  padding: 30px 20px;
+  width: 100%;
+  color: rgb(135, 135, 135);
+  border-bottom: 1px solid #e2e2e2;
+  border-right: 1px solid #e2e2e2;
+}
+@media screen and (max-width: 1024px) {
+  .layout_03.dfs .dfs_cta_item {
+    width: 50%;
+  }
+}
+.layout_03.dfs .dfs_cta_item:first-child {
+  border-left: 1px solid #e2e2e2;
+}
+.layout_03.dfs .dfs_cta_item .cta_subtitle {
+  font-size: 14px !important;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+.layout_03.dfs .dfs_cta_item .cta_title {
+  font-size: 24px;
+  font-weight: 700;
+  padding: 0;
+  line-height: 30px;
+  color: #000;
+}
+@media screen and (max-width: 1024px) {
+  .layout_03.dfs .dfs_cta_item {
+    border-right: unset !important;
+  }
+  .layout_03.dfs .dfs_cta_item:nth-child(1), .layout_03.dfs .dfs_cta_item:nth-child(3), .layout_03.dfs .dfs_cta_item:nth-child(5) {
+    border-right: 1px solid #e2e2e2 !important;
+  }
+}
+.layout_03.dfs .more_domain_title {
+  font-size: 32px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  line-height: 34px;
+}
+.layout_03.dfs .dfs_more_domains {
+  display: flex;
+  border-top: 1px solid #e2e2e2;
+}
+@media screen and (max-width: 1024px) {
+  .layout_03.dfs .dfs_more_domains {
+    flex-wrap: wrap;
+  }
+}
+.layout_03.dfs .dfs_more_domains .more_domain {
+  width: 100%;
+  padding: 20px 15px;
+  border-bottom: 1px solid #e2e2e2;
+  border-right: 1px solid #e2e2e2;
+}
+.layout_03.dfs .dfs_more_domains .more_domain:first-child {
+  border-left: 1px solid #e2e2e2;
+}
+@media screen and (max-width: 1024px) {
+  .layout_03.dfs .dfs_more_domains .more_domain {
+    width: 100%;
+  }
+  .layout_03.dfs .dfs_more_domains .more_domain:first-child {
+    border-left: unset !important;
+  }
+}
+@media screen and (max-width: 1024px) {
+  .layout_03.dfs .dfs_more_domains .more_domain {
+    border-right: unset !important;
+  }
+  .layout_03.dfs .dfs_more_domains .more_domain:nth-child(1), .layout_03.dfs .dfs_more_domains .more_domain:nth-child(3), .layout_03.dfs .dfs_more_domains .more_domain:nth-child(5) {
+    border-right: unset !important;
+  }
+}
+.layout_03.dfs .dfs_more_domains .more_domain h3.domain_title {
+  margin-top: 0;
+  margin-bottom: 10px;
+}
+.layout_03.dfs .dfs_more_domains .more_domain h3.domain_title a {
+  font-size: 18px;
+  line-height: 22px;
+  text-decoration: none;
+  color: #000;
+}
+.layout_03.dfs .dfs_more_domains .more_domain .domain_content {
+  font-size: 14px;
+}
+
+.tablet .layout_03.dfs .dfs_cta {
+  flex-wrap: wrap;
+}
+.tablet .layout_03.dfs .dfs_cta_item {
+  width: 50%;
+}
+.tablet .layout_03.dfs .dfs_forms_wrapper {
+  flex-wrap: wrap;
+}
+.tablet .layout_03.dfs .dfs_forms_wrapper .dfs_buy_now,
+.tablet .layout_03.dfs .dfs_forms_wrapper .dfs_make_an_offer {
+  width: 100%;
+}
+.tablet .layout_03.dfs .dfs_more_domains {
+  flex-wrap: wrap;
+}
+.tablet .layout_03.dfs .dfs_more_domains .more_domain {
+  width: 100%;
+}
+.tablet .layout_03.dfs .dfs_more_domains .more_domain:first-child {
+  border-left: unset !important;
+}
+
+.mobile .layout_03.dfs .dfs__content {
+  max-width: 100%;
+}
+.mobile .layout_03.dfs .dfs_cta {
+  flex-wrap: wrap;
+}
+.mobile .layout_03.dfs .dfs_cta_item {
+  width: 100%;
+}
+.mobile .layout_03.dfs .dfs_cta_item:first-child {
+  border-left: unset !important;
+}
+.mobile .layout_03.dfs .dfs__buttons {
+  flex-wrap: wrap;
+}
+.mobile .layout_03.dfs .dfs_forms_wrapper {
+  flex-wrap: wrap;
+}
+.mobile .layout_03.dfs .dfs_forms_wrapper .dfs_buy_now,
+.mobile .layout_03.dfs .dfs_forms_wrapper .dfs_make_an_offer {
+  width: 100%;
+}
+.mobile .layout_03.dfs .dfs_more_domains {
+  flex-wrap: wrap;
+}
+.mobile .layout_03.dfs .dfs_more_domains .more_domain {
+  width: 100%;
+}
+.mobile .layout_03.dfs .dfs_more_domains .more_domain:first-child {
+  border-left: unset !important;
+}
+
+/* ── Archive shell ────────────────────────────────────────────────────────────
+   The domains catalogue at /domains/ and a single category archive, both
+   printed by archive-shell.php.
+
+   A listing inside a shortcode inherits the width of the page it was dropped
+   into; an archive is its own page and has nothing to inherit from, so it
+   brings the container itself. 1140px is the same default the listing
+   templates use for `container_width`, so an archive lines up with a listing
+   embedded on a normal page rather than sitting wider or narrower than one.
+
+   The width is a variable so a theme can match its own content width without
+   overriding the rule:  .dfs-archive { --dfs_archive_width: 1320px; }
+   ------------------------------------------------------------------------- */
+.dfs-archive {
+  padding: 48px 20px 80px;
+}
+.dfs-archive__container {
+  width: 100%;
+  max-width: var(--dfs_archive_width, 1140px);
+  margin: 0 auto;
+}
+@media screen and (max-width: 767px) {
+  .dfs-archive {
+    padding: 32px 16px 56px;
+  }
+}
+
+/*# sourceMappingURL=domain-for-sale-style.css.map */

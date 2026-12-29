@@ -1,0 +1,50 @@
+# Files that must not reach WordPress.org. Read by rsync in the deploy and
+# assets workflows, so first match wins and a leading / anchors to the repo root.
+
+# Repo and CI
+.git
+.github
+.gitignore
+.distignore
+.wordpress-org
+
+# Dependencies and tooling
+node_modules
+/package.json
+package-lock.json
+yarn.lock
+/gulpfile.js
+/bin
+/tools
+
+# Build output and archives. /build must stay anchored: GutenbergBlock/build ships.
+/build
+*.zip
+*.map
+.DS_Store
+
+# Docs for maintainers
+README.md
+readme.md
+claude.md
+CLAUDE.md
+RELEASING.md
+
+# React and block source
+/domain-for-sale-admin
+# AI & MCP screen source (built into the admin bundle)
+/mcp/admin-src
+/src/Admin/GutenbergBlock/src
+/src/Admin/GutenbergBlock/package.json
+/src/Admin/assets/js/index.html
+/src/Frontend/assets/sass
+
+# Readable copies of paired assets. Matches the gulp copy task: only these three
+# folders are paired, and readable files elsewhere in src/ are the only copy.
+# Shipping these would make Helpers::asset_suffix() load them under WP_DEBUG.
++ /src/Frontend/assets/css/*.min.css
+- /src/Frontend/assets/css/*.css
++ /src/Frontend/assets/js/*.min.js
+- /src/Frontend/assets/js/*.js
++ /src/Admin/ReviewNotice/assets/css/*.min.css
+- /src/Admin/ReviewNotice/assets/css/*.css

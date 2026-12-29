@@ -1,0 +1,4333 @@
+# Copyright (C) 2026 Domain For Sale
+# This file is distributed under the same license as the Domain For Sale package.
+msgid ""
+msgstr ""
+"Project-Id-Version: Domain For Sale\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-28 12:43+0000\n"
+"X-Poedit-Basepath: ..\n"
+"X-Poedit-KeywordsList: __;_e;_ex:1,2c;_n:1,2;_n_noop:1,2;_nx:1,2,4c;_nx_noop:1,2,3c;_x:1,2c;esc_attr__;esc_attr_e;esc_attr_x:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c\n"
+"X-Poedit-SearchPath-0: .\n"
+"X-Poedit-SearchPathExcluded-0: *.js\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/Admin/Admin.php:377, src/Admin/Admin.php:378, src/Admin/Admin.php:550, src/Admin/GutenbergBlock/Gutenberg_Block_Init.php:81, src/Admin/ReviewNotice/ReviewNotice.php:74, src/Admin/ReviewNotice/ReviewNotice.php:75, src/Admin/Views/DomainForSaleMetaboxes.php:83, src/Admin/Views/ListingMetabox.php:58, src/Admin/Views/ListingMetabox.php:102
+msgid "Domain For Sale"
+msgstr ""
+
+#: src/Admin/Admin.php:392, src/Admin/Admin.php:393
+msgid "Dashboard"
+msgstr ""
+
+#: src/Admin/Admin.php:402, src/Admin/Admin.php:403, src/Admin/Strings.php:33
+msgid "Offers"
+msgstr ""
+
+#: src/Admin/Admin.php:411, src/Admin/Admin.php:614, src/Admin/Rest/ImportExport.php:3054
+msgid "Domain Listings"
+msgstr ""
+
+#: src/Admin/Admin.php:412, src/Admin/Admin.php:615, src/Admin/Admin.php:616, src/Admin/Admin.php:617, src/Admin/GutenbergBlock/Gutenberg_Block_Init.php:354
+msgid "Domain Listing"
+msgstr ""
+
+#: src/Admin/Admin.php:423, src/Admin/Admin.php:424, src/Admin/Rest/ImportExport.php:3055, src/Admin/Views/DomainForSaleSettings.php:53, src/Admin/Views/Metabox/DomainOptions.php:629
+msgid "Settings"
+msgstr ""
+
+#: src/Admin/Admin.php:436, src/Admin/Admin.php:439
+msgid "👑 Upgrade to Pro!"
+msgstr ""
+
+#: src/Admin/Admin.php:548, src/Admin/Admin.php:551, src/Admin/Rest/ImportExport.php:3053
+msgid "Templates"
+msgstr ""
+
+#: src/Admin/Admin.php:549, src/Includes/DomainModel.php:456, src/Admin/Views/Settings/DomainForSaleAssignTemplate.php:134
+msgid "Template"
+msgstr ""
+
+#: src/Admin/Admin.php:552, src/Admin/Admin.php:553
+msgid "Add New Template"
+msgstr ""
+
+#: src/Admin/Admin.php:554, src/Admin/Admin.php:620, src/Includes/ListingModel.php:517, src/Frontend/Helpers/DomainListingLoopHtml.php:629
+msgid "New"
+msgstr ""
+
+#: src/Admin/Admin.php:555, src/Admin/Admin.php:621
+msgid "Edit"
+msgstr ""
+
+#: src/Admin/Admin.php:556, src/Admin/Admin.php:622
+msgid "View"
+msgstr ""
+
+#: src/Admin/Admin.php:557, src/Admin/Admin.php:623, src/Admin/Strings.php:41, src/Includes/ListingModel.php:548
+msgid "Search"
+msgstr ""
+
+#: src/Admin/Admin.php:558, src/Admin/Admin.php:624, src/Admin/Admin.php:959
+msgid "Parent "
+msgstr ""
+
+#: src/Admin/Admin.php:559
+msgid "No Template Found."
+msgstr ""
+
+#: src/Admin/Admin.php:560
+msgid "No Template Found in Trash."
+msgstr ""
+
+#: src/Admin/Admin.php:567, src/Admin/Admin.php:568
+msgid "DFS Template"
+msgstr ""
+
+#: src/Admin/Admin.php:618, src/Admin/Admin.php:619
+msgid "Add New"
+msgstr ""
+
+#: src/Admin/Admin.php:625, src/Admin/Admin.php:960
+msgid "No Domain Found."
+msgstr ""
+
+#: src/Admin/Admin.php:626, src/Admin/Admin.php:961
+msgid "No Domain Found in Trash."
+msgstr ""
+
+#: src/Admin/Admin.php:633, src/Admin/Admin.php:634
+msgid "Listing Template"
+msgstr ""
+
+#: src/Admin/Admin.php:759
+msgid "Live Demo"
+msgstr ""
+
+#. translators: 1: start strong tag, 2: close strong tag. 3: start link 4: close link
+#: src/Admin/Admin.php:871
+msgid "<i>Enjoying %1$sDomain For Sale?%2$s Please rate us %3$sWordPress.org%4$s. Your positive feedback will help us grow more. Thank you! 😊</i>"
+msgstr ""
+
+#: src/Admin/Admin.php:906, src/Admin/Admin.php:949, src/Admin/Admin.php:951, src/Admin/Admin.php:952, src/Admin/Admin.php:968, src/Admin/Rest/ImportExport.php:3052, src/Frontend/Templates/archive-domains.php:27, src/Admin/Views/Metabox/FilterDomain.php:71, src/Admin/Views/Settings/DomainForSaleAssignTemplate.php:110
+msgid "Domains"
+msgstr ""
+
+#: src/Admin/Admin.php:909
+msgid "Go Pro!"
+msgstr ""
+
+#: src/Admin/Admin.php:950, src/Frontend/Helpers/DomainListingLoopHtml.php:1070, src/Admin/Views/Metabox/DomainForSalePageOptions.php:116
+msgid "Domain"
+msgstr ""
+
+#: src/Admin/Admin.php:953, src/Admin/Admin.php:954
+msgid "Add New Domain"
+msgstr ""
+
+#: src/Admin/Admin.php:955
+msgid "New Domain"
+msgstr ""
+
+#: src/Admin/Admin.php:956
+msgid "Edit Domain"
+msgstr ""
+
+#: src/Admin/Admin.php:957
+msgid "View Domain"
+msgstr ""
+
+#: src/Admin/Admin.php:958
+msgid "Search Domains"
+msgstr ""
+
+#: src/Admin/Admin.php:969
+msgid "A domain for sale"
+msgstr ""
+
+#: src/Admin/Admin.php:1244
+msgid "Domain Categories"
+msgstr ""
+
+#: src/Admin/Admin.php:1248, src/Admin/Admin.php:1425, src/Admin/Admin.php:1427, src/Admin/Views/Settings/DomainForSaleAssignTemplate.php:92, src/Admin/Views/Settings/DomainForSaleAssignTemplate.php:122
+msgid "Categories"
+msgstr ""
+
+#: src/Admin/Admin.php:1426, src/Includes/ListingModel.php:554, src/Includes/ListingModel.php:618, src/Admin/Views/Metabox/DomainOptions.php:682, src/Admin/Views/Metabox/FilterDomain.php:158
+msgid "Category"
+msgstr ""
+
+#: src/Admin/Admin.php:1428
+msgid "All Categories"
+msgstr ""
+
+#: src/Admin/Admin.php:1429
+msgid "Edit Category"
+msgstr ""
+
+#: src/Admin/Admin.php:1430
+msgid "View Category"
+msgstr ""
+
+#: src/Admin/Admin.php:1431
+msgid "Update Category"
+msgstr ""
+
+#: src/Admin/Admin.php:1432
+msgid "Add New Category"
+msgstr ""
+
+#: src/Admin/Admin.php:1433
+msgid "New Category Name"
+msgstr ""
+
+#: src/Admin/Admin.php:1434
+msgid "Search Categories"
+msgstr ""
+
+#: src/Admin/Admin.php:1435
+msgid "Popular Categories"
+msgstr ""
+
+#: src/Admin/Admin.php:1436
+msgid "No categories found."
+msgstr ""
+
+#: src/Admin/Admin.php:1437
+msgid "← Go to Categories"
+msgstr ""
+
+#: src/Admin/Admin.php:1438
+msgid "Categories list"
+msgstr ""
+
+#: src/Admin/Admin.php:1439
+msgid "Categories list navigation"
+msgstr ""
+
+#: src/Admin/Admin.php:1440
+msgid "Separate categories with commas"
+msgstr ""
+
+#: src/Admin/Admin.php:1441
+msgid "Add or remove categories"
+msgstr ""
+
+#: src/Admin/Admin.php:1442
+msgid "Choose from the most used categories"
+msgstr ""
+
+#: src/Admin/Strings.php:34
+msgid "All Email"
+msgstr ""
+
+#: src/Admin/Strings.php:35
+msgid "Pending Verification"
+msgstr ""
+
+#: src/Admin/Strings.php:36
+msgid "Verified"
+msgstr ""
+
+#: src/Admin/Strings.php:37
+msgid "Resend"
+msgstr ""
+
+#: src/Admin/Strings.php:38
+msgid "You can resend again within"
+msgstr ""
+
+#: src/Admin/Strings.php:39
+msgid "All Domain"
+msgstr ""
+
+#: src/Admin/Strings.php:40
+msgid "All Extension"
+msgstr ""
+
+#: src/Admin/Strings.php:42
+msgid "Loading..."
+msgstr ""
+
+#: src/Admin/Strings.php:43
+msgid "Delete Offer"
+msgstr ""
+
+#: src/Admin/Strings.php:44
+msgid "Are you sure you want to delete this offer?"
+msgstr ""
+
+#: src/Admin/Strings.php:45
+msgid "Cancel"
+msgstr ""
+
+#: src/Admin/Strings.php:46
+msgid "Yes, Delete"
+msgstr ""
+
+#: src/Admin/Strings.php:47
+msgid "Offer(s) deleted successfully!"
+msgstr ""
+
+#: src/Admin/Strings.php:48
+msgid "Delete failed!"
+msgstr ""
+
+#: src/Admin/Strings.php:49
+msgid "Failed to delete offer"
+msgstr ""
+
+#: src/Admin/Strings.php:50, src/Admin/Strings.php:81
+msgid "Export"
+msgstr ""
+
+#: src/Admin/Strings.php:51, src/Frontend/Helpers/DomainListingLoopHtml.php:1074
+msgid "Action"
+msgstr ""
+
+#: src/Admin/Strings.php:52, src/Includes/Forms/FieldTypes.php:167
+msgid "Date"
+msgstr ""
+
+#: src/Admin/Strings.php:53
+msgid "Showing"
+msgstr ""
+
+#: src/Admin/Strings.php:54
+msgid "Per page"
+msgstr ""
+
+#: src/Admin/Strings.php:55
+msgid "Page"
+msgstr ""
+
+#: src/Admin/Strings.php:56
+msgid "Others Information"
+msgstr ""
+
+#: src/Admin/Strings.php:57
+msgid "Form Submitted Data"
+msgstr ""
+
+#: src/Admin/Strings.php:58
+msgid "Show More"
+msgstr ""
+
+#: src/Admin/Strings.php:59
+msgid "Show Less"
+msgstr ""
+
+#: src/Admin/Strings.php:60, src/Admin/Strings.php:97, src/Includes/ListingModel.php:646, src/Admin/Views/Metabox/DomainForSalePageOptions.php:501
+msgid "All"
+msgstr ""
+
+#: src/Admin/Strings.php:61
+msgid "of"
+msgstr ""
+
+#: src/Admin/Strings.php:62
+msgid "Copied!"
+msgstr ""
+
+#: src/Admin/Strings.php:63
+msgid "No offers to export"
+msgstr ""
+
+#: src/Admin/Strings.php:64
+msgid "No offers found."
+msgstr ""
+
+#: src/Admin/Strings.php:65
+msgid "Congratulate Bidder"
+msgstr ""
+
+#: src/Admin/Strings.php:66
+msgid "Invite to Buy via Escrow"
+msgstr ""
+
+#: src/Admin/Strings.php:67
+msgid "Configure your Escrow.com payment settings"
+msgstr ""
+
+#: src/Admin/Strings.php:79
+msgid "Tools"
+msgstr ""
+
+#: src/Admin/Strings.php:80
+msgid "Import"
+msgstr ""
+
+#: src/Admin/Strings.php:82
+msgid "Import Domain"
+msgstr ""
+
+#: src/Admin/Strings.php:83
+msgid "Import Listing"
+msgstr ""
+
+#: src/Admin/Strings.php:84
+msgid "Import Settings"
+msgstr ""
+
+#: src/Admin/Strings.php:85
+msgid "Export Domain"
+msgstr ""
+
+#: src/Admin/Strings.php:86
+msgid "Export Listing"
+msgstr ""
+
+#: src/Admin/Strings.php:87
+msgid "Export Settings"
+msgstr ""
+
+#: src/Admin/Strings.php:88
+msgid "Drag & drop a file here, or click to select"
+msgstr ""
+
+#: src/Admin/Strings.php:89
+msgid "Supports CSV, XML, and JSON"
+msgstr ""
+
+#: src/Admin/Strings.php:90
+msgid "To import your Domains, please upload the .xml, .csv, and .json file here."
+msgstr ""
+
+#: src/Admin/Strings.php:91
+msgid "Download sample csv file"
+msgstr ""
+
+#: src/Admin/Strings.php:92
+msgid "To import your Domain Listing, please upload the .xml, .csv, and .json file here."
+msgstr ""
+
+#: src/Admin/Strings.php:93
+msgid "Drag & drop settings file or click to select"
+msgstr ""
+
+#: src/Admin/Strings.php:94
+msgid "Only .json file supported"
+msgstr ""
+
+#: src/Admin/Strings.php:95
+msgid "Upload previously exported settings file (.json)"
+msgstr ""
+
+#: src/Admin/Strings.php:96
+msgid "Select Domain"
+msgstr ""
+
+#: src/Admin/Strings.php:98
+msgid "Selected domain will be included in the export."
+msgstr ""
+
+#: src/Admin/Strings.php:99
+msgid "All domain will be included in the export."
+msgstr ""
+
+#: src/Admin/Strings.php:100
+msgid "Selected listing will be included in the export."
+msgstr ""
+
+#: src/Admin/Strings.php:101
+msgid "All listing will be included in the export."
+msgstr ""
+
+#: src/Admin/Strings.php:102
+msgid "Select File Type"
+msgstr ""
+
+#: src/Admin/Strings.php:103
+msgid "Simply click on “Export Settings” button to download your Domain For Sale settings in .json format"
+msgstr ""
+
+#: src/Admin/Strings.php:104
+msgid "Imported successfully ✅"
+msgstr ""
+
+#: src/Admin/Strings.php:105
+msgid "Import failed ❌"
+msgstr ""
+
+#: src/Admin/Strings.php:106
+msgid "Uploading..."
+msgstr ""
+
+#: src/Admin/Strings.php:107
+msgid "Drop the file here..."
+msgstr ""
+
+#: src/Admin/Strings.php:108
+msgid "Some domains with same slug already exist. What would you like to do?"
+msgstr ""
+
+#: src/Admin/Strings.php:109
+msgid "Some listings with same slug already exist. What would you like to do?"
+msgstr ""
+
+#: src/Admin/Strings.php:110
+msgid "Ignore"
+msgstr ""
+
+#: src/Admin/Strings.php:111
+msgid "Keep Both"
+msgstr ""
+
+#: src/Admin/Strings.php:112
+msgid "Replace"
+msgstr ""
+
+#: src/Admin/Strings.php:113
+msgid "Importing..."
+msgstr ""
+
+#: src/Admin/Strings.php:114
+msgid "To import your Listing, please upload the .xml, .csv, and .json file here."
+msgstr ""
+
+#: src/Admin/Strings.php:115
+msgid "Drop JSON file here..."
+msgstr ""
+
+#: src/Admin/Strings.php:116
+msgid "Select Listing"
+msgstr ""
+
+#: src/Admin/Strings.php:117
+msgid "No Domain Found"
+msgstr ""
+
+#: src/Admin/Strings.php:118
+msgid "No Listing Found"
+msgstr ""
+
+#: src/Admin/Strings.php:119
+msgid "Import and Export Domains, Templates, Listings, and Settings."
+msgstr ""
+
+#: src/Admin/Strings.php:120
+msgid "See Docs"
+msgstr ""
+
+#: src/Admin/Strings.php:125
+msgid "Import Templates"
+msgstr ""
+
+#: src/Admin/Strings.php:126
+msgid "Export Templates"
+msgstr ""
+
+#: src/Admin/Strings.php:127
+msgid "Select Template"
+msgstr ""
+
+#: src/Admin/Strings.php:128
+msgid "No Template Found"
+msgstr ""
+
+#: src/Admin/Strings.php:129
+msgid "Selected template will be included in the export."
+msgstr ""
+
+#: src/Admin/Strings.php:130
+msgid "All templates will be included in the export."
+msgstr ""
+
+#: src/Admin/Strings.php:131
+msgid "To import your Templates, please upload the .xml, .csv, and .json file here."
+msgstr ""
+
+#: src/Admin/Strings.php:132
+msgid "Some templates with the same slug already exist. What would you like to do?"
+msgstr ""
+
+#: src/Admin/TemplateRulesNotice.php:52
+msgid "Some template rules (by category or domain) need Domain For Sale Pro and aren't applied. Your settings are saved."
+msgstr ""
+
+#: src/Frontend/Frontend.php:858
+msgid "Security Check Failed"
+msgstr ""
+
+#: src/Frontend/Frontend.php:859
+msgid "Nonce verification failed."
+msgstr ""
+
+#: src/Frontend/Frontend.php:860, src/Includes/Analytics/OfferGuard.php:123
+msgid "OK"
+msgstr ""
+
+#: src/Frontend/Frontend.php:934, src/Admin/Views/Settings/DomainForSaleForm.php:682
+msgid "Thank You for your proposal!"
+msgstr ""
+
+#: src/Frontend/Frontend.php:935, src/Admin/Views/Settings/DomainForSaleForm.php:690
+msgid "Your message has already arrived! We will contact you shortly."
+msgstr ""
+
+#: src/Frontend/Frontend.php:936, src/Admin/Views/Settings/DomainForSaleForm.php:698
+msgid "Email not submitted."
+msgstr ""
+
+#: src/Frontend/Frontend.php:937, src/Admin/Migrations/StoredErrorText.php:94, src/Admin/Views/Settings/DomainForSaleForm.php:707
+msgid "There might be an error with server instead please send us a direct message at: {adminEmail}"
+msgstr ""
+
+#: src/Frontend/Frontend.php:938, src/Includes/Forms/FormValidator.php:210, src/Admin/Views/Settings/DomainForSaleForm.php:715
+msgid "Okay"
+msgstr ""
+
+#: src/Frontend/Frontend.php:993
+msgid "Offer too low"
+msgstr ""
+
+#. translators: %s: the smallest acceptable offer, formatted with its currency symbol.
+#: src/Frontend/Frontend.php:996
+msgid "This domain does not accept offers below %s. Please raise your offer and try again."
+msgstr ""
+
+#: src/Includes/Currency.php:76
+msgid "US Dollars (USD)"
+msgstr ""
+
+#: src/Includes/Currency.php:77
+msgid "Euros (EUR)"
+msgstr ""
+
+#: src/Includes/Currency.php:78
+msgid "Australian Dollars (AUD)"
+msgstr ""
+
+#: src/Includes/Currency.php:79
+msgid "Canadian Dollars (CAD)"
+msgstr ""
+
+#: src/Includes/Currency.php:80
+msgid "Pounds Sterling (GBP)"
+msgstr ""
+
+#: src/Includes/Currency.php:81
+msgid "UAE Dirham (AED)"
+msgstr ""
+
+#: src/Includes/Currency.php:82
+msgid "Brazilian Real (BRL)"
+msgstr ""
+
+#: src/Includes/Currency.php:83
+msgid "Swiss Franc (CHF)"
+msgstr ""
+
+#: src/Includes/Currency.php:84
+msgid "Danish Krone (DKK)"
+msgstr ""
+
+#: src/Includes/Currency.php:85
+msgid "Hong Kong Dollar (HKD)"
+msgstr ""
+
+#: src/Includes/Currency.php:86
+msgid "Indian Rupee (INR)"
+msgstr ""
+
+#: src/Includes/Currency.php:87
+msgid "Japanese Yen (JPY)"
+msgstr ""
+
+#: src/Includes/Currency.php:88
+msgid "Mexican Peso (MXN)"
+msgstr ""
+
+#: src/Includes/Currency.php:89
+msgid "New Zealand Dollar (NZD)"
+msgstr ""
+
+#: src/Includes/Currency.php:90
+msgid "Norwegian Krone (NOK)"
+msgstr ""
+
+#: src/Includes/Currency.php:91
+msgid "Polish Zloty (PLN)"
+msgstr ""
+
+#: src/Includes/Currency.php:92
+msgid "Singapore Dollar (SGD)"
+msgstr ""
+
+#: src/Includes/Currency.php:93
+msgid "South African Rand (ZAR)"
+msgstr ""
+
+#: src/Includes/Currency.php:94
+msgid "Swedish Krona (SEK)"
+msgstr ""
+
+#: src/Includes/DomainFacts.php:110, src/Admin/Views/Metabox/DomainForSalePageOptions.php:350, src/Admin/Views/Settings/DomainForSaleSinglePage.php:255
+msgid "Length"
+msgstr ""
+
+#. translators: %s: number of characters
+#. translators: %s: number of characters.
+#: src/Includes/DomainFacts.php:113, src/Includes/Placeholders.php:228
+msgid "%s char"
+msgid_plural "%s chars"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Includes/DomainFacts.php:122, src/Includes/ListingModel.php:502, src/Includes/ListingModel.php:551, src/Includes/ListingModel.php:615, src/Admin/Views/Metabox/DomainForSalePageOptions.php:351, src/Admin/Views/Metabox/FilterDomain.php:173, src/Admin/Views/Settings/DomainForSaleSinglePage.php:232, src/Admin/Views/Settings/DomainForSaleSinglePage.php:256
+msgid "Extension"
+msgstr ""
+
+#: src/Includes/DomainModel.php:454
+msgid "Automatic"
+msgstr ""
+
+#: src/Includes/DomainModel.php:455
+msgid "Standard"
+msgstr ""
+
+#: src/Includes/DomainModel.php:471
+msgid "Standard page"
+msgstr ""
+
+#: src/Includes/DomainModel.php:472
+msgid "Template design"
+msgstr ""
+
+#: src/Includes/DomainModel.php:542, src/Includes/Forms/FormSchema.php:327, src/Admin/Views/Settings/DomainForSaleForm.php:200
+msgid "Fixed price"
+msgstr ""
+
+#: src/Includes/DomainModel.php:543
+msgid "Get proposal or directly sale your domain."
+msgstr ""
+
+#: src/Includes/DomainModel.php:547, src/Frontend/Helpers/DomainListingLoopHtml.php:1186, src/Includes/Forms/FormSchema.php:331, src/Admin/Views/Settings/DomainForSaleForm.php:239
+msgid "Make an offer"
+msgstr ""
+
+#: src/Includes/DomainModel.php:548
+msgid "No price shown; buyers submit offers."
+msgstr ""
+
+#: src/Includes/DomainModel.php:552, src/Includes/Forms/FormSchema.php:335, src/Admin/Views/Settings/DomainForSaleForm.php:294
+msgid "Accepting bids"
+msgstr ""
+
+#: src/Includes/DomainModel.php:553
+msgid "Open bidding until a deadline."
+msgstr ""
+
+#: src/Includes/DomainModel.php:567
+msgid "Available"
+msgstr ""
+
+#: src/Includes/DomainModel.php:568, src/Frontend/Helpers/DomainListingLoopHtml.php:621
+msgid "Reserved"
+msgstr ""
+
+#: src/Includes/DomainModel.php:569, src/Includes/ListingModel.php:519, src/Frontend/Helpers/DomainListingLoopHtml.php:616, src/Frontend/Helpers/DomainListingLoopHtml.php:1216, src/Frontend/Helpers/DomainListingLoopHtml.php:1253
+msgid "Sold"
+msgstr ""
+
+#: src/Includes/DomainRegistry.php:209
+msgid "This domain already exists. Please use a unique domain name."
+msgstr ""
+
+#: src/Includes/HostnameMapping.php:197
+msgid "This hostname is already mapped to another listing."
+msgstr ""
+
+#: src/Includes/HostnameMapping.php:214
+msgid "Enter a valid domain name."
+msgstr ""
+
+#: src/Includes/HostnameMapping.php:218
+msgid "That post cannot be mapped."
+msgstr ""
+
+#: src/Includes/HostnameMapping.php:222
+msgid "That post could not be found."
+msgstr ""
+
+#: src/Includes/HostnameMapping.php:275, src/Includes/HostnameMapping.php:328
+msgid "Could not save the hostname mapping."
+msgstr ""
+
+#: src/Includes/HostnameMapping.php:294
+msgid "That mapping could not be found."
+msgstr ""
+
+#: src/Includes/ListingModel.php:473
+msgid "Card"
+msgstr ""
+
+#: src/Includes/ListingModel.php:474
+msgid "Bordered"
+msgstr ""
+
+#: src/Includes/ListingModel.php:475
+msgid "Flat"
+msgstr ""
+
+#: src/Includes/ListingModel.php:476
+msgid "Minimal"
+msgstr ""
+
+#: src/Includes/ListingModel.php:488
+msgid "Listing tagline (recommended)"
+msgstr ""
+
+#: src/Includes/ListingModel.php:489
+msgid "Landing page sale copy"
+msgstr ""
+
+#: src/Includes/ListingModel.php:490
+msgid "No description"
+msgstr ""
+
+#: src/Includes/ListingModel.php:503
+msgid "Character count"
+msgstr ""
+
+#: src/Includes/ListingModel.php:504
+msgid "Length label"
+msgstr ""
+
+#: src/Includes/ListingModel.php:516, src/Includes/ListingModel.php:555, src/Includes/ListingModel.php:619, src/Frontend/Helpers/DomainListingLoopHtml.php:626, src/Frontend/Templates/GlobalSinglePage.php:120, src/Admin/Views/Metabox/DomainOptions.php:672
+msgid "Featured"
+msgstr ""
+
+#: src/Includes/ListingModel.php:518, src/Frontend/Helpers/DomainListingLoopHtml.php:632, src/Frontend/Helpers/DomainListingLoopHtml.php:1236
+msgid "Price reduced"
+msgstr ""
+
+#: src/Includes/ListingModel.php:531
+msgid "Date added"
+msgstr ""
+
+#: src/Includes/ListingModel.php:532, src/Includes/Placeholders.php:173, src/Includes/Forms/MailTags.php:52, src/Includes/Forms/MailTags.php:84, src/Includes/Forms/MailTags.php:108, src/Admin/Views/Metabox/DomainForSalePageOptions.php:527, src/Admin/Views/Metabox/DomainOptions.php:180
+msgid "Domain name"
+msgstr ""
+
+#: src/Includes/ListingModel.php:533, src/Frontend/Helpers/DomainListingLoopHtml.php:1073
+msgid "Price"
+msgstr ""
+
+#: src/Includes/ListingModel.php:534, src/Includes/ListingModel.php:553, src/Includes/ListingModel.php:616
+msgid "Character length"
+msgstr ""
+
+#: src/Includes/ListingModel.php:549, src/Admin/Views/Metabox/DomainOptions.php:615, src/Admin/Views/Metabox/FilterDomain.php:116
+msgid "Sale status"
+msgstr ""
+
+#: src/Includes/ListingModel.php:550, src/Admin/Views/Metabox/FilterDomain.php:141
+msgid "Sale method"
+msgstr ""
+
+#: src/Includes/ListingModel.php:552, src/Includes/ListingModel.php:617, src/Admin/Views/Metabox/FilterDomain.php:184
+msgid "Price range"
+msgstr ""
+
+#: src/Includes/ListingModel.php:570
+msgid "Free-text box matching the domain name and description."
+msgstr ""
+
+#: src/Includes/ListingModel.php:571
+msgid "Available, reserved or sold."
+msgstr ""
+
+#: src/Includes/ListingModel.php:572
+msgid "Fixed price, make an offer, accepting bids — and escrow."
+msgstr ""
+
+#: src/Includes/ListingModel.php:573
+msgid ".com, .io and every other extension in the listing."
+msgstr ""
+
+#: src/Includes/ListingModel.php:574
+msgid "Price bands derived from what the listing contains."
+msgstr ""
+
+#: src/Includes/ListingModel.php:575
+msgid "Character-count bands, ignoring the extension."
+msgstr ""
+
+#: src/Includes/ListingModel.php:576
+msgid "The categories assigned to the domains in this listing."
+msgstr ""
+
+#: src/Includes/ListingModel.php:577
+msgid "Narrow to the domains marked featured."
+msgstr ""
+
+#: src/Includes/ListingModel.php:592
+msgid "Newest first"
+msgstr ""
+
+#: src/Includes/ListingModel.php:593
+msgid "Oldest first"
+msgstr ""
+
+#: src/Includes/ListingModel.php:594
+msgid "Price: low to high"
+msgstr ""
+
+#: src/Includes/ListingModel.php:595
+msgid "Price: high to low"
+msgstr ""
+
+#: src/Includes/ListingModel.php:596
+msgid "Name: A–Z"
+msgstr ""
+
+#: src/Includes/ListingModel.php:597
+msgid "Name: Z–A"
+msgstr ""
+
+#: src/Includes/ListingModel.php:598
+msgid "Shortest first"
+msgstr ""
+
+#: src/Includes/ListingModel.php:613
+msgid "Sale type"
+msgstr ""
+
+#: src/Includes/ListingModel.php:614
+msgid "Status"
+msgstr ""
+
+#: src/Includes/ListingModel.php:631
+msgid "Buttons"
+msgstr ""
+
+#: src/Includes/ListingModel.php:632
+msgid "Dropdowns"
+msgstr ""
+
+#: src/Includes/ListingModel.php:645
+msgid "Any"
+msgstr ""
+
+#: src/Includes/ListingModel.php:667, src/Admin/Views/Settings/DomainForSaleAssignTemplate.php:90
+msgid "All domains"
+msgstr ""
+
+#. translators: 1: reset word such as "All", 2: the filter's name.
+#: src/Includes/ListingModel.php:672
+msgctxt "filter dropdown placeholder"
+msgid "%1$s %2$s"
+msgstr ""
+
+#. translators: %s: an amount in thousands, e.g. "$3" in "$3k".
+#: src/Includes/ListingModel.php:719
+msgid "%sk"
+msgstr ""
+
+#. translators: %d: number of letters in a domain name.
+#: src/Includes/ListingModel.php:778
+msgid "%d-letter"
+msgstr ""
+
+#: src/Includes/MarketplaceLinks.php:49
+msgid "Other"
+msgstr ""
+
+#: src/Includes/MarketplaceLinks.php:220, src/Admin/Views/Metabox/DomainOptions.php:644
+msgid "Also available on"
+msgstr ""
+
+#: src/Includes/MarketplaceLinks.php:233
+msgid "(opens in a new tab)"
+msgstr ""
+
+#. translators: 1: number of emails, 2: date and time of the last failure.
+#: src/Includes/NotificationHealth.php:115
+msgid "%1$d email about a new offer could not be sent to you (last on %2$s). The offer is saved: you can see it under Offers. To get these emails, check Settings → Sales Forms → Notifications and use an SMTP plugin, such as WP Mail SMTP or FluentSMTP."
+msgid_plural "%1$d emails about new offers could not be sent to you (last on %2$s). The offers are saved: you can see them under Offers. To get these emails, check Settings → Sales Forms → Notifications and use an SMTP plugin, such as WP Mail SMTP or FluentSMTP."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: number of offers, 2: date and time of the last failure.
+#: src/Includes/NotificationHealth.php:129
+msgid "%1$d offer could not be saved to the database (last on %2$s). If your offer email was on, it was still sent to you. Ask your host to check the database error log."
+msgid_plural "%1$d offers could not be saved to the database (last on %2$s). If your offer emails were on, they were still sent to you. Ask your host to check the database error log."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Includes/NotificationHealth.php:144
+msgid "Domain For Sale: there was a problem with incoming offers."
+msgstr ""
+
+#: src/Includes/NotificationHealth.php:149
+msgid "View offers"
+msgstr ""
+
+#: src/Includes/NotificationHealth.php:150
+msgid "Dismiss"
+msgstr ""
+
+#: src/Includes/NotificationHealth.php:161
+msgid "Sorry, you are not allowed to do that."
+msgstr ""
+
+#: src/Includes/OfferWebhook.php:90
+msgid "Enter a full https:// webhook URL first."
+msgstr ""
+
+#: src/Includes/OfferWebhook.php:99
+msgid "Test buyer"
+msgstr ""
+
+#: src/Includes/OfferWebhook.php:106
+msgid "This is a test from Domain For Sale. Real offers arrive in this format."
+msgstr ""
+
+#. translators: 1: date and time, 2: HTTP status code.
+#: src/Includes/OfferWebhook.php:191
+msgid "Last delivery: %1$s, accepted (HTTP %2$s)."
+msgstr ""
+
+#. translators: 1: date and time, 2: the error.
+#: src/Includes/OfferWebhook.php:195
+msgid "Last delivery: %1$s, failed: %2$s"
+msgstr ""
+
+#. translators: 1: offer amount with currency, 2: domain name.
+#: src/Includes/OfferWebhook.php:305
+msgid "New offer: %1$s for %2$s"
+msgstr ""
+
+#. translators: %s: domain name.
+#: src/Includes/OfferWebhook.php:307
+msgid "New inquiry for %s"
+msgstr ""
+
+#: src/Includes/OfferWebhook.php:309
+msgid "Test"
+msgstr ""
+
+#: src/Includes/OfferWebhook.php:318
+msgid "email not yet verified"
+msgstr ""
+
+#. translators: %s: link to the Offers screen.
+#: src/Includes/OfferWebhook.php:334
+msgid "Review it: %s"
+msgstr ""
+
+#. translators: %d: HTTP status code.
+#: src/Includes/OfferWebhook.php:377
+msgid "Sent. The service answered HTTP %d."
+msgstr ""
+
+#. translators: %s: the error.
+#: src/Includes/OfferWebhook.php:379
+msgid "Not delivered: %s"
+msgstr ""
+
+#: src/Includes/Placeholders.php:179
+msgid "Domain description"
+msgstr ""
+
+#: src/Includes/Placeholders.php:185
+msgid "Domain tagline"
+msgstr ""
+
+#: src/Includes/Placeholders.php:203
+msgid "Domain age"
+msgstr ""
+
+#: src/Includes/Placeholders.php:210
+msgid "Domain age, number only"
+msgstr ""
+
+#: src/Includes/Placeholders.php:217
+msgid "Name length, e.g. 7 chars"
+msgstr ""
+
+#: src/Includes/Placeholders.php:234
+msgid "Name length, number only"
+msgstr ""
+
+#: src/Includes/Placeholders.php:242
+msgid "Extension, e.g. .com"
+msgstr ""
+
+#: src/Includes/Placeholders.php:255, src/Includes/Placeholders.php:263, src/Includes/Forms/MailTags.php:66, src/Includes/Forms/MailTags.php:75, src/Includes/Forms/MailTags.php:111
+msgid "Admin email"
+msgstr ""
+
+#: src/Includes/Placeholders.php:270
+msgid "Asking price, with currency"
+msgstr ""
+
+#: src/Includes/Placeholders.php:276
+msgid "Asking price, number only"
+msgstr ""
+
+#: src/Includes/Placeholders.php:280
+msgid "Minimum bid, with currency"
+msgstr ""
+
+#: src/Includes/Placeholders.php:286
+msgid "Minimum bid, number only"
+msgstr ""
+
+#: src/Includes/Placeholders.php:290
+msgid "Highest offer, with currency"
+msgstr ""
+
+#: src/Includes/Placeholders.php:296
+msgid "Highest offer, number only"
+msgstr ""
+
+#: src/Includes/Placeholders.php:405, src/Admin/Views/Metabox/DomainForSalePageOptions.php:287, src/Admin/Views/Metabox/DomainForSalePageOptions.php:695
+msgid "Sale Title"
+msgstr ""
+
+#: src/Includes/Placeholders.php:406, src/Admin/Views/Metabox/DomainForSalePageOptions.php:296
+msgid "Sale Content"
+msgstr ""
+
+#: src/Includes/Placeholders.php:407, src/Frontend/Helpers/DomainListingLoopHtml.php:1072, src/Admin/Views/Metabox/DomainOptions.php:277
+msgid "Description"
+msgstr ""
+
+#: src/Includes/Placeholders.php:408, src/Admin/Views/Metabox/DomainForSalePageOptions.php:267
+msgid "Offer Tag"
+msgstr ""
+
+#: src/Includes/Placeholders.php:409, src/Admin/Views/Metabox/DomainForSalePageOptions.php:277
+msgid "Price Tag"
+msgstr ""
+
+#: src/Includes/Placeholders.php:410, src/Admin/Views/Metabox/DomainForSalePageOptions.php:306
+msgid "Contact Title"
+msgstr ""
+
+#: src/Includes/Placeholders.php:411, src/Admin/Views/Metabox/DomainForSalePageOptions.php:402
+msgid "More Domain Title"
+msgstr ""
+
+#: src/Admin/Data/PostStore.php:177, src/Admin/Rest/PostsRest.php:1072
+msgid "(no title)"
+msgstr ""
+
+#. translators: %s: original post title.
+#: src/Admin/Data/PostStore.php:388
+msgid "%s (Copy)"
+msgstr ""
+
+#: src/Admin/Data/PostStore.php:579
+msgid "Domain Name is required."
+msgstr ""
+
+#: src/Admin/GutenbergBlock/Gutenberg_Block_Init.php:309
+msgid "Domain For Sale Template"
+msgstr ""
+
+#: src/Admin/GutenbergBlock/Gutenberg_Block_Init.php:310
+msgid "A block to insert Domain For Sale templates."
+msgstr ""
+
+#: src/Admin/GutenbergBlock/Gutenberg_Block_Init.php:355
+msgid "A block to insert a Domain Listing."
+msgstr ""
+
+#: src/Admin/GutenbergBlock/Gutenberg_Block_Init.php:404
+msgid "Edit View"
+msgstr ""
+
+#: src/Admin/GutenbergBlock/Gutenberg_Block_Init.php:437
+msgid "Edit Listing"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:59, src/Admin/HelpPage/Help.php:60
+msgid "Get Help"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:103, src/Admin/HelpPage/Help.php:134
+msgid "Invalid plugin slug."
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:144
+msgid "Plugin file not found."
+msgstr ""
+
+#. translators: %d: number of images added to the Media Library.
+#: src/Admin/ImportExport/MediaImporter.php:207
+msgid "%d image added to the Media Library"
+msgid_plural "%d images added to the Media Library"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of images that were already in the library.
+#: src/Admin/ImportExport/MediaImporter.php:220
+msgid "%d was already in the library"
+msgid_plural "%d were already in the library"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of images that could not be downloaded.
+#: src/Admin/ImportExport/MediaImporter.php:233
+msgid "%d could not be downloaded and still points at the site it came from"
+msgid_plural "%d could not be downloaded and still point at the site they came from"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of images left for a later import run.
+#: src/Admin/ImportExport/MediaImporter.php:246
+msgid "%d was left for a later run (download limit reached)"
+msgid_plural "%d were left for a later run (download limit reached)"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Admin/ImportExport/MediaImporter.php:256, src/Admin/Rest/ImportExport.php:3080
+msgid ", "
+msgstr ""
+
+#: src/Admin/ImportExport/MediaImporter.php:760, src/Admin/Rest/ImportExport.php:3113
+msgid "Could not create a temporary file."
+msgstr ""
+
+#. translators: 1: HTTP status code, 2: HTTP status message.
+#: src/Admin/ImportExport/MediaImporter.php:798
+msgid "HTTP %1$d %2$s"
+msgstr ""
+
+#: src/Admin/ImportExport/MediaImporter.php:808
+msgid "The file was empty."
+msgstr ""
+
+#. translators: 1: image URL, 2: the reason the download failed.
+#: src/Admin/ImportExport/MediaImporter.php:849
+msgid "%1$s — %2$s"
+msgstr ""
+
+#. translators: %d: the source template's post id.
+#. translators: %d: domain post id.
+#: src/Admin/Migrations/DomainSplit.php:275, src/Admin/Rest/SettingsRest.php:238
+msgid "Domain #%d"
+msgstr ""
+
+#. translators: %d: post ID of an untitled post.
+#. translators: %d: post ID of an untitled page.
+#. translators: %d: post id of an untitled post.
+#: src/Admin/Rest/AbstractRestController.php:382, src/Admin/Rest/AbstractRestController.php:439, src/Admin/Rest/HostnameMappings.php:246
+msgid "(no title) #%d"
+msgstr ""
+
+#. translators: %d: post ID of an untitled domain.
+#: src/Admin/Rest/AbstractRestController.php:425
+msgid "(untitled) #%d"
+msgstr ""
+
+#: src/Admin/Rest/Categories.php:149, src/Admin/Rest/Categories.php:236, src/Admin/Rest/Categories.php:303
+msgid "Category not found."
+msgstr ""
+
+#: src/Admin/Rest/Categories.php:197, src/Admin/Rest/Categories.php:242
+msgid "Category name is required."
+msgstr ""
+
+#: src/Admin/Rest/Categories.php:205, src/Admin/Rest/Categories.php:252
+msgid "A category with that name already exists here."
+msgstr ""
+
+#: src/Admin/Rest/Categories.php:266
+msgid "A category cannot be placed inside itself."
+msgstr ""
+
+#: src/Admin/Rest/Categories.php:318
+msgid "Unsupported action."
+msgstr ""
+
+#: src/Admin/Rest/HostnameMappings.php:185
+msgid "Mapping not found."
+msgstr ""
+
+#: src/Admin/Rest/ImportExport.php:547
+msgid "Column mapping is only available for CSV files."
+msgstr ""
+
+#: src/Admin/Rest/ImportExport.php:619, src/Admin/Rest/ImportExport.php:1896, src/Admin/Rest/ImportExport.php:2199, src/Admin/Rest/ImportExport.php:2892
+msgid "Unsupported file type. Please upload a CSV, XML or JSON file."
+msgstr ""
+
+#. translators: %d: number of rows that could not be imported.
+#: src/Admin/Rest/ImportExport.php:910, src/Admin/Rest/ImportExport.php:1990, src/Admin/Rest/ImportExport.php:2278
+msgid "Import failed — %d row could not be imported."
+msgid_plural "Import failed — %d rows could not be imported."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of domains that already existed.
+#: src/Admin/Rest/ImportExport.php:923
+msgid "%d domain already exists and was skipped."
+msgid_plural "%d domains already exist and were skipped."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Admin/Rest/ImportExport.php:931
+msgid "No new domains were imported."
+msgstr ""
+
+#. translators: %d: number of domains imported.
+#: src/Admin/Rest/ImportExport.php:941
+msgid "%d domain imported successfully."
+msgid_plural "%d domains imported successfully."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: template post id.
+#: src/Admin/Rest/ImportExport.php:1662, src/Admin/Rest/PostsRest.php:350, src/Admin/Rest/PostsRest.php:1323, src/Admin/Rest/SettingsRest.php:204
+msgid "Template #%d"
+msgstr ""
+
+#. translators: %d: number of listings that already existed.
+#: src/Admin/Rest/ImportExport.php:2003
+msgid "%d listing already exists and was skipped."
+msgid_plural "%d listings already exist and were skipped."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Admin/Rest/ImportExport.php:2011
+msgid "No new listings were imported."
+msgstr ""
+
+#. translators: %d: number of listings imported.
+#: src/Admin/Rest/ImportExport.php:2021
+msgid "%d listing imported successfully."
+msgid_plural "%d listings imported successfully."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of templates that already existed.
+#: src/Admin/Rest/ImportExport.php:2291
+msgid "%d template already exists and was skipped."
+msgid_plural "%d templates already exist and were skipped."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Admin/Rest/ImportExport.php:2299
+msgid "No new templates were imported."
+msgstr ""
+
+#. translators: %d: number of templates imported.
+#: src/Admin/Rest/ImportExport.php:2309
+msgid "%d template imported successfully."
+msgid_plural "%d templates imported successfully."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Admin/Rest/ImportExport.php:2886
+msgid "No file uploaded"
+msgstr ""
+
+#: src/Admin/Rest/ImportExport.php:2898
+msgid "The file is empty."
+msgstr ""
+
+#: src/Admin/Rest/ImportExport.php:2911
+msgid "Could not tell what this file contains. Please upload a Domain For Sale export."
+msgstr ""
+
+#. translators: 1: what the file holds, 2: what was selected.
+#: src/Admin/Rest/ImportExport.php:2922
+msgid "This file contains %1$s, but %2$s was selected for import. Choose the matching section, or select All."
+msgstr ""
+
+#: src/Admin/Rest/ImportExport.php:2948
+msgid "No domains, templates, listings or settings were found in this file."
+msgstr ""
+
+#. translators: 1: what was selected, 2: what the file holds.
+#: src/Admin/Rest/ImportExport.php:2962
+msgid "No %1$s data was found in this file — it contains %2$s. Choose the matching section, or select All."
+msgstr ""
+
+#. translators: 1: section names, 2: the reason the first one gave.
+#: src/Admin/Rest/ImportExport.php:3009
+msgid "Nothing could be imported from this file (%1$s): %2$s"
+msgstr ""
+
+#. translators: %s: the section names that could not be imported.
+#: src/Admin/Rest/ImportExport.php:3025
+msgid "Import complete, but %s could not be imported."
+msgstr ""
+
+#: src/Admin/Rest/ImportExport.php:3028
+msgid "Import complete."
+msgstr ""
+
+#. translators: 1: a comma-separated list, 2: the final item.
+#: src/Admin/Rest/ImportExport.php:3079
+msgid "%1$s and %2$s"
+msgstr ""
+
+#: src/Admin/Rest/ImportExport.php:3525
+msgid "Settings imported"
+msgstr ""
+
+#. translators: %s: template name.
+#: src/Admin/Rest/PostsRest.php:357
+msgid "%s (built for this domain)"
+msgstr ""
+
+#. translators: %s: template name.
+#: src/Admin/Rest/PostsRest.php:368
+msgid "%s (draft)"
+msgstr ""
+
+#: src/Admin/Rest/PostsRest.php:394
+msgid "Edit this design"
+msgstr ""
+
+#: src/Admin/Rest/PostsRest.php:398
+msgid "Overrides Settings → Assign Template for this domain alone. Its layout, colours and contact block come from the design; the name, price and status come from this domain."
+msgstr ""
+
+#. translators: %s: template name.
+#: src/Admin/Rest/PostsRest.php:412
+msgid "Currently drawn by %s, from Settings → Assign Template. Choosing here overrides that."
+msgstr ""
+
+#: src/Admin/Rest/PostsRest.php:413
+msgid "a design"
+msgstr ""
+
+#: src/Admin/Rest/PostsRest.php:415
+msgid "No rule covers this domain, so it renders the standard single page."
+msgstr ""
+
+#. translators: %d: number of other domains sharing the design.
+#: src/Admin/Rest/PostsRest.php:427
+msgid "Shared with %d other domain — editing it changes that page too."
+msgid_plural "Shared with %d other domains — editing it changes those pages too."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Admin/Rest/PostsRest.php:443
+msgid "No templates exist yet, so this domain renders the standard single page. Build one, then assign it under Settings → Assign Template — designs are shared, not owned by one domain."
+msgstr ""
+
+#: src/Admin/Rest/PostsRest.php:445
+msgid "Create a template"
+msgstr ""
+
+#: src/Admin/Rest/PostsRest.php:449
+msgid "Template design needs a template to draw. Save the domain first, then pick one here — until then its page renders the standard single page."
+msgstr ""
+
+#: src/Admin/Rest/PostsRest.php:1348
+msgid "Editing many domains at once is available in the Pro version."
+msgstr ""
+
+#: src/Admin/Rest/SignupRest.php:81
+msgid "Please enter a valid email address."
+msgstr ""
+
+#: src/Admin/Rest/SignupRest.php:84
+msgid "Nothing was sent."
+msgstr ""
+
+#: src/Admin/Rest/SignupRest.php:95
+msgid "We could not sign you up just now. Please try again later."
+msgstr ""
+
+#: src/Admin/ReviewNotice/ReviewNotice.php:74
+msgid "Enjoying"
+msgstr ""
+
+#: src/Admin/ReviewNotice/ReviewNotice.php:75
+msgid "We hope you had a wonderful experience using"
+msgstr ""
+
+#: src/Admin/ReviewNotice/ReviewNotice.php:75
+msgid "Please take a moment to leave a review on"
+msgstr ""
+
+#: src/Admin/ReviewNotice/ReviewNotice.php:75
+msgid "WordPress.org"
+msgstr ""
+
+#: src/Admin/ReviewNotice/ReviewNotice.php:76
+msgid "Your positive review will help us improve. Thank you!"
+msgstr ""
+
+#: src/Admin/ReviewNotice/ReviewNotice.php:79
+msgid "Ok, you deserve"
+msgstr ""
+
+#: src/Admin/ReviewNotice/ReviewNotice.php:80
+msgid "Nope, maybe later"
+msgstr ""
+
+#: src/Admin/ReviewNotice/ReviewNotice.php:82
+msgid "Never show again"
+msgstr ""
+
+#: src/Admin/ReviewNotice/ThemeAtelier_Offer_Banner.php:138
+msgid "Dismiss this offer."
+msgstr ""
+
+#: src/Admin/Views/DomainForSaleMetaboxes.php:30, src/Admin/Views/ListingMetabox.php:33
+msgid "Live Preview"
+msgstr ""
+
+#: src/Admin/Views/DomainForSaleMetaboxes.php:59, src/Admin/Views/ListingMetabox.php:77
+msgid "View Options"
+msgstr ""
+
+#: src/Admin/Views/DomainForSaleMetaboxes.php:116
+msgid "Page Builders"
+msgstr ""
+
+#: src/Admin/Views/DomainForSaleMetaboxes.php:147
+msgid "Additional Features in Pro"
+msgstr ""
+
+#: src/Admin/Views/DomainForSaleSettings.php:44
+msgid "Global Settings"
+msgstr ""
+
+#. translators: %d: number of characters in a domain name.
+#: src/Frontend/Helpers/DomainListingLoopHtml.php:666
+msgid "%d characters"
+msgstr ""
+
+#: src/Frontend/Helpers/DomainListingLoopHtml.php:1071
+msgid "Attributes"
+msgstr ""
+
+#. translators: %s: human-readable time difference, e.g. "2 months".
+#: src/Frontend/Helpers/DomainListingLoopHtml.php:1212
+msgid "Sold %s ago"
+msgstr ""
+
+#: src/Frontend/Helpers/DomainListingLoopHtml.php:1220
+msgid "Not available for purchase"
+msgstr ""
+
+#: src/Frontend/Helpers/DomainListingLoopHtml.php:1228, src/Admin/Views/Settings/DomainForSaleForm.php:340
+msgid "Opening bid"
+msgstr ""
+
+#: src/Frontend/Helpers/DomainListingLoopHtml.php:1232
+msgid "No fixed price"
+msgstr ""
+
+#: src/Frontend/Helpers/DomainListingLoopHtml.php:1240
+msgid "Escrow.com protected"
+msgstr ""
+
+#: src/Frontend/Helpers/DomainListingLoopHtml.php:1241, src/Frontend/Helpers/DomainListingLoopHtml.php:1273
+msgid "Buy now"
+msgstr ""
+
+#: src/Frontend/Helpers/DomainListingLoopHtml.php:1257
+msgid "Reserved — inquire"
+msgstr ""
+
+#: src/Frontend/Helpers/DomainListingLoopHtml.php:1268
+msgid "Submit offer"
+msgstr ""
+
+#: src/Frontend/Helpers/DomainListingLoopHtml.php:1272
+msgid "Buy securely"
+msgstr ""
+
+#: src/Frontend/Helpers/Helpers.php:592, src/Frontend/Helpers/Helpers.php:593, src/Admin/Views/Settings/DomainForSaleForm.php:229, src/Admin/Views/Settings/DomainForSaleForm.php:270
+msgid "Confidential. No obligation. Response within 24 hours."
+msgstr ""
+
+#: src/Frontend/Helpers/Helpers.php:594, src/Admin/Views/Settings/DomainForSaleForm.php:358
+msgid "Bids are binding for 7 days. You will be emailed if you are outbid."
+msgstr ""
+
+#. translators: %s: the smallest acceptable amount, formatted with its currency symbol.
+#: src/Frontend/Helpers/Helpers.php:756
+msgid "Minimum offer %s"
+msgstr ""
+
+#: src/Frontend/Helpers/Helpers.php:1217
+msgid ""
+"Hello Admin,\n"
+"\n"
+"A new offer has been submitted through your Domain for Sale form.\n"
+"\n"
+" Domain: {domain}\n"
+" Offer: {{offer}}\n"
+" Name: {name}\n"
+" Email: {email}\n"
+" Phone: {phone}\n"
+" Proposal: {proposal}\n"
+" Date: {date}\n"
+" Page: {currentTitle} ({currentURL})\n"
+" IP Address: {ip}\n"
+"\n"
+"Please log in to your dashboard to review and respond."
+msgstr ""
+
+#: src/Frontend/Templates/filter-bar.php:56
+msgid "Search domain name or description"
+msgstr ""
+
+#: src/Frontend/Templates/filter-bar.php:57
+msgid "Search domains"
+msgstr ""
+
+#: src/Frontend/Templates/filter-bar.php:63
+msgid "Sort"
+msgstr ""
+
+#: src/Frontend/Templates/filter-bar.php:64
+msgid "Sort domains"
+msgstr ""
+
+#: src/Frontend/Templates/GlobalSinglePage.php:195, src/Admin/Views/Settings/DomainForSaleForm.php:394
+msgid "This domain has been sold and is no longer available."
+msgstr ""
+
+#: src/Frontend/Templates/GlobalSinglePage.php:196, src/Admin/Views/Settings/DomainForSaleForm.php:386
+msgid "This domain is reserved pending a sale in progress."
+msgstr ""
+
+#: src/Frontend/Templates/GlobalSinglePage.php:218, src/Admin/Views/Settings/DomainForSaleForm.php:254
+msgid "Name your price"
+msgstr ""
+
+#: src/Frontend/Templates/GlobalSinglePage.php:221, src/Admin/Views/Settings/DomainForSaleForm.php:262
+msgid "The owner reviews every offer personally. Serious offers usually get a reply the same day."
+msgstr ""
+
+#: src/Frontend/Templates/GlobalSinglePage.php:224, src/Frontend/Templates/GlobalSinglePage.php:313, src/Admin/Views/Settings/DomainForSaleForm.php:246
+msgid "Make an Offer"
+msgstr ""
+
+#: src/Frontend/Templates/GlobalSinglePage.php:254, src/Admin/Views/Metabox/DomainOptions.php:339, src/Admin/Views/Metabox/DomainOptions.php:469, src/Admin/Views/Settings/DomainForSaleForm.php:210
+msgid "Asking price"
+msgstr ""
+
+#: src/Frontend/Templates/GlobalSinglePage.php:364, src/Admin/Views/Settings/DomainForSalePayments.php:259
+msgid "Or"
+msgstr ""
+
+#: src/Frontend/Templates/GlobalSinglePage.php:448, src/Admin/Views/Settings/DomainForSaleSinglePage.php:269, src/Admin/Views/Settings/DomainForSaleSinglePage.php:285
+msgid "Related domains"
+msgstr ""
+
+#. translators: %s: domain name.
+#: src/Frontend/Templates/GlobalSinglePage.php:499
+msgid "%s logo"
+msgstr ""
+
+#. translators: %s: number of characters
+#: src/Frontend/Templates/GlobalSinglePage.php:585
+msgid "%s character"
+msgid_plural "%s characters"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: number of matching domains, 2: total number of domains.
+#: src/Frontend/Templates/Template_listing.php:53
+msgid "Showing %1$s of %2$s domains"
+msgstr ""
+
+#: src/Frontend/Templates/Template_listing.php:54
+msgid "No domains match these filters."
+msgstr ""
+
+#: src/Frontend/Templates/Template_listing.php:55
+msgid "Previous"
+msgstr ""
+
+#: src/Frontend/Templates/Template_listing.php:56
+msgid "Next"
+msgstr ""
+
+#: src/Includes/Analytics/Aggregator.php:61
+msgid "Every 5 minutes (Domain For Sale analytics)"
+msgstr ""
+
+#: src/Includes/Analytics/Fallback.php:209
+msgid "Domain For Sale: the analytics update has not finished."
+msgstr ""
+
+#: src/Includes/Analytics/Fallback.php:210
+msgid "It normally runs in the background with WP-Cron, which does not seem to be running on this site. You can finish it now; keep this page open until it is done."
+msgstr ""
+
+#: src/Includes/Analytics/Fallback.php:213
+msgid "Finish now"
+msgstr ""
+
+#. translators: 1: steps finished, 2: total steps, 3: number of old page views still to count.
+#: src/Includes/Analytics/Fallback.php:218
+msgid "%1$d of %2$d steps done; %3$s old views still to count."
+msgstr ""
+
+#. translators: 1: steps finished, 2: total steps, 3: number of old page views still to count.
+#: src/Includes/Analytics/Fallback.php:242
+msgid "Working… %1$d of %2$d steps done; %3$s old views still to count."
+msgstr ""
+
+#: src/Includes/Analytics/Fallback.php:243
+msgid "Another update is running; waiting for it to finish…"
+msgstr ""
+
+#: src/Includes/Analytics/Fallback.php:244
+msgid "Done. The dashboard is up to date."
+msgstr ""
+
+#: src/Includes/Analytics/Fallback.php:245
+msgid "The update stopped with an error. Reload the page to try again; it carries on where it stopped."
+msgstr ""
+
+#: src/Includes/Analytics/OfferGuard.php:105
+msgid "Too many submissions"
+msgstr ""
+
+#: src/Includes/Analytics/OfferGuard.php:106
+msgid "You have sent several offers in a short time. Please wait a few minutes and try again."
+msgstr ""
+
+#: src/Includes/Analytics/OfferGuard.php:109
+msgid "Domain not found"
+msgstr ""
+
+#: src/Includes/Analytics/OfferGuard.php:110
+msgid "This domain is not available for offers."
+msgstr ""
+
+#: src/Includes/Analytics/OfferGuard.php:115
+msgid "Submission not accepted"
+msgstr ""
+
+#: src/Includes/Analytics/OfferGuard.php:116
+msgid "Your submission could not be accepted. Please reload the page and try again."
+msgstr ""
+
+#: src/Includes/Forms/FieldTypes.php:154, src/Includes/Forms/FormSchema.php:649, src/Includes/Forms/MailTags.php:140
+msgid "Name"
+msgstr ""
+
+#: src/Includes/Forms/FieldTypes.php:155, src/Includes/Forms/FormSchema.php:650, src/Includes/Forms/MailTags.php:141
+msgid "Email"
+msgstr ""
+
+#: src/Includes/Forms/FieldTypes.php:156, src/Includes/Forms/MailTags.php:142
+msgid "Phone"
+msgstr ""
+
+#: src/Includes/Forms/FieldTypes.php:157
+msgid "Offer amount"
+msgstr ""
+
+#: src/Includes/Forms/FieldTypes.php:158
+msgid "Bid amount"
+msgstr ""
+
+#: src/Includes/Forms/FieldTypes.php:159, src/Includes/Forms/FormSchema.php:654, src/Includes/Forms/MailTags.php:145
+msgid "Proposal"
+msgstr ""
+
+#: src/Includes/Forms/FieldTypes.php:160
+msgid "Text"
+msgstr ""
+
+#: src/Includes/Forms/FieldTypes.php:161
+msgid "Paragraph"
+msgstr ""
+
+#: src/Includes/Forms/FieldTypes.php:162
+msgid "Number"
+msgstr ""
+
+#: src/Includes/Forms/FieldTypes.php:163
+msgid "Website"
+msgstr ""
+
+#: src/Includes/Forms/FieldTypes.php:164
+msgid "Dropdown"
+msgstr ""
+
+#: src/Includes/Forms/FieldTypes.php:165
+msgid "Single choice"
+msgstr ""
+
+#: src/Includes/Forms/FieldTypes.php:166
+msgid "Multiple choice"
+msgstr ""
+
+#: src/Includes/Forms/FieldTypes.php:168
+msgid "Consent checkbox"
+msgstr ""
+
+#: src/Includes/Forms/FormSchema.php:328
+msgid "The proposal form on fixed-price domains. Its Offer field appears only on domains that also accept offers below the asking price."
+msgstr ""
+
+#: src/Includes/Forms/FormSchema.php:332
+msgid "The form on domains sold by offer, where buyers name their price."
+msgstr ""
+
+#: src/Includes/Forms/FormSchema.php:336
+msgid "The bid form on domains accepting bids."
+msgstr ""
+
+#: src/Includes/Forms/FormSchema.php:339
+msgid "Escrow.com payment form"
+msgstr ""
+
+#: src/Includes/Forms/FormSchema.php:340
+msgid "The Buy now form that opens Escrow.com checkout. Name and email are always asked for: Escrow.com opens the buyer's account with them."
+msgstr ""
+
+#: src/Includes/Forms/FormSchema.php:612
+msgid "Name*"
+msgstr ""
+
+#: src/Includes/Forms/FormSchema.php:612, src/Includes/Forms/FormSchema.php:649
+msgid "Your name"
+msgstr ""
+
+#: src/Includes/Forms/FormSchema.php:613
+msgid "Email*"
+msgstr ""
+
+#: src/Includes/Forms/FormSchema.php:613, src/Includes/Forms/FormSchema.php:650
+msgid "Your email address"
+msgstr ""
+
+#: src/Includes/Forms/FormSchema.php:614
+msgid "Phone Number*"
+msgstr ""
+
+#: src/Includes/Forms/FormSchema.php:614, src/Includes/Forms/FormSchema.php:651
+msgid "Write your phone number"
+msgstr ""
+
+#: src/Includes/Forms/FormSchema.php:615
+msgid "Proposal*"
+msgstr ""
+
+#: src/Includes/Forms/FormSchema.php:615, src/Includes/Forms/FormSchema.php:654
+msgid "Write your proposal"
+msgstr ""
+
+#: src/Includes/Forms/FormSchema.php:621
+msgid "Offer*"
+msgstr ""
+
+#: src/Includes/Forms/FormSchema.php:621, src/Includes/Forms/FormSchema.php:652
+msgid "Your offer"
+msgstr ""
+
+#: src/Includes/Forms/FormSchema.php:618, src/Includes/Forms/FormSchema.php:653
+msgid "Your bid — minimum {{minimum}}"
+msgstr ""
+
+#: src/Includes/Forms/FormSchema.php:651
+msgid "Phone number"
+msgstr ""
+
+#: src/Includes/Forms/FormSchema.php:652
+msgid "Offer"
+msgstr ""
+
+#: src/Includes/Forms/FormSchema.php:668
+msgid "Buy Now ({{price}})"
+msgstr ""
+
+#: src/Includes/Forms/FormSchema.php:670
+msgid "Place bid"
+msgstr ""
+
+#: src/Includes/Forms/FormSchema.php:674
+msgid "Send proposal"
+msgstr ""
+
+#: src/Includes/Forms/FormSchema.php:678
+msgid "Send offer"
+msgstr ""
+
+#: src/Includes/Forms/FormTokens.php:107
+msgid "Yes"
+msgstr ""
+
+#: src/Includes/Forms/FormTokens.php:107
+msgid "No"
+msgstr ""
+
+#: src/Includes/Forms/FormValidator.php:180, src/Admin/Views/Settings/DomainForSaleForm.php:725
+msgid "Please fill in {field}."
+msgstr ""
+
+#: src/Includes/Forms/FormValidator.php:181, src/Admin/Views/Settings/DomainForSaleForm.php:734
+msgid "{field} doesn't look right. Please check it and try again."
+msgstr ""
+
+#: src/Includes/Forms/FormValidator.php:208
+msgid "Please check your details"
+msgstr ""
+
+#: src/Includes/Forms/MailTags.php:43
+msgid "Buyer's answers"
+msgstr ""
+
+#: src/Includes/Forms/MailTags.php:50
+msgid "Domain & page"
+msgstr ""
+
+#: src/Includes/Forms/MailTags.php:53, src/Includes/Forms/MailTags.php:86
+msgid "Page title"
+msgstr ""
+
+#: src/Includes/Forms/MailTags.php:54
+msgid "Page URL"
+msgstr ""
+
+#: src/Includes/Forms/MailTags.php:55, src/Includes/Forms/MailTags.php:109
+msgid "Date and time"
+msgstr ""
+
+#: src/Includes/Forms/MailTags.php:56
+msgid "IP address"
+msgstr ""
+
+#: src/Includes/Forms/MailTags.php:63, src/Includes/Forms/MailTags.php:73
+msgid "Site"
+msgstr ""
+
+#: src/Includes/Forms/MailTags.php:65, src/Includes/Forms/MailTags.php:85, src/Includes/Forms/MailTags.php:110
+msgid "Site title"
+msgstr ""
+
+#: src/Includes/Forms/MailTags.php:82
+msgid "Domain & site"
+msgstr ""
+
+#: src/Includes/Forms/MailTags.php:93
+msgid "Field"
+msgstr ""
+
+#: src/Includes/Forms/MailTags.php:95
+msgid "The field's name"
+msgstr ""
+
+#: src/Includes/Forms/MailTags.php:105
+msgid "Checkout & site"
+msgstr ""
+
+#: src/Includes/Forms/MailTags.php:107
+msgid "Checkout link"
+msgstr ""
+
+#: src/Includes/Forms/MailTags.php:118, src/Admin/Views/Settings/DomainForSaleForm.php:536
+msgid "Verification"
+msgstr ""
+
+#: src/Includes/Forms/MailTags.php:120
+msgid "Verification link"
+msgstr ""
+
+#: src/Includes/Forms/MailTags.php:143
+msgid "Amount, with currency"
+msgstr ""
+
+#: src/Includes/Forms/MailTags.php:144
+msgid "Amount"
+msgstr ""
+
+#: src/Includes/Forms/MailTags.php:170
+msgid "Every answer, one per line"
+msgstr ""
+
+#: src/Admin/ElementorAddons/Widgets/Element_Listing_Widget.php:50, src/Admin/ElementorAddons/Widgets/Element_Listing_Widget.php:127
+msgid "Domain For Sale - Listing"
+msgstr ""
+
+#: src/Admin/ElementorAddons/Widgets/Element_Listing_Widget.php:119, src/Admin/ElementorAddons/Widgets/Element_Shortcode_Widget.php:130
+msgid "Content"
+msgstr ""
+
+#: src/Admin/ElementorAddons/Widgets/Element_Listing_Widget.php:150
+msgid "Select a listing"
+msgstr ""
+
+#: src/Admin/ElementorAddons/Widgets/Element_Shortcode_Widget.php:51
+msgid "Domain For Sale - Template"
+msgstr ""
+
+#: src/Admin/ElementorAddons/Widgets/Element_Shortcode_Widget.php:101
+msgid "-- Select a template --"
+msgstr ""
+
+#: src/Admin/ElementorAddons/Widgets/Element_Shortcode_Widget.php:138
+msgid "Domain For Sale - Template Shortcode(s)"
+msgstr ""
+
+#: src/Admin/Views/Metabox/BuyerControls.php:38, src/Admin/Views/Metabox/DomainDisplayOption.php:37, src/Admin/Views/Metabox/DomainForSalePageOptions.php:124, src/Admin/Views/Metabox/DomainForSalePageOptions.php:169, src/Admin/Views/Metabox/DomainForSalePageOptions.php:207, src/Admin/Views/Metabox/DomainForSalePageOptions.php:226, src/Admin/Views/Metabox/DomainForSalePageOptions.php:242, src/Admin/Views/Metabox/DomainForSalePageOptions.php:270, src/Admin/Views/Metabox/DomainForSalePageOptions.php:280, src/Admin/Views/Metabox/DomainForSalePageOptions.php:289, src/Admin/Views/Metabox/DomainForSalePageOptions.php:300, src/Admin/Views/Metabox/DomainForSalePageOptions.php:308, src/Admin/Views/Metabox/DomainForSalePageOptions.php:333, src/Admin/Views/Metabox/DomainForSalePageOptions.php:340, src/Admin/Views/Metabox/DomainForSalePageOptions.php:405, src/Admin/Views/Metabox/DomainForSalePageOptions.php:461, src/Admin/Views/Metabox/DomainForSalePageOptions.php:514, src/Admin/Views/Metabox/DomainForSalePageOptions.php:528, src/Admin/Views/Metabox/DomainForSalePageOptions.php:534, src/Admin/Views/Metabox/DomainForSalePageOptions.php:540, src/Admin/Views/Metabox/DomainForSalePageOptions.php:543, src/Admin/Views/Metabox/DomainForSalePageOptions.php:560, src/Admin/Views/Metabox/DomainForSalePageOptions.php:578, src/Admin/Views/Metabox/DomainForSalePageOptions.php:598, src/Admin/Views/Metabox/DomainForSalePageOptions.php:610, src/Admin/Views/Metabox/DomainForSalePageOptions.php:623, src/Admin/Views/Metabox/DomainForSalePageOptions.php:638, src/Admin/Views/Metabox/DomainForSalePageOptions.php:647, src/Admin/Views/Metabox/DomainForSalePageOptions.php:655, src/Admin/Views/Metabox/DomainForSalePageOptions.php:675, src/Admin/Views/Metabox/DomainForSalePageOptions.php:689, src/Admin/Views/Metabox/DomainForSalePageOptions.php:703, src/Admin/Views/Metabox/DomainForSalePageOptions.php:718, src/Admin/Views/Metabox/DomainForSalePageOptions.php:732, src/Admin/Views/Metabox/DomainForSalePageOptions.php:749, src/Admin/Views/Metabox/DomainOptions.php:49, src/Admin/Views/Metabox/FilterDomain.php:41, src/Admin/Views/Settings/DomainForSaleAdvanced.php:58, src/Admin/Views/Settings/DomainForSaleAdvanced.php:73, src/Admin/Views/Settings/DomainForSaleAdvanced.php:105, src/Admin/Views/Settings/DomainForSaleForm.php:38, src/Admin/Views/Settings/DomainForSaleForm.php:70, src/Admin/Views/Settings/DomainForSaleForm.php:103, src/Admin/Views/Settings/DomainForSaleForm.php:247, src/Admin/Views/Settings/DomainForSaleForm.php:439, src/Admin/Views/Settings/DomainForSaleForm.php:449, src/Admin/Views/Settings/DomainForSaleForm.php:459, src/Admin/Views/Settings/DomainForSaleForm.php:474, src/Admin/Views/Settings/DomainForSaleForm.php:497, src/Admin/Views/Settings/DomainForSaleForm.php:516, src/Admin/Views/Settings/DomainForSaleForm.php:531, src/Admin/Views/Settings/DomainForSaleForm.php:554, src/Admin/Views/Settings/DomainForSaleForm.php:566, src/Admin/Views/Settings/DomainForSaleForm.php:581, src/Admin/Views/Settings/DomainForSaleForm.php:592, src/Admin/Views/Settings/DomainForSaleForm.php:602, src/Admin/Views/Settings/DomainForSaleForm.php:613, src/Admin/Views/Settings/DomainForSaleForm.php:638, src/Admin/Views/Settings/DomainForSaleForm.php:648, src/Admin/Views/Settings/DomainForSaleForm.php:658, src/Admin/Views/Settings/DomainForSaleForm.php:683, src/Admin/Views/Settings/DomainForSaleForm.php:691, src/Admin/Views/Settings/DomainForSaleForm.php:699, src/Admin/Views/Settings/DomainForSaleForm.php:708, src/Admin/Views/Settings/DomainForSaleForm.php:716, src/Admin/Views/Settings/DomainForSalePayments.php:105, src/Admin/Views/Settings/DomainForSalePayments.php:125, src/Admin/Views/Settings/DomainForSalePayments.php:145, src/Admin/Views/Settings/DomainForSalePayments.php:233, src/Admin/Views/Settings/DomainForSalePayments.php:247, src/Admin/Views/Settings/DomainForSalePayments.php:260, src/Admin/Views/Settings/DomainForSalePayments.php:274, src/Admin/Views/Settings/DomainForSalePayments.php:328, src/Admin/Views/Settings/DomainForSalePayments.php:340, src/Admin/Views/Settings/DomainForSalePayments.php:351, src/Admin/Views/Settings/DomainForSalePayments.php:362, src/Admin/Views/Settings/DomainForSaleSinglePage.php:36, src/Admin/Views/Settings/DomainForSaleSinglePage.php:103
+msgid "Open Docs"
+msgstr ""
+
+#: src/Admin/Views/Metabox/BuyerControls.php:137
+msgid "Buyer controls"
+msgstr ""
+
+#: src/Admin/Views/Metabox/BuyerControls.php:142
+msgid "Show filter bar"
+msgstr ""
+
+#: src/Admin/Views/Metabox/BuyerControls.php:143
+msgid "Visitors can search, sort and filter the listing."
+msgstr ""
+
+#: src/Admin/Views/Metabox/BuyerControls.php:144
+msgid "Adds a search + filter row above the listing. Turn it off for a plain, static grid."
+msgstr ""
+
+#: src/Admin/Views/Metabox/BuyerControls.php:145, src/Admin/Views/Metabox/BuyerControls.php:201, src/Admin/Views/Metabox/BuyerControls.php:223, src/Admin/Views/Metabox/BuyerControls.php:247, src/Admin/Views/Metabox/DomainDisplayOption.php:258, src/Admin/Views/Metabox/FilterDomain.php:132, src/Admin/Views/Settings/DomainForSaleForm.php:435
+msgid "Enabled"
+msgstr ""
+
+#: src/Admin/Views/Metabox/BuyerControls.php:146, src/Admin/Views/Metabox/BuyerControls.php:202, src/Admin/Views/Metabox/BuyerControls.php:224, src/Admin/Views/Metabox/BuyerControls.php:248, src/Admin/Views/Metabox/DomainDisplayOption.php:259, src/Admin/Views/Metabox/FilterDomain.php:133, src/Admin/Views/Settings/DomainForSaleForm.php:436
+msgid "Disabled"
+msgstr ""
+
+#: src/Admin/Views/Metabox/BuyerControls.php:162
+msgid "Filters visitors see"
+msgstr ""
+
+#: src/Admin/Views/Metabox/BuyerControls.php:163
+msgid "Search sits in the compact row above the listing, beside the sort dropdown."
+msgstr ""
+
+#: src/Admin/Views/Metabox/BuyerControls.php:164
+msgid "Search matches the domain name and description. It hides itself when the listing has nothing to search."
+msgstr ""
+
+#: src/Admin/Views/Metabox/BuyerControls.php:178
+msgid "More filters"
+msgstr ""
+
+#: src/Admin/Views/Metabox/BuyerControls.php:179
+msgid "A filter panel behind a Filters button, so visitors can narrow the listing by status, type, extension, price, length or category. Available in Domain For Sale Pro."
+msgstr ""
+
+#: src/Admin/Views/Metabox/BuyerControls.php:180
+msgid "These seven filters make up the filter panel, which ships with Domain For Sale Pro. Search and sorting are available in every build."
+msgstr ""
+
+#: src/Admin/Views/Metabox/BuyerControls.php:188
+msgid "Filter display type"
+msgstr ""
+
+#: src/Admin/Views/Metabox/BuyerControls.php:189
+msgid "Buttons show every choice at once; dropdowns keep the panel compact when a listing has many categories or extensions."
+msgstr ""
+
+#: src/Admin/Views/Metabox/BuyerControls.php:190
+msgid "Both modes filter identically — this only changes how the choices are presented."
+msgstr ""
+
+#: src/Admin/Views/Metabox/BuyerControls.php:198
+msgid "Sorting"
+msgstr ""
+
+#: src/Admin/Views/Metabox/BuyerControls.php:199
+msgid "Show the sort dropdown."
+msgstr ""
+
+#: src/Admin/Views/Metabox/BuyerControls.php:200
+msgid "Lets visitors re-order the listing. The listing still loads in the order set on the Domains tab."
+msgstr ""
+
+#: src/Admin/Views/Metabox/BuyerControls.php:211
+msgid "Default sort"
+msgstr ""
+
+#: src/Admin/Views/Metabox/BuyerControls.php:220
+msgid "Layout switching"
+msgstr ""
+
+#: src/Admin/Views/Metabox/BuyerControls.php:221
+msgid "Let visitors switch between grid and list."
+msgstr ""
+
+#: src/Admin/Views/Metabox/BuyerControls.php:222
+msgid "Adds a grid/list toggle to the filter bar. The choice is remembered for the visit."
+msgstr ""
+
+#: src/Admin/Views/Metabox/BuyerControls.php:232
+msgid "Default layout"
+msgstr ""
+
+#: src/Admin/Views/Metabox/BuyerControls.php:233
+msgid "Which view the listing opens in. Applies whether or not visitors can switch layouts."
+msgstr ""
+
+#: src/Admin/Views/Metabox/BuyerControls.php:235
+msgid "Grid"
+msgstr ""
+
+#: src/Admin/Views/Metabox/BuyerControls.php:236
+msgid "List"
+msgstr ""
+
+#: src/Admin/Views/Metabox/BuyerControls.php:244
+msgid "Result count"
+msgstr ""
+
+#: src/Admin/Views/Metabox/BuyerControls.php:245
+msgid "Show how many domains match the current filters."
+msgstr ""
+
+#: src/Admin/Views/Metabox/BuyerControls.php:246
+msgid "Prints a \"Showing 8 of 18 domains\" line under the filter bar."
+msgstr ""
+
+#: src/Admin/Views/Metabox/BuyerControls.php:256
+msgid "Listing heading"
+msgstr ""
+
+#: src/Admin/Views/Metabox/BuyerControls.php:257
+msgid "Domains for sale"
+msgstr ""
+
+#: src/Admin/Views/Metabox/BuyerControls.php:258
+msgid "Sits above the filter bar. Leave empty to render no heading at all."
+msgstr ""
+
+#: src/Admin/Views/Metabox/BuyerControls.php:264
+msgid "Listing intro"
+msgstr ""
+
+#: src/Admin/Views/Metabox/BuyerControls.php:265
+msgid "Sits under the heading. Leave empty to show the heading only."
+msgstr ""
+
+#: src/Admin/Views/Metabox/BuyerControls.php:266
+msgid "A hand-picked portfolio, owned and transferred directly."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainDisplayOption.php:75
+msgid "Border"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainDisplayOption.php:76
+msgid "Set border for the item."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainDisplayOption.php:77
+msgid "Set the width, style and color of the border around each domain item."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainDisplayOption.php:87
+msgid "Border radius"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainDisplayOption.php:88
+msgid "Set border radius for item."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainDisplayOption.php:89
+msgid "Rounds the corners of each domain item. Use px or % units."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainDisplayOption.php:99
+msgid "Box-shadow"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainDisplayOption.php:100
+msgid "Show box-shadow for the item."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainDisplayOption.php:101
+msgid "Toggle a drop shadow on each domain item."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainDisplayOption.php:107
+msgid "Box-shadow values"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainDisplayOption.php:108
+msgid "Set box-shadow property values for the item."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainDisplayOption.php:109
+msgid "Fine-tune the shadow: horizontal/vertical offset, blur, spread and color."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainDisplayOption.php:123
+msgid "Inner padding"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainDisplayOption.php:124
+msgid "Set inner padding for item."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainDisplayOption.php:125
+msgid "Inner spacing between each item's border and its content."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainDisplayOption.php:137
+msgid "Background"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainDisplayOption.php:138
+msgid "Set background color for the item."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainDisplayOption.php:139
+msgid "Background color of each domain item card."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainDisplayOption.php:141
+msgid "Color"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainDisplayOption.php:142
+msgid "Hover color"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainDisplayOption.php:165
+msgid "Layout & style"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainDisplayOption.php:170
+msgid "Columns per device"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainDisplayOption.php:171
+msgid "Grid layout only."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainDisplayOption.php:172
+msgid "Large Desktop"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainDisplayOption.php:172, src/Admin/Views/Metabox/DomainDisplayOption.php:172, src/Admin/Views/Metabox/DomainDisplayOption.php:172, src/Admin/Views/Metabox/DomainDisplayOption.php:173, src/Admin/Views/Metabox/DomainDisplayOption.php:173
+msgid "width"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainDisplayOption.php:172
+msgid "Desktop"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainDisplayOption.php:172
+msgid "Tablet"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainDisplayOption.php:173
+msgid "Mobile Landscape"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainDisplayOption.php:173
+msgid "Mobile"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainDisplayOption.php:189
+msgid "Gap between cards"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainDisplayOption.php:190
+msgid "Adds spacing (gap) between each domain card in the grid or list."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainDisplayOption.php:199
+msgid "Style preset"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainDisplayOption.php:200
+msgid "Presets cover border, shadow, padding and background."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainDisplayOption.php:202
+msgid "Pick a look for every card. Override any part of it under Advanced styling."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainDisplayOption.php:209
+msgid "Advanced styling"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainDisplayOption.php:210
+msgid "Show advanced styling"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainDisplayOption.php:211
+msgid "Anything set here overrides the preset above."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainDisplayOption.php:217
+msgid "Card description"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainDisplayOption.php:218
+msgid "Cards use each domain's short Listing tagline, so repeated landing-page copy never fills the grid."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainDisplayOption.php:219
+msgid "Choose whether cards show the short listing tagline, the full landing page copy, or nothing at all."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainDisplayOption.php:227
+msgid "Attribute chips"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainDisplayOption.php:228
+msgid "Chips only render for notable values — non-.com extensions and short names."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainDisplayOption.php:229
+msgid "Small pills under the domain name calling out its extension and length."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainDisplayOption.php:237
+msgid "Badges"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainDisplayOption.php:238
+msgid "Status pills shown above the domain name on each card."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainDisplayOption.php:245
+msgid "\"New\" badge threshold"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainDisplayOption.php:246
+msgid "Days after publishing."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainDisplayOption.php:247
+msgid "How long a freshly published domain keeps its New badge."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainDisplayOption.php:255
+msgid "Pagination"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainDisplayOption.php:256
+msgid "Paginate beyond the per-page count."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainDisplayOption.php:257
+msgid "Show pager controls when there are more domains than fit on one page."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainDisplayOption.php:266
+msgid "Domains per page"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainDisplayOption.php:267
+msgid "Should be lower than the Limit set on the Domains tab."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainDisplayOption.php:268
+msgid "Number of domains shown per page. Should be less than the overall Limit set on the Domains tab."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:71
+msgid "Page Options"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:81
+msgid "Content Options"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:117
+msgid "Optional. Which domain this design shows."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:118
+msgid "Select a Domain"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:124
+msgid "Whose name, price and sale status fill this design. Used live wherever this template is placed by itself — a shortcode, a replaced theme, specific pages — because those placements have no domain of their own. Where the design draws a domain's own landing page, that domain supplies its data instead and this is only what the editor previews. It does not decide which domains use the design; that is Settings → Single Page → Assign Template."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:140
+msgid "No domain selected. Domains assigned this design supply their own name, price and status, so a shared design needs nothing here. A shortcode, a replaced theme or a specific page has no domain of its own — pick one for those placements, or they show only what is typed into the fields below."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:147
+msgid "Choose Template"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:152
+msgid "Layout 01"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:157
+msgid "Layout 02"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:163
+msgid "Layout 03"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:169
+msgid "Choose the landing page template. Some options below change depending on the selected template."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:180
+msgid "Apply Landing Page With"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:193
+msgid "Shortcode"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:194
+msgid "Replace Theme"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:196
+msgid "Replace Specific Page"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:200
+msgid "Replace Multiple Pages"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:207
+msgid "Choose how this template will be applied: Shortcode, Replace Current Theme, or Specific Page(s). Only one template can replace the current theme at a time."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:207
+msgid "Note:"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:207
+msgid "Shortcode can be pasted into any page/post. Replace Theme replaces your entire theme. Single/Multi pages allow page selection."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:219, src/Admin/Views/Settings/DomainForSaleSinglePage.php:59
+msgid "Single Page"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:220
+msgid "Select Page"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:226
+msgid "Pick a single page where this template will replace the content."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:239
+msgid "Multi Page(s)"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:242
+msgid "Pick multiple pages where this template will replace the content."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:268
+msgid "Used when the selected domain takes offers or bids."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:269
+msgid "Start your bid from {{startingPrice}}"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:270
+msgid "Custom text displayed when offers are enabled. Shown only if the domain this template renders is set to \"Make an offer\" or \"Accepting bids\"."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:271, src/Admin/Views/Metabox/DomainForSalePageOptions.php:281, src/Admin/Views/Settings/DomainForSalePayments.php:232
+msgid "Use placeholders:"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:271, src/Admin/Views/Metabox/DomainForSalePageOptions.php:281
+msgid "(number only) or"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:271, src/Admin/Views/Metabox/DomainForSalePageOptions.php:281
+msgid "(with currency)."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:278
+msgid "Used when the selected domain has a fixed price."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:279
+msgid "Price {{price}} Only"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:280
+msgid "Custom text displayed when fixed price is enabled. Shown only if the domain this template renders is set to \"Fixed price\"."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:288
+msgid "is for sale"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:289
+msgid "The title text displayed under your domain name, e.g., \"is for sale\"."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:299
+msgid "The domain name (without content) is available for sale by its owner. Any offer you submit is binding for 7 days. If you require further information, contact me."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:300
+msgid "Main description text shown on the sale page. You can include custom HTML or formatting."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:307
+msgid "Contact Info:"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:308
+msgid "Heading displayed above the contact information list."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:314
+msgid "Contact Information's"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:319
+msgid "Contact Info Label"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:324
+msgid "Contact Info"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:329
+msgid "Email:"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:333
+msgid "Add one or more contact details (email, phone, etc.) with a label to display on the sale page."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:339, src/Admin/Views/Settings/DomainForSaleSinglePage.php:221
+msgid "Domain Attributes"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:340
+msgid "Configure the key highlights of your domain, such as age, character length, and TLD. These appear as featured info boxes in Layout 03."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:347, src/Admin/Views/Settings/DomainForSaleSinglePage.php:229
+msgid "Attributes Type"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:349, src/Admin/Views/Settings/DomainForSaleSinglePage.php:233
+msgid "Age"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:352, src/Admin/Views/Settings/DomainForSaleSinglePage.php:234
+msgid "Offer Count"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:353, src/Admin/Views/Metabox/DomainForSalePageOptions.php:557, src/Admin/Views/Settings/DomainForSaleSinglePage.php:235
+msgid "Custom"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:359
+msgid "Select the type of information to display. \"Age,\" \"Length,\" and \"Extension\" can be automated, while \"Keywords\" and \"Custom\" are manually defined."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:364, src/Admin/Views/Settings/DomainForSaleSinglePage.php:243
+msgid "Top Label"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:365
+msgid "The small uppercase heading at the top of the box (e.g., AGE, LENGTH, EXTENSION)."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:370, src/Admin/Views/Settings/DomainForSaleSinglePage.php:249
+msgid "Custom Value"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:371
+msgid "The primary bold text (e.g., \"11 yrs\" or \".com\"). If using Keywords or Custom, enter your text here."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:403
+msgid "More Domains"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:405
+msgid "Heading for the recommended/more domains section. Only visible in Layout 02."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:416
+msgid "Which domains should appear here?"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:417
+msgid "Pick how this section decides what to show."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:420
+msgid "Related domains (automatic)"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:421
+msgid "Shows your other domains that share a category with the domain on this page. The list keeps itself up to date as you add, categorise or sell domains."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:424
+msgid "Choose domains myself"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:425
+msgid "Hand-pick which of your domains to show. Search by name and select as many as you like."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:428
+msgid "Type them in by hand"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:429
+msgid "Enter a name, link and description for each one yourself — useful for domains that are not managed in this plugin."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:442
+msgid "Domains are matched using the categories set on the domain this template renders. Give your domains categories under Domains → Categories to control what appears here."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:454
+msgid "Domains to show"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:455
+msgid "Search and select. They appear in the order you pick them."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:457
+msgid "Search your domains…"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:458
+msgid "No domains found"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:461
+msgid "Only domains added under Domains appear in this list. Sold domains are moved to the bottom automatically, and the domain this template renders is never shown alongside itself."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:467, src/Admin/Views/Settings/DomainForSaleSinglePage.php:293
+msgid "How many to show"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:468
+msgid "The most that will be listed at once."
+msgstr ""
+
+#. translators: 1: default count, 2: maximum count.
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:476
+msgid "Defaults to %1$d and can go up to %2$d. If fewer domains match, only those are shown."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:491
+msgid "Description length"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:492
+msgid "How much of each domain's description to show. Leave empty to show all of it."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:508
+msgid "words"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:509
+msgid "characters"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:510
+msgid "lines"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:514
+msgid "Each entry shows the Description written on that domain. Words and characters cut the text and add an ellipsis. Lines keep the whole description but show only the first few, fading the rest out — the count stays exact on every screen size. A domain with no description falls back to a short line about how it is being sold."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:520
+msgid "Recommended Domain"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:528
+msgid "Enter the domain name you want to showcase in this section."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:533
+msgid "Domain link"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:534
+msgid "Provide the URL where users can visit or inquire about this domain."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:539
+msgid "About domain"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:540
+msgid "Write a brief description or details about the domain to help potential buyers understand its value."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:543
+msgid "Add a list of additional/recommended domains with name, link, and description. Visible only in Layout 02."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:548
+msgid "Style Options"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:553
+msgid "Color Scheme Type"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:556
+msgid "Pre Defined"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:560
+msgid "Select whether to use a predefined color scheme or create a custom one."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:566
+msgid "Select Pre Defined Color Scheme"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:578
+msgid "Pick from predefined color schemes for your template design."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:584
+msgid "Use Custom Color"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:586, src/Admin/Views/Settings/DomainForSaleForm.php:95
+msgid "Primary"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:587, src/Admin/Views/Settings/DomainForSaleForm.php:96
+msgid "Secondary"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:598
+msgid "Define your own primary and secondary colors for the template."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:609
+msgid "Container Width"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:610
+msgid "Adjust the maximum width of the container for your layout."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:622
+msgid "Gap Between Columns"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:623
+msgid "Set the spacing between columns in your layout."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:630
+msgid "Body Background Image"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:638
+msgid "Upload or configure a background image for the body area. Supports position, repeat, attachment, and size settings."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:645
+msgid "Background Overlay"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:647, src/Admin/Views/Metabox/DomainForSalePageOptions.php:655
+msgid "Add a color overlay above the background image to improve readability of text."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:653
+msgid "Background Color"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:661
+msgid "Typography"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:666
+msgid "Body"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:675
+msgid "Set the typography for the body text across the website. You can adjust font, size, and line height for different devices."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:681
+msgid "Domain Name"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:689
+msgid "Set the typography for the domain name display. Choose font, size, and responsive scaling."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:703
+msgid "Customize the typography for the sale title section. Adjust font and size for desktop, tablet, and mobile."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:708, src/Admin/Views/Settings/DomainForSaleForm.php:245, src/Admin/Views/Settings/DomainForSalePayments.php:230
+msgid "Form Title"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:718
+msgid "Set the typography for the form title. Hover color option is also available."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:723
+msgid "Recommendation Title"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:732
+msgid "Set the typography for recommendation titles displayed under \"More Domains\" section."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:738
+msgid "Recommendation Domain Name"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainForSalePageOptions.php:749
+msgid "Set the typography for the recommendation domain names. Hover color option is also available."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainOptions.php:128
+msgid "Works with any payment service. Paste whatever they give you:"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainOptions.php:131
+msgid "Payment provider HTML or button code"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainOptions.php:132
+msgid "Embed codes and payment widgets"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainOptions.php:133
+msgid "JavaScript-based payment integrations and provider scripts"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainOptions.php:134
+msgid "Custom payment or checkout buttons from your payment service"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainOptions.php:137
+msgid "The code you enter is shown on this domain's page as its purchase option, in place of the proposal form, exactly as your provider designed it."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainOptions.php:139
+msgid "Tip:"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainOptions.php:140
+msgid "copy the snippet straight from your provider's dashboard without editing it, and try their sandbox or test keys before going live."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainOptions.php:160, src/Admin/Views/Metabox/DomainOptions.php:377
+msgid "Proposal Form"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainOptions.php:161
+msgid "the plugin's own form. Submissions arrive as offers under Offers, and you settle payment yourself. Keeps the below-asking option."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainOptions.php:163, src/Admin/Views/Metabox/DomainOptions.php:378
+msgid "Embeddable Purchase"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainOptions.php:164
+msgid "your provider's button replaces that form and buyers pay them directly, so nothing reaches Offers and below-asking offers are unavailable."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainOptions.php:168
+msgid "Buy now via Escrow.com is separate from this choice and works alongside either."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainOptions.php:181
+msgid "Shown as the page headline."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainOptions.php:184
+msgid "The domain being sold. Its extension and character count are derived from this value and shown on the listing."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainOptions.php:201
+msgid "Landing page"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainOptions.php:209
+msgid "Automatic follows the rules under Settings → Assign Template, which is where a catalogue should be decided — leave it there unless this domain is an exception. The other two answer for this domain alone and outrank every rule: Standard renders the single page styled under Settings → Single Page, Template renders the design picked below."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainOptions.php:221
+msgid "Template override"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainOptions.php:247
+msgid "Domain logo"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainOptions.php:248, src/Admin/Views/Metabox/DomainOptions.php:278, src/Admin/Views/Metabox/DomainOptions.php:429, src/Admin/Views/Metabox/DomainOptions.php:645
+msgid "Optional."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainOptions.php:251
+msgid "Shown above the domain name on the landing page and on listing cards."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainOptions.php:252
+msgid "Belongs to the domain, so every template that renders it shows the same logo. Leave empty to show the domain name as text alone."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainOptions.php:261
+msgid "Listing tagline"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainOptions.php:262
+msgid "One line, no full stop needed."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainOptions.php:265
+msgid "Shown on listing cards, and under the domain name on the standard page. Used whichever landing page this domain renders."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainOptions.php:266
+msgid "A short pitch for the domain. Keep it to one line — it is truncated on smaller listing cards. Also fills the {tagline} placeholder in template copy."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainOptions.php:289
+msgid "Anything else a buyer should know about this domain…"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainOptions.php:296
+msgid "Shown on the standard page after the sale content, and on listing cards. Used whichever landing page this domain renders."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainOptions.php:297
+msgid "Extra detail about this specific domain — history, traffic, trademark status. The sale content is shared boilerplate; this is where the per-domain story goes. Also fills the {description} placeholder in template copy."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainOptions.php:304
+msgid "How are you selling this domain?"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainOptions.php:305
+msgid "Pick one. Only the fields that apply to your choice are shown."
+msgstr ""
+
+#. translators: %s: currency code, e.g. USD.
+#: src/Admin/Views/Metabox/DomainOptions.php:327
+msgid "Price (%s)"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainOptions.php:332
+msgid "Setting a reduced price shows the asking price struck through with a"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainOptions.php:333
+msgid "Price Reduced"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainOptions.php:334
+msgid "badge on the listing card."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainOptions.php:342
+msgid "The price buyers pay through the Buy now button."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainOptions.php:347
+msgid "Reduced price"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainOptions.php:353
+msgid "A lower price that replaces the asking price at checkout. Ignored unless it is below the asking price."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainOptions.php:373
+msgid "Purchase method"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainOptions.php:374
+msgid "How the buyer pays."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainOptions.php:382
+msgid "Proposal form is the plugin's own offer and Escrow.com checkout. Embeddable purchase replaces them with a payment button or widget you paste from whichever provider you use."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainOptions.php:388
+msgid "Payment embed code"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainOptions.php:389
+msgid "Any payment provider."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainOptions.php:391
+msgid "Paste your provider's HTML, embed code, script or widget here…"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainOptions.php:394
+msgid "Whatever your provider gives you — a hosted button, a checkout widget, a payment link, a form. The code is stored against this domain only, and is printed unchanged so the provider's own script can do its work."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainOptions.php:410
+msgid "Embeddable purchase is selected but no button code has been added, so buyers still see the proposal form. Paste your provider's code above, or switch back to Proposal form."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainOptions.php:428
+msgid "Minimum offer"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainOptions.php:435
+msgid "The lowest amount the Offer field will accept. Leave empty to accept any amount."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainOptions.php:436
+msgid "Filters out offers below a figure worth your time. The amount is never displayed as a price — buyers only meet it if they try to offer less, and it is enforced when the form is submitted as well as in the browser."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainOptions.php:442
+msgid "Additional options"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainOptions.php:448
+msgid "Also accept offers below the asking price"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainOptions.php:449
+msgid "Adds an offer form beneath the Buy now button."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainOptions.php:460
+msgid "Enable Buy now via Escrow.com"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainOptions.php:461
+msgid "An escrow purchase needs a fixed price, so an asking price becomes required."
+msgstr ""
+
+#. translators: %s: link to the payment settings screen.
+#: src/Admin/Views/Metabox/DomainOptions.php:482
+msgid "Escrow purchases are enabled but no asking price is set. Add a price, or turn escrow off. Also confirm your Escrow.com credentials in %s."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainOptions.php:484
+msgid "Settings → Payments"
+msgstr ""
+
+#. translators: %s: link to the payment settings screen.
+#: src/Admin/Views/Metabox/DomainOptions.php:501
+msgid "Escrow.com checkout is not set up for this site. Turn it on and add your API credentials under %s."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainOptions.php:503
+msgid "Domain for Sale → Settings → Payments"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainOptions.php:521
+msgid "Bid deadline"
+msgstr ""
+
+#. translators: %s: the site's UTC offset, e.g. "UTC+2".
+#: src/Admin/Views/Metabox/DomainOptions.php:526
+msgid "Bidding closes at this time in your site timezone (%s). The deadline is not extended by late bids."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainOptions.php:529
+msgid "When the deadline passes the form closes, the highest bidder is marked as the winner and both of you are notified. Leave empty to keep bidding open indefinitely."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainOptions.php:535
+msgid "Bid amounts"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainOptions.php:541, src/Admin/Views/Settings/DomainForSaleForm.php:331
+msgid "Minimum bid"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainOptions.php:544
+msgid "The lowest amount the first bid may be."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainOptions.php:549
+msgid "Bid increment"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainOptions.php:553
+msgid "How much a new bid must exceed the current highest bid by."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainOptions.php:558
+msgid "Reserve price"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainOptions.php:562
+msgid "The auction only counts as won if the highest bid reaches this amount."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainOptions.php:570
+msgid "What buyers see"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainOptions.php:576
+msgid "Show countdown timer"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainOptions.php:577
+msgid "Off shows the closing time as a single line instead of the clock."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainOptions.php:583
+msgid "Show bid count"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainOptions.php:589
+msgid "Show current highest bid"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainOptions.php:602
+msgid "Show bidders"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainOptions.php:603
+msgid "Off hides the recent bidding activity list entirely."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainOptions.php:606
+msgid "Controls whether the list of recent bids appears on this domain. Whether the bidders in it are named or shown as \"Bidder 3\" is set site-wide under Settings → Sales Forms → Form Builder → Accepting bids."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainOptions.php:618
+msgid "Reserved and Sold keep the page online but close every form and checkout button."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainOptions.php:623
+msgid "Sold date"
+msgstr ""
+
+#. translators: %s: link to the settings screen.
+#: src/Admin/Views/Metabox/DomainOptions.php:627
+msgid "Sold listings stay visible but muted, unless hidden in %s."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainOptions.php:646
+msgid "Add marketplace link"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainOptions.php:647
+msgid "Listed on Afternic, Sedo or another marketplace too? Add the listing links and buyers can choose where to buy."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainOptions.php:650
+msgid "Shown as buttons below the buy and offer options while the domain is available. Links open in a new tab."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainOptions.php:651
+msgid "Clicks on these buttons are counted in the domain's report on the Dashboard. Hidden automatically when the domain is reserved or sold."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainOptions.php:656
+msgid "Listing URL"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainOptions.php:662
+msgid "Marketplace"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainOptions.php:663
+msgid "Detect from URL"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainOptions.php:674
+msgid "Pins the domain to the top of the listing and adds a Featured badge."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainOptions.php:675
+msgid "Featured domains sort above everything else in listings, regardless of the listing's own order setting."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainOptions.php:683
+msgid "Add category…"
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainOptions.php:685
+msgid "Group domains so listings can be filtered by category. Type a new name and press Enter to create one."
+msgstr ""
+
+#: src/Admin/Views/Metabox/DomainOptions.php:894, src/Admin/Views/Metabox/DomainOptions.php:912
+msgid "Domain Options"
+msgstr ""
+
+#: src/Admin/Views/Metabox/FilterDomain.php:76
+msgid "Include only"
+msgstr ""
+
+#: src/Admin/Views/Metabox/FilterDomain.php:77
+msgid "Leave empty to include everything that matches the rules below."
+msgstr ""
+
+#: src/Admin/Views/Metabox/FilterDomain.php:78
+msgid "Pick one or more domains to show in this listing. When set, ONLY these domains appear (the Exclude option is ignored)."
+msgstr ""
+
+#: src/Admin/Views/Metabox/FilterDomain.php:94
+msgid "Search domains to include…"
+msgstr ""
+
+#: src/Admin/Views/Metabox/FilterDomain.php:95, src/Admin/Views/Metabox/FilterDomain.php:109
+msgid "No domain found."
+msgstr ""
+
+#: src/Admin/Views/Metabox/FilterDomain.php:100
+msgid "Exclude"
+msgstr ""
+
+#: src/Admin/Views/Metabox/FilterDomain.php:101
+msgid "Domains to keep out of this listing."
+msgstr ""
+
+#: src/Admin/Views/Metabox/FilterDomain.php:102
+msgid "Pick domains to hide from this listing. Available only when \"Include only\" is empty."
+msgstr ""
+
+#: src/Admin/Views/Metabox/FilterDomain.php:108
+msgid "Search domains to exclude…"
+msgstr ""
+
+#: src/Admin/Views/Metabox/FilterDomain.php:117
+msgid "Sold listings are included by default — they work as social proof."
+msgstr ""
+
+#: src/Admin/Views/Metabox/FilterDomain.php:118
+msgid "Only domains in the selected sale statuses appear in this listing."
+msgstr ""
+
+#: src/Admin/Views/Metabox/FilterDomain.php:129
+msgid "Hide sold domains"
+msgstr ""
+
+#: src/Admin/Views/Metabox/FilterDomain.php:130
+msgid "Removes sold domains from this listing entirely. When off they stay listed, muted, with a Sold badge."
+msgstr ""
+
+#: src/Admin/Views/Metabox/FilterDomain.php:131
+msgid "Their own pages stay reachable either way — this only controls whether they appear in this listing."
+msgstr ""
+
+#: src/Admin/Views/Metabox/FilterDomain.php:142
+msgid "Only domains sold this way appear — a fixed price, an offer form, or open bidding."
+msgstr ""
+
+#: src/Admin/Views/Metabox/FilterDomain.php:159
+msgid "Leave empty to include every category."
+msgstr ""
+
+#: src/Admin/Views/Metabox/FilterDomain.php:161
+msgid "Search categories…"
+msgstr ""
+
+#: src/Admin/Views/Metabox/FilterDomain.php:162
+msgid "No categories yet — add one to a domain and it shows up here."
+msgstr ""
+
+#: src/Admin/Views/Metabox/FilterDomain.php:164
+msgid "Leave all unselected to include every category. Categories are assigned per domain under Domain Options."
+msgstr ""
+
+#: src/Admin/Views/Metabox/FilterDomain.php:174
+msgid "Leave empty to allow every extension."
+msgstr ""
+
+#: src/Admin/Views/Metabox/FilterDomain.php:175
+msgid "Search extensions…"
+msgstr ""
+
+#: src/Admin/Views/Metabox/FilterDomain.php:176
+msgid "No extensions yet — add a domain and its extension shows up here."
+msgstr ""
+
+#: src/Admin/Views/Metabox/FilterDomain.php:177
+msgid "Limit the listing to certain extensions. Leave all unselected to allow every extension."
+msgstr ""
+
+#: src/Admin/Views/Metabox/FilterDomain.php:185
+msgid "Domains with no price (offer only) are always included."
+msgstr ""
+
+#: src/Admin/Views/Metabox/FilterDomain.php:186
+msgid "Only list domains whose price falls in this range. Leave either side empty for no bound."
+msgstr ""
+
+#: src/Admin/Views/Metabox/FilterDomain.php:191
+msgid "Minimum"
+msgstr ""
+
+#: src/Admin/Views/Metabox/FilterDomain.php:192
+msgid "Min"
+msgstr ""
+
+#: src/Admin/Views/Metabox/FilterDomain.php:199
+msgid "Maximum"
+msgstr ""
+
+#: src/Admin/Views/Metabox/FilterDomain.php:200
+msgid "Max"
+msgstr ""
+
+#: src/Admin/Views/Metabox/FilterDomain.php:209
+msgid "Featured only"
+msgstr ""
+
+#: src/Admin/Views/Metabox/FilterDomain.php:210
+msgid "Show only domains marked Featured."
+msgstr ""
+
+#: src/Admin/Views/Metabox/FilterDomain.php:211
+msgid "Turn on to build a shortlist of your best names. Featured domains always sort first either way."
+msgstr ""
+
+#: src/Admin/Views/Metabox/FilterDomain.php:221
+msgid "Order by"
+msgstr ""
+
+#: src/Admin/Views/Metabox/FilterDomain.php:222
+msgid "The listing's starting order. Featured domains always sort above the rest."
+msgstr ""
+
+#: src/Admin/Views/Metabox/FilterDomain.php:234
+msgid "Ascending"
+msgstr ""
+
+#: src/Admin/Views/Metabox/FilterDomain.php:235
+msgid "Descending"
+msgstr ""
+
+#: src/Admin/Views/Metabox/FilterDomain.php:244
+msgid "Limit"
+msgstr ""
+
+#: src/Admin/Views/Metabox/FilterDomain.php:245
+msgid "Maximum domains this block renders."
+msgstr ""
+
+#: src/Admin/Views/Metabox/FilterDomain.php:246
+msgid "Set the maximum number of domains to display. Leave empty to show all domains."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleAdvanced.php:35
+msgid "Advanced"
+msgstr ""
+
+#. translators: %s: documentation link
+#: src/Admin/Views/Settings/DomainForSaleAdvanced.php:42
+msgid "Add your own CSS and JavaScript, and choose what happens to your data when the plugin is removed. %s"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleAdvanced.php:43, src/Admin/Views/Settings/DomainForSaleAdvanced.php:122, src/Admin/Views/Settings/DomainForSaleAssignTemplate.php:54, src/Admin/Views/Settings/DomainForSaleForm.php:61, src/Admin/Views/Settings/DomainForSaleForm.php:163, src/Admin/Views/Settings/DomainForSaleForm.php:428, src/Admin/Views/Settings/DomainForSaleForm.php:675, src/Admin/Views/Settings/DomainForSalePayments.php:88, src/Admin/Views/Settings/DomainForSalePayments.php:314, src/Admin/Views/Settings/DomainForSaleSinglePage.php:76
+msgid "View documentation"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleAdvanced.php:49
+msgid "Custom CSS"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleAdvanced.php:56
+msgid "Add your own CSS rules here to style the domain for sale page without modifying theme files."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleAdvanced.php:64
+msgid "Custom JavaScript"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleAdvanced.php:71
+msgid "Insert custom JavaScript for extra functionality or tracking. Be careful — incorrect code may break the site."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleAdvanced.php:78
+msgid "Analytics"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleAdvanced.php:83
+msgid "Exclude logged-in administrators/editors from analytics"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleAdvanced.php:85
+msgid "Administrators are never counted. Turn this on to also leave out editors and anyone who manages domains while logged in. Other logged-in users, such as customers, are still counted."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleAdvanced.php:90
+msgid "Keep detailed analytics for (days)"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleAdvanced.php:94
+msgid "Individual visit records older than this are deleted in the background. Daily totals on the dashboard are kept permanently, and offers are never deleted."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleAdvanced.php:100
+msgid "Clean-up Data on Deletion"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleAdvanced.php:103
+msgid "Enable this option if you want the plugin to completely remove all its data when uninstalled. Use with caution — this cannot be undone."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleAdvanced.php:114
+msgid "Import/Export"
+msgstr ""
+
+#. translators: %s: documentation link
+#: src/Admin/Views/Settings/DomainForSaleAdvanced.php:121
+msgid "Move your settings, listings, and offers between sites, or keep a backup of them. %s"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleAssignTemplate.php:46
+msgid "Assign Template"
+msgstr ""
+
+#. translators: %s: documentation link
+#: src/Admin/Views/Settings/DomainForSaleAssignTemplate.php:53
+msgid "Decide which design draws which domains. Rules are read from the top down and the first one that matches wins — so put your exceptions above your catch-all. A domain no rule covers renders the standard single page. %s"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleAssignTemplate.php:61
+msgid "Add rule"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleAssignTemplate.php:67
+msgid "More than one rule is available in the Pro version."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleAssignTemplate.php:74
+msgid "No rules yet, so every domain renders the standard single page."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleAssignTemplate.php:75
+msgid "Rule:"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleAssignTemplate.php:82
+msgid "Applies to"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleAssignTemplate.php:96
+msgid "Specific domains"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleAssignTemplate.php:114
+msgid "Choose domains"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleAssignTemplate.php:116
+msgid "Only the domains named here."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleAssignTemplate.php:126
+msgid "Choose categories"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleAssignTemplate.php:128
+msgid "Domains filed under these categories, including their sub-categories."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleAssignTemplate.php:137
+msgid "Choose a design"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleAssignTemplate.php:138
+msgid "No templates yet. Build one under Templates first."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleAssignTemplate.php:139
+msgid "The design these domains render. Each page still shows its own name, price and status."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleAssignTemplate.php:149
+msgid "Domains with their own template"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleAssignTemplate.php:156
+msgid "A domain can still override all of this: open it and set its own Template. Rules cover everything you have not decided one by one."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleDomainMapping.php:40
+msgid "Domain Mapping"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleDomainMapping.php:44
+msgid "Point any domain you own at one of your domain listings or templates — visitors see that page with no redirect, the mapped domain stays in their address bar."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:53
+msgid "General"
+msgstr ""
+
+#. translators: %s: documentation link
+#: src/Admin/Views/Settings/DomainForSaleForm.php:60
+msgid "Set the site-wide basics every listing inherits, such as currency and price formatting. %s"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:67
+msgid "Currency"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:70
+msgid "The currency every price on your domain pages, listings and offers is shown in."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:78
+msgid "Brand colours"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:93
+msgid "Brand Colours"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:102
+msgid "Primary paints every button, link, badge and active control across the plugin. Secondary is what a brand button changes to on hover."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:103
+msgid "The two colours the plugin brands itself with — the single page, domain listings, filters and pagination. Clear Secondary to darken Primary on hover instead, which is what the plugin did before this setting existed."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:108
+msgid "Search engines"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:126
+msgid "Output Product structured data"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:128
+msgid "Describes your domains to search engines as Products with Offers — each single page on its own, and every listing, archive, related strip and recommendation section as a list of them. Uses only the names, descriptions, logos and prices already shown on the page."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:129
+msgid "Turn this off if your SEO plugin or theme already outputs Product schema for these pages — two conflicting descriptions of one product are worse than none."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:143
+msgid "Sales Forms"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:155
+msgid "Form Builder"
+msgstr ""
+
+#. translators: %s: documentation link
+#: src/Admin/Views/Settings/DomainForSaleForm.php:162
+msgid "Build the forms buyers use to buy, bid or make an offer. Choose the fields each form asks for first, then word the copy around each sale method, then the messages and spam protection guarding every form alike. %s"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:169
+msgid "Email Delivery Notice:"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:169
+msgid "To ensure all confirmation and verification emails are reliably delivered, we recommend using a dedicated SMTP plugin (such as WP Mail SMTP, FluentSMTP, or Post SMTP). Without SMTP, emails may end up in spam or fail to send from some hosting providers."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:182
+msgid "Form fields"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:188
+msgid "Drag fields to reorder them or pair them side by side. Hide what you do not need, and choose which fields a buyer must fill in. Email and the amount stay on every form: confirmation mail and the minimum-offer check depend on them."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:209
+msgid "Asking price label"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:211
+msgid "The small caption above the price on a fixed-price domain. Leave empty to hide it and lead with the figure alone."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:217
+msgid "Price note"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:218
+msgid "One-time payment · buyer covers transfer fees"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:219
+msgid "The small line directly beneath the asking price, above the payment form. Leave empty to hide it."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:228
+msgid "Fixed price footnote"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:230
+msgid "The small reassurance line beneath the Buy now button, on every layout that shows the payment form. Leave empty to hide it."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:247
+msgid "Displayed at the top of the form."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:247
+msgid "When you use form types as both, the title will become the tab title."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:253
+msgid "Offer heading"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:255
+msgid "The headline on domains sold by offer, where there is no price to lead with. Leave empty to hide it."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:261
+msgid "Offer intro"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:263
+msgid "Sits under the offer heading, above the form. Leave empty to hide it."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:269
+msgid "Offer footnote"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:271
+msgid "The small reassurance line beneath the submit button. Leave empty to hide it."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:300
+msgid "Shown only on domains that are accepting bids. Its fields and button are set under Form fields at the top of this page, on the Accepting bids tab."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:311
+msgid "Anonymize bidders"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:313
+msgid "On, the activity list names bidders by position — \"Bidder 3\" — instead of by the name they bid under."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:314
+msgid "Applies to every domain accepting bids. It changes how bidders are named in the recent activity list, not whether that list is shown — each domain decides that for itself under Show bidders."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:321
+msgid "Highest bid title"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:322
+msgid "Highest bid"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:323
+msgid "The label above the leading figure once at least one bid has been placed and the highest bid is visible to buyers."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:330
+msgid "Minimum bid title"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:332
+msgid "Shown in place of the highest bid title before any bids arrive, or when the domain hides its highest bid from buyers."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:339
+msgid "Opening bid title"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:341
+msgid "Labels the starting figure, shown beside the standing once bidding has moved past it."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:348
+msgid "Countdown title"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:349
+msgid "Bidding closes in"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:350
+msgid "Sits above the countdown clock. The clock itself is switched on per domain, under Bid visibility."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:357
+msgid "Bid footnote"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:359
+msgid "The small print under the bid button. Leave empty to hide it."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:366
+msgid "Bidding closed message"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:367
+msgid "Bidding on this domain has closed."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:368
+msgid "Replaces the bid form once the deadline has passed. Leave empty to hide it."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:379
+msgid "Status messages"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:385
+msgid "Reserved message"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:387
+msgid "Replaces the form when a domain's sale status is set to Reserved. Applies to the offer, bid and payment forms alike."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:393
+msgid "Sold message"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:395
+msgid "Replaces the form when a domain's sale status is set to Sold. Applies to the offer, bid and payment forms alike."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:404
+msgid "Spam protection"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:410
+msgid "Offers are checked for spam automatically: a hidden honeypot field, a minimum time to fill in the form, automated browsers refused, at most 5 offers per visitor in 10 minutes, and repeated offers ignored. Nothing is sent to an outside service. Google reCAPTCHA is available in Domain For Sale Pro."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:420
+msgid "Notifications"
+msgstr ""
+
+#. translators: %s: documentation link
+#: src/Admin/Views/Settings/DomainForSaleForm.php:427
+msgid "Decide who is told when an offer arrives (by email or webhook), and what those emails say. %s"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:434
+msgid "Get Email Notification"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:439
+msgid "Enable this option to receive notifications when someone submits an offer form."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:446
+msgid "Target Email Addresses"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:447, src/Admin/Views/Settings/DomainForSaleForm.php:564, src/Admin/Views/Settings/DomainForSalePayments.php:339
+msgid "{adminEmail}"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:449
+msgid "Write your email addresses to get notifications. Multiple emails can be separated by commas, e.g., info@domain.com, hi@domain.com."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:456
+msgid "Email Subject"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:457
+msgid "New Domain Offer Received - {domain}"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:459
+msgid "Define the subject line of the email."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:471, src/Admin/Views/Settings/DomainForSaleForm.php:551, src/Admin/Views/Settings/DomainForSalePayments.php:326
+msgid "From Name"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:474
+msgid "The sender name on the emails you receive about offers and bids. Replies go to the buyer."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:481, src/Admin/Views/Settings/DomainForSaleForm.php:562, src/Admin/Views/Settings/DomainForSalePayments.php:338
+msgid "From Email"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:485
+msgid "Leave empty to use the address WordPress sends from. Use an address on your own domain, or the one your SMTP plugin sends from, so these emails are not marked as spam."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:493, src/Admin/Views/Settings/DomainForSalePayments.php:360
+msgid "Email Template"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:497
+msgid "Customize the body of the email. Use available tags to dynamically insert user details and submission data."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:505
+msgid "Webhook"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:511
+msgid "Webhook URL"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:514
+msgid "Each new offer is posted here as soon as it arrives. Paste a Slack, Discord or Google Chat incoming-webhook URL to get a short message in that channel, or a Zapier, Make or n8n webhook URL to receive the whole offer as JSON. Leave empty to send nothing."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:516
+msgid "The offer is stored and emailed first, so a webhook that is down never loses an offer. Use Send test to check the URL before saving."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:521
+msgid "Bidder Confirmation & Verification"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:530
+msgid "Features"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:531
+msgid "Enable automatic bidder confirmation emails and/or email verification."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:531
+msgid "Confirmation sends an acknowledgment message, while verification requires users to confirm their email before the offer is accepted."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:534
+msgid "Confirmation"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:552, src/Admin/Views/Settings/DomainForSalePayments.php:327
+msgid "{siteTitle}"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:554
+msgid "Set the “From Name” shown in bidder confirmation emails."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:565
+msgid "Use an address on your own domain, or the one your SMTP plugin sends from, so the email is not marked as spam."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:566
+msgid "Set the “From Email” address used for sending bidder confirmation emails."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:578
+msgid "Reply to name (Optional)"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:581
+msgid "The name shown beside the reply-to address. Only used when a reply-to email is set."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:589
+msgid "Reply to email (Optional)"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:592
+msgid "Where replies to bidder confirmation and verification emails are delivered. Leave empty to have replies go to the From address."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:599
+msgid "Bidder Confirmation Subject"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:600
+msgid "We Received Your Offer for {domain}"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:602
+msgid "Customize the subject line of the bidder confirmation email."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:610
+msgid "Bidder Confirmation Template"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:611
+msgid ""
+"Hello {name},\n"
+"\n"
+"Thank you for submitting your offer for {domain}.\n"
+"We have received your information and will review it shortly. Our team will get back to you as soon as possible.\n"
+"\n"
+"Here is a summary of your submission:\n"
+"\n"
+"Domain: {domain}\n"
+"Offer: {{offer}}\n"
+"Name: {name}\n"
+"Email: {email}\n"
+"Phone: {phone}\n"
+"Proposal: {proposal}\n"
+"Date: {date}\n"
+"Page: {currentTitle} ({currentURL})\n"
+"\n"
+"If you did not make this submission or believe this was sent in error, please ignore this message.\n"
+"Best regards,\n"
+"\n"
+"{siteTitle} Team"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:613
+msgid "Customize the body of the bidder confirmation email."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:624
+msgid "Verification Subject"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:625
+msgid "Action Needed: Verify Your Email to Complete Your Submission"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:627
+msgid "This subject line will be used for the email verification message when confirmation is required. Customize it to match your brand tone."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:627
+msgid "View Documentation"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:635
+msgid "Verification Text"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:636
+msgid ""
+"To complete your submission, please confirm your email address by clicking the link below:\n"
+"{verifyLink}"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:638
+msgid "This text is added below the confirmation template if email verification is enabled."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:645
+msgid "Email Verification Success Notice"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:646
+msgid "Your email has been verified!"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:648
+msgid "Set email verification success notice to show in the top left corner so users know their email was successfully verified."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:655
+msgid "Email Verification Error Notice"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:656
+msgid "Invalid or already verified token."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:658
+msgid "Set email verification error notice to show in the top left corner so users know if their email was not verified."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:667
+msgid "Messages & Errors"
+msgstr ""
+
+#. translators: %s: documentation link
+#: src/Admin/Views/Settings/DomainForSaleForm.php:674
+msgid "Reword the confirmations and validation errors buyers see after submitting the offer form. %s"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:681
+msgid "Form Success Title"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:683
+msgid "Set the title shown after a form is submitted successfully."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:689
+msgid "Form Success Description"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:691
+msgid "Set the description shown after successful form submission."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:697
+msgid "Form Error Title"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:699
+msgid "Set the title shown when the form fails to submit."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:706
+msgid "Form Error Description"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:708
+msgid "Set the description message shown when a submission error occurs. {adminEmail} is replaced with the site admin address."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:714
+msgid "Form Okay Button Value"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:716
+msgid "Set the text for the “Okay” button displayed in error messages."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:724
+msgid "Required Field Error"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:726
+msgid "Shown when a buyer leaves out a field the form requires — under the field as they type, and again if the server catches it. A field can word its own under Form Builder → Form fields."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:733
+msgid "Invalid Field Error"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleForm.php:735
+msgid "Shown when an answer is not in a form the field accepts — an email address without an @, a phone number made of letters. Applies in the browser and on the server; a field can word its own under Form Builder → Form fields."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSalePayments.php:64
+msgid "Payments"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSalePayments.php:80
+msgid "Escrow Settings"
+msgstr ""
+
+#. translators: %s: documentation link
+#: src/Admin/Views/Settings/DomainForSalePayments.php:87
+msgid "Connect your Escrow.com account so buyers can pay through escrow, and set how each transaction is handled. %s"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSalePayments.php:103
+msgid "Enable Escrow.com Payment"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSalePayments.php:105
+msgid "Turn on Escrow.com checkout for this site. The account details and transaction terms below apply once it is on; each domain then chooses whether to offer it, under Enable Escrow Buy Now."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSalePayments.php:115
+msgid "Checkout goes live once this is on and an email and API key are saved and verified below. Each domain still chooses whether to offer it, under Enable Escrow Buy Now."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSalePayments.php:124
+msgid "Escrow Email"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSalePayments.php:125
+msgid "Enter the email address you use to login into Escrow.com."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSalePayments.php:139
+msgid "Escrow API Key"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSalePayments.php:144
+msgid "Checked against Escrow.com when you save. A successful check confirms the email and key authenticate against the selected API — it does not confirm your account is approved for transactions."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSalePayments.php:145
+msgid "Enter your Escrow.com API Key for the configured environment. Use a production API Key for production or a sandbox key for testing."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSalePayments.php:159
+msgid "Escrow API URL"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSalePayments.php:160
+msgid "Use api.escrow.com for production, api.escrow-sandbox.com for testing."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSalePayments.php:163
+msgid "https://api.escrow.com/"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSalePayments.php:164
+msgid "https://api.escrow-sandbox.com/"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSalePayments.php:180
+msgid "Escrow Fee Paid By"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSalePayments.php:181
+msgid "Buyer, Seller, or split 50/50."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSalePayments.php:184
+msgid "Buyer"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSalePayments.php:185
+msgid "Seller"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSalePayments.php:186
+msgid "Split 50/50"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSalePayments.php:197
+msgid "Inspection Period"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSalePayments.php:198
+msgid "Applies to every transaction this plugin creates."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSalePayments.php:214
+msgid "Payment form"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSalePayments.php:221
+msgid "Shown on fixed-price domains that enable Buy now via Escrow.com. Its fields and button are set in the builder below; its footnote is under Escrow form footnote."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSalePayments.php:231
+msgid "Purchase Now"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSalePayments.php:233
+msgid "The heading above the payment form. On the single page it introduces the buy-now block; on the shortcode templates it is the tab title. Leave empty to hide it."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSalePayments.php:245
+msgid "Escrow form footnote"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSalePayments.php:246
+msgid "All transactions are secure and handled by escrow.com"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSalePayments.php:247
+msgid "The small reassurance line beneath the purchase button, on every layout that shows the Escrow.com payment form. Leave empty to hide it."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSalePayments.php:258
+msgid "Divider Text"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSalePayments.php:260
+msgid "Joins the two forms when a domain offers both. It prefixes whichever form comes second, giving headings like “Or Make an Offer”."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSalePayments.php:271
+msgid "Make as Toggle Form"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSalePayments.php:273
+msgid "Off stacks the two forms down the page, one after the other."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSalePayments.php:274
+msgid "On a domain that accepts both payment and offers, this puts the two forms behind the same toggle the shortcode templates use, so only one is on screen at a time and Purchase Now opens first. Clear it to stack them instead, payment form above the offer form. A domain with a single form — an auction, or a fixed price with no below-asking offers — has nothing to switch to and is unaffected."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSalePayments.php:280
+msgid "Buy now form fields"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSalePayments.php:291
+msgid "Choose the fields on the Buy now form and word its button. Drag to reorder or pair fields side by side."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSalePayments.php:304
+msgid "Invitation Notification"
+msgstr ""
+
+#. translators: %s: documentation link
+#: src/Admin/Views/Settings/DomainForSalePayments.php:313
+msgid "Write the email that invites a buyer to pay once their offer has been accepted. %s"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSalePayments.php:328
+msgid "The name the invitation email is sent from."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSalePayments.php:340
+msgid "The address the invitation email is sent from. Use one on your own domain, or the one your SMTP plugin sends from, so it is not marked as spam."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSalePayments.php:349
+msgid "Subject"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSalePayments.php:350
+msgid "Congratulations! Your offer for {domain} has been accepted"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSalePayments.php:351
+msgid "The subject line of the email that invites a buyer to pay."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSalePayments.php:361
+msgid ""
+"Hi {name},\n"
+"\n"
+"Congratulations! Your offer for {domain} has been accepted.\n"
+"\n"
+"You can now securely complete your purchase via Escrow.com: {purchaseLink}\n"
+"\n"
+"Once your payment is confirmed, the domain transfer will begin.\n"
+"\n"
+"Best regards,\n"
+"The {siteTitle} Team"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSalePayments.php:362
+msgid "The body of the email that invites a buyer to pay. Include {purchaseLink}: it is their Escrow.com checkout link."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleSinglePage.php:67
+msgid "Standard Page"
+msgstr ""
+
+#. translators: %s: documentation link
+#: src/Admin/Views/Settings/DomainForSaleSinglePage.php:75
+msgid "Style the global single page — the view every domain uses unless it opts into its own Page Options template. %s"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleSinglePage.php:84
+msgid "Page setup"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleSinglePage.php:98
+msgid "Header And Footer In Single Domain"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleSinglePage.php:99
+msgid "Show"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleSinglePage.php:100
+msgid "Hide"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleSinglePage.php:103
+msgid "Enable this option to show header and footer."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleSinglePage.php:108
+msgid "Single domain URL slug"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleSinglePage.php:114
+msgid "your-domain-com"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleSinglePage.php:119
+msgid "Appearance"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleSinglePage.php:130
+msgid "Content width"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleSinglePage.php:136
+msgid "Maximum width of the page content, including the price card."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleSinglePage.php:181
+msgid "Domain attributes"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleSinglePage.php:189
+msgid "Show domain attributes"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleSinglePage.php:191
+msgid "Shows key facts about the domain — such as its length and extension — under the description."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleSinglePage.php:192
+msgid "A fact the domain does not have is left out rather than shown empty."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleSinglePage.php:202
+msgid "Display style"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleSinglePage.php:204
+msgid "Summary line"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleSinglePage.php:205
+msgid "Info boxes"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleSinglePage.php:209
+msgid "Summary line: one short line of text, e.g. \"15 characters, .com\". Info boxes: a row of labelled boxes, one per attribute."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleSinglePage.php:210
+msgid "Both styles show the attributes listed below, in the same order. Top Label is only shown in Info boxes; the summary line reads the values as a sentence."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleSinglePage.php:224
+msgid "Choose which facts to show and in what order — such as age, character length and extension."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleSinglePage.php:231
+msgid "Character Length"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleSinglePage.php:238
+msgid "Character Length, Extension, Age and Offer Count are filled in automatically for each domain. Custom shows the value you type below."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleSinglePage.php:244
+msgid "The small uppercase heading at the top of the box (e.g., AGE, LENGTH, EXTENSION). Left empty, the type's own name is used. Shown in Info boxes only."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleSinglePage.php:250
+msgid "The text shown for this attribute (e.g., \"Premium\" or \"Since 2009\")."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleSinglePage.php:275
+msgid "Show related domains"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleSinglePage.php:277
+msgid "Adds a section at the foot of the page listing other domains that share a category with this one."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleSinglePage.php:278
+msgid "Domains are matched on the categories set under Domain Options. A domain with no categories, or no category siblings, simply shows no section."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleSinglePage.php:284
+msgid "Section heading"
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleSinglePage.php:287
+msgid "The heading above the related domains grid."
+msgstr ""
+
+#: src/Admin/Views/Settings/DomainForSaleSinglePage.php:298
+msgid "The most recently published matches are shown, up to this many."
+msgstr ""

@@ -1,0 +1,46 @@
+name: Deploy to WordPress.org
+
+on:
+  push:
+    tags:
+      - "*.*.*"
+
+permissions:
+  contents: write
+
+jobs:
+  deploy:
+    name: Deploy
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v5
+
+      - name: Check versions match the tag
+        run: |
+          tag="$GITHUB_REF_NAME"
+          header="$(grep -m1 -E '^[[:space:]]*\*[[:space:]]*Version:' domain-for-sale.php | awk '{print $NF}' | tr -d '\r')"
+          constant="$(sed -n "s/.*define('DOMAIN_FOR_SALE_VERSION', '\([^']*\)').*/\1/p" domain-for-sale.php | head -n 1)"
+          stable="$(grep -m1 -E '^Stable tag:' readme.txt | awk '{print $NF}' | tr -d '\r')"
+          echo "tag=$tag header=$header constant=$constant stable=$stable"
+          if [ "$tag" != "$header" ] || [ "$tag" != "$constant" ] || [ "$tag" != "$stable" ]; then
+            echo "::error::Version mismatch: tag, plugin header, version constant and Stable tag must all match."
+            exit 1
+          fi
+
+      - name: Deploy to WordPress.org
+        id: deploy
+        uses: 10up/action-wordpress-plugin-deploy@stable
+        with:
+          generate-zip: true
+        env:
+          SVN_USERNAME: ${{ secrets.SVN_USERNAME }}
+          SVN_PASSWORD: ${{ secrets.SVN_PASSWORD }}
+          SLUG: domain-for-sale
+
+      - name: Create draft GitHub release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: ${{ steps.deploy.outputs.zip-path }}
+          draft: true
+          generate_release_notes: true

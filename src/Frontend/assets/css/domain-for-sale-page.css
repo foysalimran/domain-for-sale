@@ -1,0 +1,846 @@
+/**
+ * Global single page.
+ *
+ * Scoped entirely under .dfs-single so it can sit inside any theme without
+ * leaking. Colour and width come from the two custom properties the template
+ * sets inline from Settings → Single Page.
+ */
+
+.dfs-single {
+  --dfs-ink: #0f172a;
+  --dfs-muted: #64748b;
+  --dfs-line: #e2e8f0;
+  --dfs-surface: #ffffff;
+  --dfs-surface-alt: #f8fafc;
+
+  box-sizing: border-box;
+  padding: 48px 20px 80px;
+  color: var(--dfs-ink);
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.dfs-single *,
+.dfs-single *::before,
+.dfs-single *::after {
+  box-sizing: border-box;
+}
+
+.dfs-single__container {
+  max-width: var(--dfs-width, 1120px);
+  margin: 0 auto;
+}
+
+.dfs-single__grid {
+  display: grid;
+  gap: 32px;
+  grid-template-columns: minmax(0, 1fr);
+}
+
+/* Tablet: the card holds a full form now, so it needs real width before the
+   two-column split is worth making. */
+@media (min-width: 768px) {
+  .dfs-single__grid {
+    grid-template-columns: minmax(0, 55fr) minmax(0, 45fr);
+    gap: 32px;
+  }
+}
+
+/* Desktop: the 60/40 split. minmax(0, …) on both tracks stops a long domain
+   name or a wide form from pushing either column past its share. */
+@media (min-width: 1024px) {
+  .dfs-single__grid {
+    grid-template-columns: minmax(0, 55fr) minmax(0, 45fr);
+    gap: 32px;
+  }
+}
+
+/* ── Main column ───────────────────────────────────────────────────────── */
+
+.dfs-single__meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.dfs-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: #ecfdf5;
+  color: #047857;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.dfs-pill__dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 999px;
+  background: currentColor;
+}
+
+.dfs-pill--reserved {
+  background: #fffbeb;
+  color: #b45309;
+}
+
+.dfs-pill--sold {
+  background: #f1f5f9;
+  color: #475569;
+}
+
+.dfs-single__method {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 12px;
+  color: var(--dfs-muted);
+}
+
+.dfs-single__method--featured {
+  padding: 2px 8px;
+  border-radius: 4px;
+  background: var(--dfs-surface-alt);
+  color: var(--dfs-ink);
+}
+
+.dfs-single__title {
+  margin: 0;
+  font-size: clamp(34px, 6vw, 52px);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  word-break: break-word;
+}
+
+.dfs-single__tagline {
+  margin: 14px 0 0;
+  max-width: 46ch;
+  font-size: 18px;
+  color: var(--dfs-muted);
+}
+
+/* The logo sits with the name and tagline it belongs to. Capped rather than
+   sized: sellers upload anything from a 64px favicon to a full wordmark, and a
+   fixed box would either crop the wide ones or blow up the small ones. */
+.dfs-single__logo {
+  margin: 24px 0 0;
+  background-color: #fff;
+  padding: 40px;
+  border-radius: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 250px;
+}
+
+.dfs-single__logo-img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: 100%;
+  object-fit: contain;
+}
+
+.dfs-single__rule {
+  margin: 32px 0;
+  border: 0;
+  border-top: 1px solid var(--dfs-line);
+}
+
+.dfs-single__content,
+.dfs-single__description {
+  max-width: 62ch;
+}
+
+.dfs-single__content p,
+.dfs-single__description p {
+  margin: 0 0 18px;
+}
+
+/* Summary line: the Domain Attributes as one quiet sentence under the
+   description — "· 15 characters, .com". */
+.dfs-single__facts-line {
+  margin: 24px 0 0;
+  max-width: 62ch;
+  font-size: 14px;
+  color: var(--dfs-muted);
+}
+
+.dfs-single__facts-line::before {
+  content: "\00b7";
+  margin-right: 10px;
+  font-weight: 700;
+}
+
+.dfs-single__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 28px;
+}
+
+.dfs-tag {
+  padding: 3px 10px;
+  border: 1px solid var(--dfs-line);
+  border-radius: 999px;
+  font-size: 12px;
+  color: var(--dfs-muted);
+}
+
+/* ── Action card ───────────────────────────────────────────────────────── */
+
+.dfs-single__aside {
+  display: grid;
+  gap: 16px;
+  align-content: start;
+}
+
+/* The card carries a form, so it is usually taller than the viewport — sticky
+   positioning would trap the lower fields out of reach. It scrolls with the
+   page instead. */
+
+.dfs-card {
+  border: 1px solid var(--dfs-line);
+  border-radius: 12px;
+  background: var(--dfs-surface);
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+  overflow: hidden;
+}
+
+/* The card standing on its own, inside a shortcode template.
+ *
+ * Every colour in this file is a custom property declared on `.dfs-single`.
+ * Embedded in a template there is no such ancestor, so each `var()` resolved
+ * to nothing: the background and border dropped out and the text fell through
+ * to whatever the host layout sets — which on Layout 03's hero is white, so
+ * the panel rendered white-on-white. Declaring the palette here makes the card
+ * self-contained wherever it lands.
+ *
+ * Scoped to the modifier rather than to `.dfs-card`, so inside `.dfs-single`
+ * the page's own declarations stay the single source for the whole page.
+ */
+.dfs-card.dfs-card--embedded {
+  --dfs-ink: #0f172a;
+  --dfs-muted: #64748b;
+  --dfs-line: #e2e8f0;
+  --dfs-surface: #ffffff;
+  --dfs-surface-alt: #f8fafc;
+
+  /* The baseline `.dfs-single` sets for the page. A template's typography and
+     alignment cascade into the panel otherwise, and a centred, oversized bid
+     form is a different component to read. */
+  color: var(--dfs-ink);
+  font-size: 16px;
+  line-height: 1.6;
+  text-align: left;
+
+  /* Embedded in a template, the card sits flush against the template's own
+     hero/section edges (see Layout 02's dark panel) rather than floating on
+     the page background the way it does on the default single page — a
+     rounded corner there reads as a gap the template's own layout doesn't
+     leave room for. `.dfs-card`'s own 12px stays for the default page. */
+  border-radius: 0;
+}
+
+.dfs-card.dfs-card--embedded,
+.dfs-card.dfs-card--embedded *,
+.dfs-card.dfs-card--embedded *::before,
+.dfs-card.dfs-card--embedded *::after {
+  box-sizing: border-box;
+}
+
+/* Headings and labels inside the panel answer to the panel, not to the theme
+   or the template wrapping it. */
+.dfs-card.dfs-card--embedded p,
+.dfs-card.dfs-card--embedded ul,
+.dfs-card.dfs-card--embedded li,
+.dfs-card.dfs-card--embedded label,
+.dfs-card.dfs-card--embedded span {
+  color: inherit;
+  text-shadow: none;
+}
+
+.dfs-card__head {
+  padding: 24px;
+}
+
+/* Each form block is a section of the card, divided from what precedes it. */
+.dfs-card__form {
+  padding: 20px 24px 24px;
+  border-top: 1px solid var(--dfs-line);
+}
+
+.dfs-card__head + .dfs-card__form {
+  padding-top: 20px;
+}
+
+.dfs-card__title {
+  margin: 0 0 8px;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  color: var(--dfs-ink);
+}
+
+.dfs-card__intro {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.55;
+  color: var(--dfs-muted);
+}
+
+/* The offer card's head already carries its own spacing, so the form below it
+   needs no divider. Matched on the same adjacency as the rule it overrides —
+   a lone `.dfs-card__form--flush` would lose to it on specificity. */
+.dfs-card__head + .dfs-card__form--flush {
+  padding-top: 0;
+  border-top: 0;
+}
+
+.dfs-card__subhead {
+  margin: 0 0 16px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--dfs-ink);
+}
+
+/* The Buy now price sits inside a subhead rather than in the card's price
+   slot: on a Make an offer domain there is no headline price, and promoting
+   this one into that slot would contradict the method the seller chose. */
+.dfs-card__buynow-amount {
+  color: var(--dfs-accent);
+}
+
+.dfs-card__label {
+  margin: 0 0 10px !important;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--dfs-muted);
+}
+
+.dfs-card__price {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 8px;
+  margin: 0 !important;
+}
+
+.dfs-card__amount {
+  font-size: 36px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+}
+
+.dfs-card__code {
+  font-size: 13px;
+  color: var(--dfs-muted);
+}
+
+.dfs-card__was {
+  font-size: 18px;
+  color: var(--dfs-muted);
+}
+
+.dfs-card__note {
+  margin: 10px 0 0;
+  font-size: 13px;
+  color: var(--dfs-muted);
+}
+
+/* The fallback is load-bearing, unlike everywhere else in this file.
+   `render_form_footnote()` prints this class on every form's footnote, so it
+   lands inside the shortcode templates too — and those pages load this sheet
+   (ShortCodeScripts enqueues it so the auction card never flashes unstyled)
+   without ever creating a `.dfs-single` or `.dfs-card--embedded` element to
+   declare the palette on. An unresolved var() is invalid at computed-value
+   time, which makes `color` *inherit* rather than fall back to the rule this
+   one overrides — so the line inherited the white that `.dfs.bg_overlay` sets
+   for the template's dark hero, and went invisible against the form panel.
+   The literal is the same slate `--dfs-muted` holds and the same value
+   `.dfs-form__fineprint` sets in domain-for-sale-style.css. */
+.dfs-card__fineprint {
+  margin: 14px 0 0;
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--dfs-muted, #64748b);
+}
+
+.dfs-card__closed {
+  margin: 10px 0 0;
+  font-size: 14px;
+  color: var(--dfs-muted);
+}
+
+/* ── Auction ───────────────────────────────────────────────────────────── */
+
+.dfs-auction__strip {
+  padding: 20px 24px;
+  border-bottom: 1px solid var(--dfs-line);
+  background: var(--dfs-surface-alt);
+}
+
+.dfs-auction__striphead {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.dfs-auction__striphead .dfs-card__label {
+  margin: 0;
+}
+
+.dfs-auction__count {
+  font-size: 13px;
+  color: var(--dfs-muted);
+  white-space: nowrap;
+}
+
+.dfs-countdown {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.dfs-countdown__unit {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  padding: 10px 4px;
+  border: 1px solid var(--dfs-line);
+  border-radius: 8px;
+  background: var(--dfs-surface);
+}
+
+.dfs-countdown__value {
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.1;
+  font-variant-numeric: tabular-nums;
+}
+
+.dfs-countdown__label {
+  font-size: 11px;
+  color: var(--dfs-muted);
+}
+
+.dfs-countdown.is-ended {
+  opacity: 0.55;
+}
+
+.dfs-auction__standing {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.dfs-auction__opening {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 2px;
+  text-align: right;
+  white-space: nowrap;
+}
+
+.dfs-auction__openinglabel {
+  font-size: 13px;
+  color: var(--dfs-muted);
+}
+
+.dfs-auction__openingvalue {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 13px;
+  color: var(--dfs-muted);
+}
+
+/* ── Bid form ──────────────────────────────────────────────────────────── */
+
+.dfs-bidform__note {
+  margin: 12px 0 0 !important;
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--dfs-muted);
+}
+
+/* ── Recent bids ───────────────────────────────────────────────────────── */
+
+.dfs-bidlog {
+  margin: 0 !important;
+  padding: 0 !important;
+  list-style: none;
+}
+
+.dfs-bidlog__row {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  padding: 8px 0 !important;
+  border-bottom: 1px solid var(--dfs-line);
+  font-size: 13px;
+}
+
+.dfs-bidlog__row:last-child {
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+
+.dfs-bidlog__who {
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: var(--dfs-ink);
+}
+
+.dfs-bidlog__amount {
+  flex: 0 0 auto;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* ── Forms ─────────────────────────────────────────────────────────────── */
+
+/* The offer form is a grid, so anything placed directly in it — the submit
+   button — can take the full measure.
+
+   `.dfs` is the legacy shortcode layouts (01/02/03). They render exactly the
+   same form markup as the single page, and this stylesheet is already loaded
+   alongside theirs. Only the layout is shared: the control, label and button
+   styling below stays scoped, so each legacy template keeps its own colour
+   scheme and field treatment. */
+.dfs-single .dfs_form_type_1,
+.dfs-card.dfs-card--embedded .dfs_form_type_1,
+.dfs .dfs_form_type_1 {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  column-gap: 16px;
+}
+
+.dfs-single .dfs_form_type_1 > *,
+.dfs-card.dfs-card--embedded .dfs_form_type_1 > *,
+.dfs .dfs_form_type_1 > * {
+  grid-column: 1 / -1;
+  min-width: 0;
+}
+
+/* One row of the layout under Settings → Sales Forms → Form Builder. The
+   renderer counts the fields it actually prints, so a hidden field, or an
+   Offer field a domain does not ask for, closes the row up rather than
+   leaving an empty cell. Rows stack below the breakpoint; three and four
+   across wait for more room than a pair does. Unscoped, because it is the
+   layout the seller chose and applies wherever the form is shown. */
+.dfs_form_row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  column-gap: 16px;
+  /* One gap between every field, whether the next one sits below in the next
+     row or below in this row once it stacks on a phone. The rows carry it
+     rather than the fields: a field's own margin depended on where it fell in
+     its row, so a pair spaced itself differently from a field on its own. */
+  row-gap: var(--dfs-field-gap, 10px);
+  margin-bottom: var(--dfs-field-gap, 10px);
+}
+
+.dfs_form_row > .form_field {
+  min-width: 0;
+}
+
+/* The gap each surface has always used between fields: 10px in the shortcode
+   layouts, 14px on the single page and the embedded card. */
+.dfs_form {
+  --dfs-field-gap: 10px;
+}
+
+.dfs-single .dfs_form,
+.dfs-card.dfs-card--embedded .dfs_form {
+  --dfs-field-gap: 14px;
+}
+
+/* Fields in a row take no margin of their own. The repeated class outranks the
+   shortcode layouts' `.dfs .dfs__contact form .form_field:not(:last-child)`,
+   written for fields that were siblings — inside a row every field is the last
+   child, so only the first of a pair kept its margin and stretched its row. */
+form.dfs_form .dfs_form_row > .form_field.form_field.form_field {
+  margin-bottom: 0;
+}
+
+/* Block, so a textarea does not sit on the text baseline and leave a
+   descender's worth of space beneath it that an input does not. */
+form.dfs_form .dfs_form_row .form-control {
+  display: block;
+}
+
+@media (min-width: 480px) {
+  .dfs_form_row--cols-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 640px) {
+  .dfs_form_row--cols-3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .dfs_form_row--cols-4 {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+/* Choice lists and the consent box, which the built-in fields never needed. */
+.dfs_form .form-choices {
+  border: 0;
+  margin: 0;
+  padding: 0;
+  min-width: 0;
+}
+
+.dfs_form .form-choice,
+.dfs_form .form-consent {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin-block: 4px;
+  font-weight: inherit;
+  cursor: pointer;
+}
+
+.dfs_form .form-choice input,
+.dfs_form .form-consent input {
+  flex: none;
+  width: auto;
+  margin: 0.25em 0 0;
+}
+
+/* A set colour rather than an inherited one: the shortcode layouts put a light
+   form card on a dark hero, and inherited text came out white on near-white. */
+.dfs_form .form-help {
+  display: block;
+  margin-top: 4px;
+  font-size: 0.85em;
+  line-height: 1.45;
+  color: #64748b;
+}
+
+.dfs-single .dfs_form .form-help,
+.dfs-card.dfs-card--embedded .dfs_form .form-help {
+  color: var(--dfs-muted, #64748b);
+}
+
+.dfs-single .dfs_form .form_field,
+.dfs-card.dfs-card--embedded .dfs_form .form_field {
+  min-width: 0;
+}
+
+/* An empty wrapper is rendered when a form omits its amount field; collapse it
+   so it doesn't leave a gap. */
+.dfs-single .dfs_form .form_field:empty,
+.dfs-card.dfs-card--embedded .dfs_form .form_field:empty {
+  display: none;
+}
+
+.dfs-single .dfs_form .form-label,
+.dfs-card.dfs-card--embedded .dfs_form .form-label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.dfs-single .dfs_form textarea.form-control,
+.dfs-card.dfs-card--embedded .dfs_form textarea.form-control {
+  min-height: 96px;
+  resize: vertical;
+}
+
+/* Fallback values on every var() here, and the three visual properties
+   forced with !important: some themes (Blocksy among them) reset form
+   elements globally, and either failure mode — the custom property not
+   resolving, or a theme-level input/textarea rule winning the cascade —
+   otherwise leaves the field with no visible background or border at all,
+   blending invisibly into the card behind it. */
+.dfs-single .dfs_form .form-control,
+.dfs-card.dfs-card--embedded .dfs_form .form-control {
+  width: 100%;
+  /* Themes cap number inputs (OceanWP: max-width 50px): the offer and bid amounts. */
+  max-width: 100%;
+  padding: 10px 12px;
+  border: 1px solid var(--dfs-line, #e2e8f0) !important;
+  border-radius: 8px;
+  background: var(--dfs-surface, #ffffff) !important;
+  font-size: 15px;
+  color: var(--dfs-ink, #0f172a) !important;
+}
+
+.dfs-single .dfs_form .form-control:focus,
+.dfs-card.dfs-card--embedded .dfs_form .form-control:focus {
+  outline: none;
+  border-color: var(--dfs-accent, #1abc9c);
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+.dfs-single .dfs_form .btn,
+.dfs-card.dfs-card--embedded .dfs_form .btn {
+  width: 100%;
+  padding: 12px 18px;
+  border: 0;
+  border-radius: 8px;
+  background: var(--dfs-accent, #1abc9c);
+  color: #fff;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* The Secondary Color from Settings → General. A background swap rather than a
+   `filter: brightness()` over the primary, so a seller who picks an exact hover
+   shade gets that shade and not a darkened version of it. With the field left
+   empty the variable still arrives — Helpers::brand_secondary() darkens the
+   primary itself — so an upgraded site hovers exactly as it did before. */
+.dfs-single .dfs_form .btn:hover,
+.dfs-single .dfs_form .btn:focus-visible,
+.dfs-card.dfs-card--embedded .dfs_form .btn:hover,
+.dfs-card.dfs-card--embedded .dfs_form .btn:focus-visible {
+  background: var(--dfs-accent-hover, var(--dfs-accent, #1abc9c));
+}
+
+/* ── Related domains ───────────────────────────────────────────────────── */
+
+.dfs-related {
+  margin-top: 64px;
+  padding-top: 40px;
+  border-top: 1px solid var(--dfs-line);
+}
+
+.dfs-related__title {
+  margin: 0 0 24px;
+  font-size: 20px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+/* The cards themselves are the listing's — `.dfs_listing` / `.dfs_domain`, from
+   the main stylesheet — so this section owns only its own heading and rule.
+   The `.dfs-related__grid|item|link|logo|name|tagline|price` rules that used to
+   live here went with the bespoke markup they styled. */
+
+/* ─── Tabbed forms ────────────────────────────────────────────────────────
+   The two-way switch a card wears when Settings → Single Page → Appearance →
+   "Display forms as tabs" is on. Off — the default — none of this is emitted
+   and the forms stack as they always have.
+
+   The class names, proportions and pill geometry are the shortcode templates'
+   (`.dfs_toggle_wrapper` in domain-for-sale-style.css) so the control a seller
+   already knows from the layouts behaves and reads the same here. Only the
+   palette differs: that sheet paints from --primary/--secondary, which this
+   page does not define, so these rules use the single page's own accent pair
+   and fall back to the same literals the rest of this file does.
+   ------------------------------------------------------------------------ */
+.dfs-card__formtabs .dfs_toggle_wrapper {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  padding: 20px 24px 0;
+}
+
+.dfs-card__formtabs .dfs_buttons_wrapper {
+  position: relative;
+  min-width: 0;
+}
+
+.dfs-card__formtabs .dfs_button {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  padding: 14px 20px;
+  border: 0;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.2;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: #fff;
+  background-color: var(--dfs-accent, #1abc9c);
+  cursor: pointer;
+  transition: background-color 0.3s;
+  /* The labels are seller-written and can be long; without this the two
+     halves stop being halves and the connector drifts off the seam. */
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.dfs-card__formtabs .dfs_button:focus {
+  outline: none;
+}
+
+.dfs-card__formtabs .dfs_button:hover,
+.dfs-card__formtabs .dfs_button.active {
+  background-color: var(--dfs-accent-hover, var(--dfs-accent, #1abc9c));
+}
+
+.dfs-card__formtabs .dfs_button--left {
+  border-radius: 50px 0 0 50px;
+}
+
+.dfs-card__formtabs .dfs_button--right {
+  border-radius: 0 50px 50px 0;
+}
+
+/* The lozenge carrying the divider word, straddling the seam between the two
+   buttons. Positioned against the left button's wrapper, as in the templates. */
+.dfs-card__formtabs .dfs_button-connector {
+  position: absolute;
+  z-index: 9;
+  top: 50%;
+  right: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  overflow: hidden;
+  border-radius: 100%;
+  background-color: var(--dfs-surface, #fff);
+  box-shadow: 0 0 0 5px rgba(255, 255, 255, 0.3);
+  color: var(--dfs-ink, #27374c);
+  font-size: 12px;
+  line-height: 30px;
+  text-transform: uppercase;
+  transform: translate(50%, -50%);
+}
+
+/* The panel below the tabs opens straight onto the form: the tab is the
+   heading now, so the divider rule that separates stacked blocks would draw a
+   line immediately under the control that selected it. */
+.dfs-card__formtabs .dfs-card__form {
+  border-top: 0;
+}
+
+/* The fixed-price footnote when no payment form is on the card to carry it.
+   Matches `.dfs-card__form`'s horizontal padding so the line sits on the same
+   left edge as everything above it, without the border-top that separates one
+   form block from the next — this is a closing line, not a new section. */
+.dfs-card__outro {
+  padding: 0 24px 24px;
+}
+
+.dfs-card__outro .dfs-card__fineprint {
+  margin-top: 0;
+}
