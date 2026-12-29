@@ -2,39 +2,6 @@
 
 Pushing a version tag deploys the plugin to WordPress.org and creates a draft GitHub release.
 
-## First release only
-
-Delete this section after the first live release.
-
-`.github/workflows/deploy.yml` starts with `dry-run: true`, so nothing is committed to SVN until you turn it off.
-
-1. Follow "Every release" below. Use 3.9.2 or higher, because 3.9.1 is already on SVN.
-2. Check the log: Actions → the run → Deploy → expand "Deploy to WordPress.org" → nested `deploy.sh`.
-   - No `E170001`.
-   - `Using .distignore` appears.
-   - No `D` lines.
-   - `A` appears on `trunk/vendor/composer/LICENSE`, which is added on purpose. The long `A tags/...` list is just the checkout.
-   - `M` appears only on files changed in this release.
-   - The log ends with `Dry run: Files not committed.`
-3. Turn off the dry run:
-
-   ```zsh
-   sed -i '' '/dry-run: true/d' .github/workflows/deploy.yml
-   git add .github/workflows/deploy.yml
-   git commit -m "Turn off deploy dry run"
-   git push origin main
-   ```
-
-4. Delete the draft release on GitHub, then push the tag again, replacing `X.Y.Z`:
-
-   ```zsh
-   git tag -d X.Y.Z && git push origin :refs/tags/X.Y.Z && git tag X.Y.Z && git push origin X.Y.Z
-   ```
-
-5. The log should now end with `Committed revision`. Check the plugin page on wordpress.org, then publish the draft release.
-
-The readme and assets workflow fails with "Other files have been modified" until this first live release, because `vendor/composer/LICENSE` isn't in trunk yet. That failure is harmless.
-
 ## Every release
 
 1. Set the new version in all four places:
@@ -52,17 +19,29 @@ The readme and assets workflow fails with "Other files have been modified" until
    ```
 
    If the Gutenberg block changed, build it first with npm: `(cd src/Admin/GutenbergBlock && npm ci && npm run build)`.
-4. Commit, tag and push, replacing `X.Y.Z`. The tag has no `v`.
+4. `main` only takes pull requests, and only when `php74` is green. Commit on a release branch, push it, and open a
+   pull request titled `Release X.Y.Z`. When it is green, merge it with a commit message that starts with `Release `:
 
    ```zsh
-   git add -A && git commit -m "Release X.Y.Z" && git tag X.Y.Z && git push origin main --tags
+   gh pr merge <number> --merge --subject "Release X.Y.Z"
    ```
 
-5. Watch the run in Actions. It stops before deploying if the tag, plugin header, version constant and Stable tag don't all match.
-6. Publish the draft release on GitHub.
+5. Wait until `php74` is green on `main` too, then tag that commit. The tag has no `v`, and only the repository owner
+   can push it. Pushing the tag starts the release:
+
+   ```zsh
+   git switch main && git pull
+   git tag X.Y.Z && git push origin X.Y.Z
+   ```
+
+6. Watch the run in Actions. It stops before deploying if `php74` did not pass on that commit, or if the tag, plugin
+   header, version constant and Stable tag don't all match.
+7. Publish the draft release on GitHub.
 
 ## Rules
 
 - The commit message must start with `Release `. Otherwise the readme and assets workflow also runs on that commit.
 - Change `Stable tag` only in release commits. Changes to `readme.txt` or `.wordpress-org/` on `main` go live on WordPress.org without a release, as long as no other shipped file differs from trunk.
 - Files excluded from WordPress.org are listed in `.distignore`. The gulp zip uses its own list in `gulpfile.js`, so update both.
+- This repository is public. Never commit customer details, passwords, server names or private email addresses. Use
+  GitHub's hidden `@users.noreply.github.com` address for commits.
